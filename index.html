@@ -352,6 +352,18 @@ body.locked header,body.locked main{display:none}
 .paper .rcd td:nth-child(2){text-align:right}.paper tr.rgh td{background:#f4f6f9;font-weight:700}
 @media(max-width:600px){#sheet{place-items:end center;padding:0}.sh{border-radius:22px 22px 0 0;max-height:90vh;width:100%}}
 @media(prefers-reduced-motion:reduce){.sh{animation:none}.stat.clk{transition:none}}
+
+/* stat cards v2: icon + label on top, value full width, auto-scaling */
+.stats:not(.three){grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.stat{container-type:inline-size;grid-template-columns:34px minmax(0,1fr);grid-template-areas:"i l" "v v" "s s";align-items:center;align-content:start;gap:10px 10px;padding:16px 18px}
+.stat .ico{grid-area:i;grid-row:auto;width:34px;height:34px;border-radius:10px}
+.stat .ico svg{width:18px;height:18px}
+.stat>span:not(.ico){grid-area:l;font-size:13px;line-height:1.3;padding-right:16px}
+.stat b{grid-area:v;font-size:clamp(18px,12.5cqi,30px);line-height:1.15;letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stat small{grid-area:s;grid-column:1/-1;font-size:12px;line-height:1.4}
+@media(max-width:600px){.stats:not(.three){grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stats:not(.three) .stat[data-sheet=sav]{grid-column:1/-1;order:-1}.stat{padding:13px}.stat .ico{width:30px;height:30px}}
+.stat.clk::after{top:14px;right:14px}
+@media(max-width:420px){.stat{padding:14px}.stat b{font-size:clamp(17px,13cqi,24px)}}
 </style>
 </head>
 <body class="locked">
