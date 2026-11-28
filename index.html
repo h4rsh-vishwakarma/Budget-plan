@@ -516,6 +516,11 @@ body.locked header,body.locked main{display:none}
       </div>
       <div style="display:grid;gap:14px">
         <div class="card">
+          <h2 data-t="bkT"></h2>
+          <p class="note" data-t="bkCard"></p>
+          <div class="tools"><button class="btn" id="bkBtn" data-t="bkOpen"></button></div>
+        </div>
+        <div class="card">
           <h2 data-t="borFlowH"></h2>
           <label class="tg"><input type="checkbox" id="borFlowT"><span data-t="borFlowL"></span></label>
         </div>
@@ -604,7 +609,7 @@ hMonth:'Mahina',hRate:'Rate',hEnt:'Entries',kul:'Kul',legend:'hara = aamdani · 
 badBackup:'Ye sahi backup file nahi hai',restored:'Backup wapas aa gaya ✓',imported:'{n} entries import ho gayi ✓',noRows:'Koi sahi row nahi mili — Date aur Rs. column check karein',
 sure:'Pakka? Dobara dabayein',wiped:'Sab saaf',demoAdded:'Sample data jud gaya — Settings se mita sakte hain',editEntry:'Entry badlein',deleted:'Hata diya',
 newMonthAdded:'{m} shuru ✓ (budget pichle mahine se copy)',delSure:'Pakka? {m} ki saari entries hat jayengi',lastMonth:'Kam se kam ek mahina rehna chahiye',monthDeleted:'{m} hata diya',noName:'(bina naam)',
-expListH:'Is mahine ke kharch',stSavT:'Kul bachat',cashL:'Cash',lenaL:'Lena baaki',shCatSub:'{m} · {n} entry',wherePlaces:'Kahan kitna kharch hua',allEntries:'Saari entries',times:'{n} baar',savTitle:'Bachat ka hisaab',thisMonth:'Is mahine',sinceStart:'Shuru se ab tak',sCash:'Haath mein cash (aamdani − kharch)',sLena:'+ Udhaar jo lena baaki hai',sTotal:'= Kul bachat',sDena:'− Udhaar jo dena baaki hai',sAfter:'= Sab udhaar chukane ke baad',savNote:'Cash = aamdani − kharch (udhaar ke len-den samet). Lena/dena aaj tak ka baaki udhaar hai.',lenaTitle:'Mujhe kisse lena hai',denaTitle:'Mujhe kisko dena hai',noNote:'Koi note nahi likha',expTitle:'Kharch — category-wise',incTitle:'Aamdani — kahan se aayi',rCatDet:'Category ke andar kahan kitna',tapCat:'Kisi category par click karke uski details dekhein.',borSub2:'Aamdani mein judega',lentSub2:'Kharch mein judega',fStatus:'Status',st_unpaid:'Unpaid',st_partial:'Partial',st_paid:'Paid ✓',fPaidAmt:'Kitna chuka/mila',fPaidDateL:'Kab chukaya',fPaidDateD:'Kab wapas mila',fFrom:'Kisse liya',fTo:'Kisko diya',fLiya:'Liya',fDiya:'Diya',hintLiya:'Liya hua paisa Aamdani mein judega. Chukane par wo Kharch mein judega.',hintDiya:'Diya hua paisa Kharch mein judega. Wapas milne par Aamdani mein judega.',hintDiyaOff:'Diya hua udhaar aamdani/kharch mein nahi gina ja raha (Settings).',markPaid:'✓ Paid karein',markUnpaid:'↺ Unpaid',needPartial:'Partial ke liye 0 se zyada aur kul se kam amount likhein',vIn:'Udhaar liya ← {p}',vRepay:'Udhaar chukaya → {p}',vLend:'Udhaar diya → {p}',vBack:'Udhaar wapas mila ← {p}',borFlowH:'Udhaar settings',borFlowL:'Diya hua udhaar Kharch mein, aur wapas mila paisa Aamdani mein ginein',fromBor:'Udhaar entry kholein',markedPaid:'Paid mark ho gaya ✓',markedUnpaid:'Unpaid mark ho gaya',rBtn:'PDF Report',rTitle:'Hisaab Report',rDl:'⬇ PDF Download',rClose:'Band karein',rMonth:'Ye mahina',rYear:'Poora saal',rAll:'Shuru se ab tak',rGen:'Report ki date',rAvgDay:'Rozana ausat',rVsPrev:'▲▼ pichle period ke mukable',rInsights:'Mukhya baatein',rShare:'Hissa',rStatus:'Budget sthiti',rSources:'Aamdani ke source',rModes:'Payment mode',rTop:'Sabse zyada kahan kharch hua (Top 10)',rMonths:'Mahine-wise hisaab',rBor:'Udhaar ki sthiti (aaj tak)',rPaid:'Wapas',rPend:'Baaki',rTx:'Saare kharch',rIncExp:'Aamdani vs Kharch',rHint:'Print window mein "Save as PDF" chunein',iNone:'Is period mein koi entry nahi hai.',iRate:'Is period ka savings rate {r}% raha.',iNeg:'Kharch aamdani se {x} zyada raha — dhyan dein.',iTop:'Sabse zyada kharch {c} par hua — kul kharch ka {p}%.',iOver:'{n} category budget se upar gayi: {l}.',iDay:'Sabse mehenga din {d} raha ({x}).',iUp:'Bachat pichle period se {x} zyada hai.',iDn:'Bachat pichle period se {x} kam hai.',iBor:'Udhaar: {a} lena baaki hai, {b} dena baaki hai.',authSub:'Login karein — aapka hisaab har phone aur laptop par saath rahega.',gLogin:'Google se login karein',or:'ya email se',emailPh:'Email',passPh:'Password (kam se kam 6 akshar)',loginB:'Login',signupB:'Account banayein',toSignup:'Naya account banayein',toLogin:'Pehle se account hai? Login',forgot:'Password bhool gaye?',resetSent:'Password reset email bhej diya ✓',needEmail:'Pehle email likhein',logout:'Logout',theme:'Theme badlein',saving:'Save ho raha hai…',savedCloud:'Cloud mein save ✓',saveErr:'Save nahi hua — internet check karein',offline:'Offline — internet aate hi save hoga',moved:'Purana data aapke account mein aa gaya ✓',setupMsg:'Firebase config abhi nahi daala gaya. README ke steps follow karke index.html mein firebaseConfig paste karein.',lentBtn:'Maine diya',lentSub:'mujhe lena hai',borBtn:'Maine liya',borSub:'mujhe dena hai',pendTab:'Baaki',allTab:'Sab',borListH:'Udhaar ki list',csvOut:'⬇ CSV Export',csvIn:'⬆ Import',ioTitle:'Import / Export (CSV, Excel)',ioNote:'Apni poori budget file daalein — Excel (.xlsx) ki har sheet ya ek saath kai CSV files. Sheet/file ka naam aur columns dekh kar Kharch, Aamdani aur Udhaar apne aap sahi jagah jayenge. Same entry dobara nahi judti.',ioPick:'File(s) chunein ya yahan click karein',expAll:'⬇ Poora data (CSV)',expMonth:'⬇ Is mahine ka (CSV)',impDone:'Import ho gaya ✓ — {e} kharch, {i} aamdani, {b} udhaar',impDup:' · {d} duplicate chhode',impNone:'Koi sahi row nahi mili — Date aur Amount column check karein',xlsxFail:'Excel file padh nahi paye — sheet ko CSV mein download karke try karein',reading:'File padh rahe hain…',
+expListH:'Is mahine ke kharch',bkT:'Auto backup',bkCard:'App har din aapke data ka ek backup cloud mein rakhta hai. Koi entry gayab ho jaaye to yahan se wapas laayein.',bkOpen:'Backups dekhein / wapas laayein',bkNote:'Har din ka ek backup. "Wapas laayein" dabane par us din ki jo entries abhi gayab hain, wo jud jayengi — abhi ki koi entry nahi hategi.',bkCount:'{n} entries',bkMiss:'{n} gayab entries',bkRestore:'Wapas laayein',bkDone:'{n} entries wapas aa gayi ✓',bkNone:'Abhi koi backup nahi bana. Pehla backup kal tak ban jayega.',bkErr:'Backups padh nahi paye. Firebase Rules update karein (README dekhein).',shrinkT:'Ruko! Bahut saara data hat raha hai',shrinkP:'Is save se cloud ka aadhe se zyada data hat jayega. Aisa aksar purane tab/device ki wajah se hota hai. Agar aapne khud data nahi mitaya, to "Rok do" dabayein.',shrinkNo:'Rok do (safe)',shrinkYes:'Haan, maine khud mitaya hai',stSavT:'Kul bachat',cashL:'Cash',lenaL:'Lena baaki',shCatSub:'{m} · {n} entry',wherePlaces:'Kahan kitna kharch hua',allEntries:'Saari entries',times:'{n} baar',savTitle:'Bachat ka hisaab',thisMonth:'Is mahine',sinceStart:'Shuru se ab tak',sCash:'Haath mein cash (aamdani − kharch)',sLena:'+ Udhaar jo lena baaki hai',sTotal:'= Kul bachat',sDena:'− Udhaar jo dena baaki hai',sAfter:'= Sab udhaar chukane ke baad',savNote:'Cash = aamdani − kharch (udhaar ke len-den samet). Lena/dena aaj tak ka baaki udhaar hai.',lenaTitle:'Mujhe kisse lena hai',denaTitle:'Mujhe kisko dena hai',noNote:'Koi note nahi likha',expTitle:'Kharch — category-wise',incTitle:'Aamdani — kahan se aayi',rCatDet:'Category ke andar kahan kitna',tapCat:'Kisi category par click karke uski details dekhein.',borSub2:'Aamdani mein judega',lentSub2:'Kharch mein judega',fStatus:'Status',st_unpaid:'Unpaid',st_partial:'Partial',st_paid:'Paid ✓',fPaidAmt:'Kitna chuka/mila',fPaidDateL:'Kab chukaya',fPaidDateD:'Kab wapas mila',fFrom:'Kisse liya',fTo:'Kisko diya',fLiya:'Liya',fDiya:'Diya',hintLiya:'Liya hua paisa Aamdani mein judega. Chukane par wo Kharch mein judega.',hintDiya:'Diya hua paisa Kharch mein judega. Wapas milne par Aamdani mein judega.',hintDiyaOff:'Diya hua udhaar aamdani/kharch mein nahi gina ja raha (Settings).',markPaid:'✓ Paid karein',markUnpaid:'↺ Unpaid',needPartial:'Partial ke liye 0 se zyada aur kul se kam amount likhein',vIn:'Udhaar liya ← {p}',vRepay:'Udhaar chukaya → {p}',vLend:'Udhaar diya → {p}',vBack:'Udhaar wapas mila ← {p}',borFlowH:'Udhaar settings',borFlowL:'Diya hua udhaar Kharch mein, aur wapas mila paisa Aamdani mein ginein',fromBor:'Udhaar entry kholein',markedPaid:'Paid mark ho gaya ✓',markedUnpaid:'Unpaid mark ho gaya',rBtn:'PDF Report',rTitle:'Hisaab Report',rDl:'⬇ PDF Download',rClose:'Band karein',rMonth:'Ye mahina',rYear:'Poora saal',rAll:'Shuru se ab tak',rGen:'Report ki date',rAvgDay:'Rozana ausat',rVsPrev:'▲▼ pichle period ke mukable',rInsights:'Mukhya baatein',rShare:'Hissa',rStatus:'Budget sthiti',rSources:'Aamdani ke source',rModes:'Payment mode',rTop:'Sabse zyada kahan kharch hua (Top 10)',rMonths:'Mahine-wise hisaab',rBor:'Udhaar ki sthiti (aaj tak)',rPaid:'Wapas',rPend:'Baaki',rTx:'Saare kharch',rIncExp:'Aamdani vs Kharch',rHint:'Print window mein "Save as PDF" chunein',iNone:'Is period mein koi entry nahi hai.',iRate:'Is period ka savings rate {r}% raha.',iNeg:'Kharch aamdani se {x} zyada raha — dhyan dein.',iTop:'Sabse zyada kharch {c} par hua — kul kharch ka {p}%.',iOver:'{n} category budget se upar gayi: {l}.',iDay:'Sabse mehenga din {d} raha ({x}).',iUp:'Bachat pichle period se {x} zyada hai.',iDn:'Bachat pichle period se {x} kam hai.',iBor:'Udhaar: {a} lena baaki hai, {b} dena baaki hai.',authSub:'Login karein — aapka hisaab har phone aur laptop par saath rahega.',gLogin:'Google se login karein',or:'ya email se',emailPh:'Email',passPh:'Password (kam se kam 6 akshar)',loginB:'Login',signupB:'Account banayein',toSignup:'Naya account banayein',toLogin:'Pehle se account hai? Login',forgot:'Password bhool gaye?',resetSent:'Password reset email bhej diya ✓',needEmail:'Pehle email likhein',logout:'Logout',theme:'Theme badlein',saving:'Save ho raha hai…',savedCloud:'Cloud mein save ✓',saveErr:'Save nahi hua — internet check karein',offline:'Offline — internet aate hi save hoga',moved:'Purana data aapke account mein aa gaya ✓',setupMsg:'Firebase config abhi nahi daala gaya. README ke steps follow karke index.html mein firebaseConfig paste karein.',lentBtn:'Maine diya',lentSub:'mujhe lena hai',borBtn:'Maine liya',borSub:'mujhe dena hai',pendTab:'Baaki',allTab:'Sab',borListH:'Udhaar ki list',csvOut:'⬇ CSV Export',csvIn:'⬆ Import',ioTitle:'Import / Export (CSV, Excel)',ioNote:'Apni poori budget file daalein — Excel (.xlsx) ki har sheet ya ek saath kai CSV files. Sheet/file ka naam aur columns dekh kar Kharch, Aamdani aur Udhaar apne aap sahi jagah jayenge. Same entry dobara nahi judti.',ioPick:'File(s) chunein ya yahan click karein',expAll:'⬇ Poora data (CSV)',expMonth:'⬇ Is mahine ka (CSV)',impDone:'Import ho gaya ✓ — {e} kharch, {i} aamdani, {b} udhaar',impDup:' · {d} duplicate chhode',impNone:'Koi sahi row nahi mili — Date aur Amount column check karein',xlsxFail:'Excel file padh nahi paye — sheet ko CSV mein download karke try karein',reading:'File padh rahe hain…',
 wd:['Ravivar','Somvar','Mangalvar','Budhvar','Guruvar','Shukravar','Shanivar'],
 cat:{emi:'EMI / Fees',ghar:'Rent & Bills',grocery:'Grocery / Kirana',sabji:'Sabji / Doodh',travel:'Travel / Petrol',recharge:'Recharge / Net',khana:'Bahar ka Khana',family:'Family / Ghar ko',kush:'Kush',shopping:'Shopping',personal:'Personal',udhaar:'Udhaar',other:'Other'}},
 en:{appA:'Daily',appB:'Ledger',prevM:'Previous month',nextM:'Next month',pickM:'Choose month',newM:'+ New month',langBtn:'हिंदी',saved:'All saved ✓',saveOff:'Browser storage is off — download a backup',
@@ -633,7 +638,7 @@ hMonth:'Month',hRate:'Rate',hEnt:'Entries',kul:'Total',legend:'green = income ·
 badBackup:'Not a valid backup file',restored:'Backup restored ✓',imported:'{n} entries imported ✓',noRows:'No valid rows — check the Date and Amount columns',
 sure:'Sure? Tap again',wiped:'All data erased',demoAdded:'Sample data added — erase it from Settings',editEntry:'Edit entry',deleted:'Deleted',
 newMonthAdded:'{m} started ✓ (budget copied from last month)',delSure:'Sure? All {m} entries will be deleted',lastMonth:'At least one month must remain',monthDeleted:'{m} deleted',noName:'(no name)',
-expListH:'Expenses this month',stSavT:'Total savings',cashL:'Cash',lenaL:'To receive',shCatSub:'{m} · {n} entries',wherePlaces:'Where the money went',allEntries:'All entries',times:'{n}×',savTitle:'Savings breakdown',thisMonth:'This month',sinceStart:'Since the start',sCash:'Cash in hand (income − expenses)',sLena:'+ Money lent, still to receive',sTotal:'= Total savings',sDena:'− Money borrowed, still to pay',sAfter:'= After settling all loans',savNote:'Cash = income − expenses (including borrow/lend). To receive / to pay are pending loans as of today.',lenaTitle:'Who owes me',denaTitle:'Whom I owe',noNote:'No note added',expTitle:'Expenses by category',incTitle:'Income by source',rCatDet:'Inside each category',tapCat:'Tap a category to see its details.',borSub2:'adds to income',lentSub2:'adds to expenses',fStatus:'Status',st_unpaid:'Unpaid',st_partial:'Partial',st_paid:'Paid ✓',fPaidAmt:'Amount paid',fPaidDateL:'Repaid on',fPaidDateD:'Received on',fFrom:'Borrowed from',fTo:'Lent to',fLiya:'Borrowed',fDiya:'Lent',hintLiya:'Borrowed money is added to Income. Repaying it is added to Expenses.',hintDiya:'Lent money is added to Expenses. Getting it back is added to Income.',hintDiyaOff:'Lent money is not counted in income/expenses (Settings).',markPaid:'✓ Mark paid',markUnpaid:'↺ Unpaid',needPartial:'For partial, enter an amount above 0 and below the total',vIn:'Borrowed ← {p}',vRepay:'Loan repaid → {p}',vLend:'Lent → {p}',vBack:'Loan returned ← {p}',borFlowH:'Borrow / lend settings',borFlowL:'Count money I lend as an expense, and money returned as income',fromBor:'Open borrow/lend entry',markedPaid:'Marked paid ✓',markedUnpaid:'Marked unpaid',rBtn:'PDF Report',rTitle:'Financial Report',rDl:'⬇ Download PDF',rClose:'Close',rMonth:'This month',rYear:'Full year',rAll:'All time',rGen:'Report date',rAvgDay:'Daily average',rVsPrev:'▲▼ compared with the previous period',rInsights:'Key insights',rShare:'Share',rStatus:'Budget status',rSources:'Income sources',rModes:'Payment mode',rTop:'Top 10 spending places',rMonths:'Month by month',rBor:'Borrow / lend status (as of today)',rPaid:'Repaid',rPend:'Pending',rTx:'All expenses',rIncExp:'Income vs expenses',rHint:'In the print window choose "Save as PDF"',iNone:'No entries in this period.',iRate:'Savings rate for this period: {r}%.',iNeg:'Spending exceeded income by {x}.',iTop:'Biggest category: {c} — {p}% of all spending.',iOver:'{n} categories went over budget: {l}.',iDay:'Most expensive day: {d} ({x}).',iUp:'Savings are up {x} vs the previous period.',iDn:'Savings are down {x} vs the previous period.',iBor:'Borrow/lend: {a} to receive, {b} to pay.',authSub:'Log in — your ledger follows you on every phone and laptop.',gLogin:'Continue with Google',or:'or with email',emailPh:'Email',passPh:'Password (min 6 characters)',loginB:'Log in',signupB:'Create account',toSignup:'Create a new account',toLogin:'Have an account? Log in',forgot:'Forgot password?',resetSent:'Password reset email sent ✓',needEmail:'Enter your email first',logout:'Log out',theme:'Toggle theme',saving:'Saving…',savedCloud:'Saved to cloud ✓',saveErr:'Not saved — check your internet',offline:'Offline — will save when back online',moved:'Your old data was moved to your account ✓',setupMsg:'Firebase config is not set yet. Follow the README steps and paste firebaseConfig into index.html.',lentBtn:'I lent',lentSub:'to receive',borBtn:'I borrowed',borSub:'to pay',pendTab:'Pending',allTab:'All',borListH:'Borrow / lend list',csvOut:'⬇ Export CSV',csvIn:'⬆ Import',ioTitle:'Import / Export (CSV, Excel)',ioNote:'Upload your whole budget file — every sheet of an Excel (.xlsx) file, or several CSV files at once. Expenses, income and borrow/lend are sorted automatically from the sheet/file name and columns. Entries already present are skipped.',ioPick:'Choose file(s) or click here',expAll:'⬇ All data (CSV)',expMonth:'⬇ This month (CSV)',impDone:'Imported ✓ — {e} expenses, {i} income, {b} borrow/lend',impDup:' · {d} duplicates skipped',impNone:'No valid rows found — check the Date and Amount columns',xlsxFail:'Could not read the Excel file — download the sheet as CSV and try again',reading:'Reading file…',
+expListH:'Expenses this month',bkT:'Auto backup',bkCard:'The app keeps one backup of your data in the cloud every day. If entries ever go missing, bring them back from here.',bkOpen:'View / restore backups',bkNote:'One backup per day. "Restore" adds back the entries from that day that are missing now — nothing you have now is removed.',bkCount:'{n} entries',bkMiss:'{n} missing entries',bkRestore:'Restore',bkDone:'{n} entries restored ✓',bkNone:'No backups yet. The first one is made by tomorrow.',bkErr:'Could not read backups. Update the Firebase Rules (see README).',shrinkT:'Wait! A lot of data is about to be removed',shrinkP:'This save would remove more than half of your cloud data. This usually happens because of an old tab or device. If you did not delete it yourself, choose "Stop".',shrinkNo:'Stop (safe)',shrinkYes:'Yes, I deleted it myself',stSavT:'Total savings',cashL:'Cash',lenaL:'To receive',shCatSub:'{m} · {n} entries',wherePlaces:'Where the money went',allEntries:'All entries',times:'{n}×',savTitle:'Savings breakdown',thisMonth:'This month',sinceStart:'Since the start',sCash:'Cash in hand (income − expenses)',sLena:'+ Money lent, still to receive',sTotal:'= Total savings',sDena:'− Money borrowed, still to pay',sAfter:'= After settling all loans',savNote:'Cash = income − expenses (including borrow/lend). To receive / to pay are pending loans as of today.',lenaTitle:'Who owes me',denaTitle:'Whom I owe',noNote:'No note added',expTitle:'Expenses by category',incTitle:'Income by source',rCatDet:'Inside each category',tapCat:'Tap a category to see its details.',borSub2:'adds to income',lentSub2:'adds to expenses',fStatus:'Status',st_unpaid:'Unpaid',st_partial:'Partial',st_paid:'Paid ✓',fPaidAmt:'Amount paid',fPaidDateL:'Repaid on',fPaidDateD:'Received on',fFrom:'Borrowed from',fTo:'Lent to',fLiya:'Borrowed',fDiya:'Lent',hintLiya:'Borrowed money is added to Income. Repaying it is added to Expenses.',hintDiya:'Lent money is added to Expenses. Getting it back is added to Income.',hintDiyaOff:'Lent money is not counted in income/expenses (Settings).',markPaid:'✓ Mark paid',markUnpaid:'↺ Unpaid',needPartial:'For partial, enter an amount above 0 and below the total',vIn:'Borrowed ← {p}',vRepay:'Loan repaid → {p}',vLend:'Lent → {p}',vBack:'Loan returned ← {p}',borFlowH:'Borrow / lend settings',borFlowL:'Count money I lend as an expense, and money returned as income',fromBor:'Open borrow/lend entry',markedPaid:'Marked paid ✓',markedUnpaid:'Marked unpaid',rBtn:'PDF Report',rTitle:'Financial Report',rDl:'⬇ Download PDF',rClose:'Close',rMonth:'This month',rYear:'Full year',rAll:'All time',rGen:'Report date',rAvgDay:'Daily average',rVsPrev:'▲▼ compared with the previous period',rInsights:'Key insights',rShare:'Share',rStatus:'Budget status',rSources:'Income sources',rModes:'Payment mode',rTop:'Top 10 spending places',rMonths:'Month by month',rBor:'Borrow / lend status (as of today)',rPaid:'Repaid',rPend:'Pending',rTx:'All expenses',rIncExp:'Income vs expenses',rHint:'In the print window choose "Save as PDF"',iNone:'No entries in this period.',iRate:'Savings rate for this period: {r}%.',iNeg:'Spending exceeded income by {x}.',iTop:'Biggest category: {c} — {p}% of all spending.',iOver:'{n} categories went over budget: {l}.',iDay:'Most expensive day: {d} ({x}).',iUp:'Savings are up {x} vs the previous period.',iDn:'Savings are down {x} vs the previous period.',iBor:'Borrow/lend: {a} to receive, {b} to pay.',authSub:'Log in — your ledger follows you on every phone and laptop.',gLogin:'Continue with Google',or:'or with email',emailPh:'Email',passPh:'Password (min 6 characters)',loginB:'Log in',signupB:'Create account',toSignup:'Create a new account',toLogin:'Have an account? Log in',forgot:'Forgot password?',resetSent:'Password reset email sent ✓',needEmail:'Enter your email first',logout:'Log out',theme:'Toggle theme',saving:'Saving…',savedCloud:'Saved to cloud ✓',saveErr:'Not saved — check your internet',offline:'Offline — will save when back online',moved:'Your old data was moved to your account ✓',setupMsg:'Firebase config is not set yet. Follow the README steps and paste firebaseConfig into index.html.',lentBtn:'I lent',lentSub:'to receive',borBtn:'I borrowed',borSub:'to pay',pendTab:'Pending',allTab:'All',borListH:'Borrow / lend list',csvOut:'⬇ Export CSV',csvIn:'⬆ Import',ioTitle:'Import / Export (CSV, Excel)',ioNote:'Upload your whole budget file — every sheet of an Excel (.xlsx) file, or several CSV files at once. Expenses, income and borrow/lend are sorted automatically from the sheet/file name and columns. Entries already present are skipped.',ioPick:'Choose file(s) or click here',expAll:'⬇ All data (CSV)',expMonth:'⬇ This month (CSV)',impDone:'Imported ✓ — {e} expenses, {i} income, {b} borrow/lend',impDup:' · {d} duplicates skipped',impNone:'No valid rows found — check the Date and Amount columns',xlsxFail:'Could not read the Excel file — download the sheet as CSV and try again',reading:'Reading file…',
 wd:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],
 cat:{emi:'EMI / Fees',ghar:'Rent & Bills',grocery:'Groceries',sabji:'Vegetables / Milk',travel:'Travel / Fuel',recharge:'Recharge / Internet',khana:'Eating out',family:'Family',kush:'Kush',shopping:'Shopping',personal:'Personal',udhaar:'Loans',other:'Other'}}};
 const KEY='rozana_hisaab_v1';
@@ -676,7 +681,8 @@ function migrate(){
   if(!S.months.includes(S.last))S.last=S.months[S.months.length-1];
   // entries imported with a status like "Paid" in the note are settled
   for(const b of S.bor){if(!(b.pays||[]).length&&PAIDRX.test(String(b.note||'').trim())){b.pays=[{d:b.d,amt:num(b.amt)}];b.note=''}}
-  S.v=3;
+  if(!S.del||typeof S.del!=='object')S.del={};
+  S.v=4;
 }
 let saveState='ok',saveTimer=null;
 function save(){pendingLocal=true;saveState='ing';saveStat();clearTimeout(saveTimer);saveTimer=setTimeout(()=>Cloud.push(),700)}
@@ -685,6 +691,27 @@ const cat=id=>S.cats.find(c=>c.id===id)||S.cats.find(c=>c.id==='other')||{id:'ot
 const cName=c=>c.name||L[lang].cat[c.id]||L.hi.cat[c.id]||c.id;
 function guess(desc){const k=desc.trim().toLowerCase();if(!k)return'';if(S.learn[k])return S.learn[k];const w=k.split(/\s+/)[0];if(S.learn[w])return S.learn[w];for(const[r,c]of RULES)if(r.test(k)&&S.cats.some(x=>x.id===c))return c;return''}
 function ensureMonth(k){if(!S.months.includes(k)){S.months.push(k);S.months.sort()}}
+function tomb(id){(S.del=S.del||{})[id]=Date.now()}
+function rememberMonth(k){try{if(Cloud.user)localStorage.setItem(KEY+'_last_'+Cloud.user.uid,k)}catch(_){}}
+/* Merge two copies of the data without losing anything:
+   every entry from both sides is kept; if the same entry was edited on both, the newer edit wins;
+   an entry is removed only if it was explicitly deleted (tombstone). */
+function mergeData(a,b){
+  const del={...(a.del||{}),...(b.del||{})},cut=Date.now()-180*864e5;
+  for(const k in del)if(del[k]<cut)delete del[k];
+  const m={...a,...b,del};
+  for(const k of['exp','inc','bor']){const mp=new Map();
+    for(const x of a[k]||[])mp.set(x.id,x);
+    for(const x of b[k]||[]){const o=mp.get(x.id);if(!o||(x.u||0)>=(o.u||0))mp.set(x.id,x)}
+    m[k]=[...mp.values()].filter(x=>!(del[x.id]&&del[x.id]>=(x.u||0)))}
+  const cm=new Map();for(const c of a.cats||[])cm.set(c.id,c);for(const c of b.cats||[])cm.set(c.id,c);
+  m.cats=[...cm.values()].filter(c=>!del[c.id]);
+  const oi=m.cats.findIndex(c=>c.id==='other');if(oi>=0&&oi!==m.cats.length-1)m.cats.push(m.cats.splice(oi,1)[0]);
+  m.budget={};for(const mo of new Set([...Object.keys(a.budget||{}),...Object.keys(b.budget||{})]))m.budget[mo]={...((a.budget||{})[mo]||{}),...((b.budget||{})[mo]||{})};
+  m.learn={...(a.learn||{}),...(b.learn||{})};
+  m.months=[...new Set([...(a.months||[]),...(b.months||[])])].sort();
+  return m}
+const countOf=d=>(d.exp||[]).length+(d.inc||[]).length+(d.bor||[]).length;
 
 /* ================= STATE / NAV ================= */
 let cur=S.last, tab='overview', edit={exp:null,inc:null,bor:null};
@@ -697,7 +724,7 @@ function borFlows(){const E=[],I=[];for(const b of S.bor){if(!b.d)continue;const
 const AE=()=>S.exp.concat(borFlows().E),AI=()=>S.inc.concat(borFlows().I);
 const totals=k=>{const f=a=>a.filter(x=>x.d&&x.d.startsWith(k));const inc=sum(f(AI())),exp=sum(f(AE()));return{inc,exp,sav:inc-exp,rate:inc?Math.round((inc-exp)/inc*100):0}};
 const borLeft=b=>Math.max(0,num(b.amt)-sum(b.pays||[]));
-function go(k){if(!S.months.includes(k))return;cur=k;S.last=k;save();['exp','inc','bor'].forEach(x=>{if(edit[x])resetForm(x)});$('#expForm').d.value='';$('#incForm').d.value='';render()}
+function go(k){if(!S.months.includes(k))return;cur=k;S.last=k;rememberMonth(k);['exp','inc','bor'].forEach(x=>{if(edit[x])resetForm(x)});$('#expForm').d.value='';$('#incForm').d.value='';render()}
 
 function route(){const h=location.hash.slice(1);tab=$$('.tab').some(x=>x.dataset.tab===h)?h:'overview';$$('.tab').forEach(x=>x.classList.toggle('hide',x.dataset.tab!==tab));$$('#tabs a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+tab));render()}
 window.addEventListener('hashchange',route);
@@ -786,7 +813,7 @@ ef.cat.addEventListener('change',()=>{ef.dataset.manual=ef.cat.value?'1':''});
 ef.onsubmit=e=>{e.preventDefault();
   const desc=ef.desc.value.trim(),amt=num(ef.amt.value);if(!desc||!amt)return toast(t('needAmtDesc'));
   const c=ef.cat.value||guess(desc)||'other';S.learn[desc.toLowerCase()]=c;
-  const rec={id:edit.exp||uid(),d:ef.d.value,amt,desc,cat:c,mode:ef.mode.value};
+  const rec={id:edit.exp||uid(),d:ef.d.value,amt,desc,cat:c,mode:ef.mode.value,u:Date.now()};
   if(edit.exp){S.exp=S.exp.map(x=>x.id===edit.exp?rec:x);toast(t('changed'))}else{S.exp.push(rec);toast(t('added',{x:rs(amt),d:desc}))}
   const d=ef.d.value,m=ef.mode.value;ensureMonth(d.slice(0,7));resetForm('exp');ef.d.value=d;ef.mode.value=m;cur=S.last=d.slice(0,7);save();render();ef.amt.focus()};
 $('#expCancel').onclick=()=>{resetForm('exp');render()};
@@ -803,7 +830,7 @@ function rExp(){
 /* ================= INCOME ================= */
 const nf=$('#incForm');
 nf.onsubmit=e=>{e.preventDefault();const amt=num(nf.amt.value),src=nf.src.value.trim();if(!amt||!src)return toast(t('needSrc'));
-  const rec={id:edit.inc||uid(),d:nf.d.value,amt,src,note:nf.note.value.trim()};
+  const rec={id:edit.inc||uid(),d:nf.d.value,amt,src,note:nf.note.value.trim(),u:Date.now()};
   if(edit.inc)S.inc=S.inc.map(x=>x.id===edit.inc?rec:x);else S.inc.push(rec);
   toast(t('incSaved'));const d=nf.d.value;ensureMonth(d.slice(0,7));resetForm('inc');nf.d.value=d;cur=S.last=d.slice(0,7);save();render()};
 $('#incCancel').onclick=()=>{resetForm('inc');render()};
@@ -822,7 +849,7 @@ bf.onsubmit=e=>{e.preventDefault();const amt=num(bf.amt.value),person=bf.person.
   if(st==='partial'&&!(want>0&&want<amt))return toast(t('needPartial'));
   let pays=old?(old.pays||[]).slice():[];const oldSum=sum(pays),oldD=pays.length?pays[pays.length-1].d:'';
   if(Math.abs(want-oldSum)>0.001||(want&&pd!==oldD))pays=want?[{d:pd,amt:want}]:[];
-  const rec={id:edit.bor||uid(),d:bf.d.value,type:bf.type.value,person,amt,note:bf.note.value.trim(),pays};
+  const rec={id:edit.bor||uid(),d:bf.d.value,type:bf.type.value,person,amt,note:bf.note.value.trim(),pays,u:Date.now()};
   if(old)S.bor=S.bor.map(x=>x.id===edit.bor?rec:x);else S.bor.push(rec);
   ensureMonth(rec.d.slice(0,7));pays.forEach(p=>ensureMonth(p.d.slice(0,7)));
   save();toast(t('borSaved'));const ty=bf.type.value;resetForm('bor');bf.type.value=ty;syncSeg();render()};
@@ -853,10 +880,11 @@ function rBor(){
 }
 document.addEventListener('click',e=>{
   const mp=e.target.closest('[data-mp]'),mu=e.target.closest('[data-mu]'),gb=e.target.closest('[data-gob]');
-  if(mp){const b=S.bor.find(x=>x.id===mp.dataset.mp),l=borLeft(b);if(l){(b.pays=b.pays||[]).push({d:today(),amt:l});ensureMonth(thisM())}save();toast(t('markedPaid'));render()}
-  if(mu){const b=S.bor.find(x=>x.id===mu.dataset.mu);b.pays=[];save();toast(t('markedUnpaid'));render()}
+  if(mp){const b=S.bor.find(x=>x.id===mp.dataset.mp),l=borLeft(b);b.u=Date.now();if(l){(b.pays=b.pays||[]).push({d:today(),amt:l});ensureMonth(thisM())}save();toast(t('markedPaid'));render()}
+  if(mu){const b=S.bor.find(x=>x.id===mu.dataset.mu);b.pays=[];b.u=Date.now();save();toast(t('markedUnpaid'));render()}
   if(gb){const id=gb.dataset.gob;location.hash='udhaar';setTimeout(()=>{const x=document.querySelector(`[data-ed="bor"][data-id="${CSS.escape(id)}"]`);if(x)x.click()},60)}
 });
+$('#bkBtn').onclick=showBackups;
 $('#borFlowT').onchange=e=>{S.borFlow=e.target.checked;save();render()};
 
 /* ================= BUDGET ================= */
@@ -890,7 +918,7 @@ function drawHist(){
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){go(g.dataset.go);location.hash='overview'}});
 $('#delM').onclick=e=>{const b=e.currentTarget;if(S.months.length<2)return toast(t('lastMonth'));
   if(!b.dataset.armed){b.dataset.armed=1;b.textContent=t('delSure',{m:mLab(cur)});setTimeout(()=>{if(b.dataset.armed){delete b.dataset.armed;b.textContent=t('delM',{m:mLab(cur)})}},3500);return}
-  const k=cur,i=S.months.indexOf(k);S.exp=S.exp.filter(x=>!x.d.startsWith(k));S.inc=S.inc.filter(x=>!x.d.startsWith(k));delete S.budget[k];S.months.splice(i,1);
+  const k=cur,i=S.months.indexOf(k);[...S.exp,...S.inc].forEach(x=>{if(x.d.startsWith(k))tomb(x.id)});S.exp=S.exp.filter(x=>!x.d.startsWith(k));S.inc=S.inc.filter(x=>!x.d.startsWith(k));delete S.budget[k];S.months.splice(i,1);
   toast(t('monthDeleted',{m:mLab(k)}));go(S.months[Math.max(0,i-1)])};
 
 /* ================= SETTINGS ================= */
@@ -985,7 +1013,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-csvout]');
   csvOut(k==='bor'?`hisaab-udhaar-${today()}.csv`:`hisaab-${k==='exp'?'kharch':'aamdani'}-${cur}.csv`,exRows[k](k==='bor'?S.bor:inM(S[k])))});
 $('#expAll').onclick=()=>csvOut(`hisaab-full-${today()}.csv`,[...exRows.exp(S.exp),...exRows.inc(S.inc),...exRows.bor(S.bor)]);
 $('#expMonth').onclick=()=>csvOut(`hisaab-${cur}.csv`,[...exRows.exp(inM(S.exp)),...exRows.inc(inM(S.inc))]);
-let wipeArm=0;$('#wipe').onclick=e=>{const b=e.currentTarget;if(!wipeArm){wipeArm=1;b.textContent=t('sure');setTimeout(()=>{wipeArm=0;b.textContent=t('wipe')},3500);return}S=blank();cur=S.last;save();wipeArm=0;b.textContent=t('wipe');toast(t('wiped'));render()};
+let wipeArm=0;$('#wipe').onclick=e=>{const b=e.currentTarget;if(!wipeArm){wipeArm=1;b.textContent=t('sure');setTimeout(()=>{wipeArm=0;b.textContent=t('wipe')},3500);return}{const dl={...(S.del||{})};[...S.exp,...S.inc,...S.bor].forEach(x=>dl[x.id]=Date.now());S=blank();S.del=dl}cur=S.last;save();wipeArm=0;b.textContent=t('wipe');toast(t('wiped'));render()};
 $('#demo').onclick=()=>{const k='2026-11',D=[[1,25,'Danik Bhaskar'],[1,420,'Train Ticket'],[1,51,'Rapido'],[1,70,'Platform'],[1,560,'Kush for bus ticket and train'],[3,60,'Litti Chokha'],[3,60,'Petrol'],[3,20,'Jalebi'],[3,300,'Kush'],[3,264,'Meesho'],[4,50,'Litti Chokha'],[4,20,'Gaurav Kirana'],[4,1500,'Papa ji'],[4,35,'Kirana samne'],[4,10000,'Papa ji'],[4,60,'Petrol'],[5,100,'Kush'],[5,20,'Kush'],[5,120,'Petrol'],[6,20,'Kush'],[6,60,'Litti Chokha'],[7,181,'Kush']];
   D.forEach(([d,amt,desc])=>S.exp.push({id:uid(),d:k+'-'+p2(d),amt,desc,cat:guess(desc)||'other',mode:'UPI'}));
   S.inc.push({id:uid(),d:k+'-01',amt:40000,src:'Salary',note:'Sample'});
@@ -1006,11 +1034,11 @@ document.addEventListener('click',e=>{
     $('#'+k+'Card').scrollIntoView({behavior:'smooth',block:'start'});f.amt.focus();return}
   const dl=e.target.closest('[data-del]');
   if(dl){if(delArm!==dl){delArm=dl;dl.textContent='✓?';dl.style.color='var(--bad)';setTimeout(()=>{if(delArm===dl){delArm=null;dl.textContent='🗑';dl.style.color=''}},3000);return}
-    const k=dl.dataset.del;S[k]=lists[k]().filter(x=>x.id!==dl.dataset.id);delArm=null;save();toast(t('deleted'));render();return}
+    const k=dl.dataset.del;tomb(dl.dataset.id);S[k]=lists[k]().filter(x=>x.id!==dl.dataset.id);delArm=null;save();toast(t('deleted'));render();return}
   const fu=e.target.closest('[data-full]');
-  if(fu){const b=S.bor.find(x=>x.id===fu.dataset.full);const l=borLeft(b);if(l)(b.pays=b.pays||[]).push({d:today(),amt:l});save();toast(t('settled'));render();return}
+  if(fu){const b=S.bor.find(x=>x.id===fu.dataset.full);const l=borLeft(b);b.u=Date.now();if(l)(b.pays=b.pays||[]).push({d:today(),amt:l});save();toast(t('settled'));render();return}
   const cd=e.target.closest('[data-cdel]');
-  if(cd){const id=cd.dataset.cdel;S.exp.forEach(x=>{if(x.cat===id)x.cat='other'});S.cats=S.cats.filter(c=>c.id!==id);Object.keys(S.learn).forEach(k=>{if(S.learn[k]===id)delete S.learn[k]});save();render()}
+  if(cd){const id=cd.dataset.cdel;S.exp.forEach(x=>{if(x.cat===id){x.cat='other';x.u=Date.now()}});tomb(id);S.cats=S.cats.filter(c=>c.id!==id);Object.keys(S.learn).forEach(k=>{if(S.learn[k]===id)delete S.learn[k]});save();render()}
 });
 
 const ro=new ResizeObserver(()=>{if(tab==='overview')drawDays();if(tab==='history')drawHist()});
@@ -1057,7 +1085,7 @@ const Cloud={
   onUser(u){
     if(this.unsub){this.unsub();this.unsub=null}
     this.user=u;this.ref=null;
-    if(!u){S=blank();cur=S.last;document.body.classList.add('locked');showAuth(false);return}
+    if(!u){S=blank();cur=S.last;this.lastJson='';this.bkDay='';document.body.classList.add('locked');showAuth(false);return}
     $('#auth').classList.add('hide');$('#boot').classList.remove('hide');
     const F=this.F;this.ref=F.doc(this.db,'users',u.uid);let first=true;
     this.unsub=F.onSnapshot(this.ref,{includeMetadataChanges:false},snap=>{
@@ -1067,23 +1095,61 @@ const Cloud={
         if(!raw&&snap.metadata.fromCache)return; // new device offline: wait for server, never overwrite cloud with blank
         first=false;let moved=false;
         if(raw)S=JSON.parse(raw);else{let old=null;try{old=JSON.parse(localStorage.getItem(KEY))}catch(_){}S=old||blank();moved=!!old}
-        migrate();cur=S.last;const j=JSON.stringify(S);
-        if(j!==raw){this.lastJson='';this.push()}else this.lastJson=j;
+        migrate();cur=S.last;try{const l=localStorage.getItem(KEY+'_last_'+u.uid);if(l&&S.months.includes(l))cur=l}catch(_){}
+        const j=JSON.stringify(S);this.lastJson=raw||'';if(j!==raw)this.push();
         try{localStorage.removeItem(KEY)}catch(_){}
         openApp(u);if(moved)setTimeout(()=>toast(t('moved'),4000),400);return}
-      if(raw&&raw!==this.lastJson&&!pendingLocal){S=JSON.parse(raw);migrate();this.lastJson=raw;if(!S.months.includes(cur))cur=S.last;render()}
+      if(raw&&raw!==this.lastJson){if(pendingLocal||this.pushing){/* local edits waiting: push() will merge */}else{S=JSON.parse(raw);migrate();this.lastJson=raw;if(!S.months.includes(cur))cur=S.last;render()}}
     },()=>{saveState='err';saveStat()});
   },
   async push(){
-    pendingLocal=false;if(!this.ref)return;const j=JSON.stringify(S);
-    if(j===this.lastJson){saveState='ok';saveStat();return}
-    this.lastJson=j;saveState=navigator.onLine?'ing':'off';saveStat();
-    try{await this.F.setDoc(this.ref,{data:j,updated:this.F.serverTimestamp(),v:3});if(this.lastJson===j)saveState='ok'}catch(e){saveState='err';console.error(e)}
-    saveStat();
-  }
+    if(!this.ref)return;
+    if(this.pushing){this.again=true;return}
+    const snapJ=JSON.stringify(S);
+    if(snapJ===this.lastJson){pendingLocal=false;saveState='ok';saveStat();return}
+    this.pushing=true;pendingLocal=false;saveState=navigator.onLine?'ing':'off';saveStat();
+    const F=this.F;
+    try{
+      const out=await F.runTransaction(this.db,async tx=>{
+        const snap=await tx.get(this.ref);const raw=snap.exists()?snap.data().data:null;
+        let data=JSON.parse(snapJ);
+        if(raw&&raw!==this.lastJson){data=mergeData(JSON.parse(raw),data)}   // someone else changed the cloud: merge, don't overwrite
+        const rem=raw?JSON.parse(raw):null;
+        if(rem&&countOf(rem)>5&&countOf(data)<countOf(rem)*0.5&&!this.allowShrink)throw Object.assign(new Error('shrink'),{code:'shrink'});
+        data.rev=((rem&&rem.rev)||0)+1;const j=JSON.stringify(data);
+        tx.set(this.ref,{data:j,updated:F.serverTimestamp(),v:4});return{data,j,raw}});
+      this.allowShrink=false;this.lastJson=out.j;
+      if(!pendingLocal&&JSON.stringify(S)===snapJ&&out.j!==snapJ){S=out.data;migrate();this.lastJson=JSON.stringify(S)===out.j?out.j:this.lastJson;render()}
+      saveState='ok';this.backup(out.j);
+    }catch(e){console.error(e);
+      if(e&&e.code==='shrink'){saveState='err';saveStat();this.pushing=false;askShrink();return}
+      saveState=navigator.onLine?'err':'off';pendingLocal=true;clearTimeout(this.rt);this.rt=setTimeout(()=>this.push(),navigator.onLine?8000:30000)}
+    this.pushing=false;saveStat();
+    if(this.again){this.again=false;this.push()}
+  },
+  async backup(j){ // restore point: at most one per hour per device (keeps 60 days)
+    const k=today()+'_'+p2(new Date().getHours()),n=countOf(JSON.parse(j));if(this.bkKey===k&&n<this.bkN)return;this.bkKey=k;this.bkN=n;
+    try{const F=this.F;await F.setDoc(F.doc(this.db,'users',this.user.uid,'backups',k),{data:j,at:F.serverTimestamp()})}catch(e){console.warn('backup',e)}
+  },
+  async listBackups(){const F=this.F,qs=await F.getDocs(F.collection(this.db,'users',this.user.uid,'backups'));const old=new Date(Date.now()-60*864e5).toISOString().slice(0,10),out=[];
+    for(const d of qs.docs){if(d.id<old){try{await F.deleteDoc(d.ref||F.doc(this.db,'users',this.user.uid,'backups',d.id))}catch(_){}}else out.push({id:d.id,data:d.data().data})}return out.sort((a,b)=>b.id.localeCompare(a.id))}
 };
-window.addEventListener('online',()=>{if(saveState==='off'){saveState='ing';saveStat()}});
+window.addEventListener('online',()=>{if(saveState==='off'||pendingLocal){Cloud.push()}});
 window.addEventListener('offline',()=>{if(saveState==='ing'){saveState='off';saveStat()}});
+function askShrink(){openSheet(esc(t('shrinkT')),`<p>${t('shrinkP')}</p><div class="ract" style="justify-content:flex-start;margin-top:12px"><button class="qb" id="shrinkNo">${t('shrinkNo')}</button><button class="qb" style="color:var(--bad)" id="shrinkYes">${t('shrinkYes')}</button></div>`);
+  $('#shrinkYes').onclick=()=>{Cloud.allowShrink=true;closeSheet();Cloud.push()};
+  $('#shrinkNo').onclick=()=>{closeSheet();Cloud.lastJson='';location.reload()}}
+async function showBackups(){openSheet(esc(t('bkT')),`<div class="spin" style="margin:20px auto"></div>`);let list=[];
+  try{list=await Cloud.listBackups()}catch(e){$('#shB').innerHTML=`<p class="empty">${t('bkErr')}</p>`;return}
+  const now=countOf(S);
+  $('#shB').innerHTML=`<p class="note">${t('bkNote')}</p>`+(list.length?list.map(b=>{let d=null;try{d=JSON.parse(b.data)}catch(_){}if(!d)return'';const n=countOf(d),miss=[...(d.exp||[]),...(d.inc||[]),...(d.bor||[])].filter(x=>!lists.exp().concat(lists.inc(),lists.bor()).some(y=>y.id===x.id)).length;
+    return`<div class="kv"><span><b>${dmy(b.id.slice(0,10))}${b.id.length>10?' · '+b.id.slice(11)+':00':''}</b> <small>${t('bkCount',{n})}${miss?' · '+t('bkMiss',{n:miss}):''}</small></span><button class="qb ${miss?'ok':''}" data-restore="${esc(b.id)}">${t('bkRestore')}</button></div>`}).join(''):`<p class="empty">${t('bkNone')}</p>`);
+  $('#shB').onclick=e=>{const r=e.target.closest('[data-restore]');if(!r)return;const b=list.find(x=>x.id===r.dataset.restore);if(!b)return;
+    const d=JSON.parse(b.data);let n=0;
+    for(const k of['exp','inc','bor'])for(const x of d[k]||[])if(!S[k].some(y=>y.id===x.id)){S[k].push({...x,u:Date.now()});if(S.del)delete S.del[x.id];n++}
+    for(const c of d.cats||[])if(!S.cats.some(y=>y.id===c.id)){const oi=S.cats.findIndex(y=>y.id==='other');S.cats.splice(oi<0?S.cats.length:oi,0,c)}
+    for(const mo in d.budget||{})S.budget[mo]={...(d.budget[mo]||{}),...(S.budget[mo]||{})};
+    migrate();save();render();closeSheet();toast(t('bkDone',{n}),4500)}}
 function showAuth(missing){$('#boot').classList.add('hide');$('#auth').classList.remove('hide');$('#setupMsg').classList.toggle('hide',!missing);
   $$('#auth .gbtn,#eForm button,#eForm input').forEach(x=>x.disabled=missing);authMode(authIsSignup)}
 function openApp(u){document.body.classList.remove('locked');$('#boot').classList.add('hide');$('#auth').classList.add('hide');
