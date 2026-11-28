@@ -210,6 +210,53 @@ body.locked header,body.locked main{display:none}
 @media(max-width:760px){.stats.three{grid-template-columns:minmax(0,1fr)}}
 .logo>span>span:first-child{color:var(--ink)}
 @media(max-width:420px){.stat{padding:12px}.stat .ico{width:34px;height:34px}}
+
+.ovbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.ovbar h2{margin:0;font-size:22px;letter-spacing:-.02em}
+.btn svg{vertical-align:-3px;margin-right:6px}
+#rep{position:fixed;inset:0;z-index:60;background:rgba(8,10,16,.72);backdrop-filter:blur(4px);overflow:auto;padding:14px 12px 40px}
+.rtool{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;max-width:860px;margin:0 auto 14px;background:var(--card);padding:10px;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.rtool .seg{flex:1 1 280px}
+.paper{--pi:#141821;--pm:#5d6675;--pl:#e4e7ec;--pa:#3b6cf6;color:#141821;background:#fff;max-width:860px;margin:0 auto;padding:40px 44px;border-radius:10px;font:13px/1.5 Inter,system-ui,sans-serif;color-scheme:light}
+.paper h1{font-size:23px;margin:6px 0 2px;letter-spacing:-.02em;color:var(--pi)}
+.paper h3{font-size:14px;margin:24px 0 8px;color:var(--pi);break-after:avoid}
+.paper section{break-inside:avoid}.paper section.rbreak{break-inside:auto}
+.rhead{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;border-bottom:3px solid var(--pa);padding-bottom:14px;margin-bottom:18px}
+.rbrand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--pa);font-size:13px}
+.rmark{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,#3b6cf6,#7c5cff);font-size:14px}
+.rmut{color:var(--pm);font-size:12px}
+.rk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.rk.rk3{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:10px}
+.rk>div{border:1px solid var(--pl);border-radius:10px;padding:10px 12px;background:#fafbfc}
+.rk span{display:block;font-size:11px;color:var(--pm)}
+.rk b{display:block;font-size:19px;color:var(--pi);white-space:nowrap}
+.rk small{font-size:11px;color:var(--pm)}
+.paper .pg{color:#12803f!important}.paper .pb{color:#d0343a!important}
+.rins{margin:0;padding-left:18px}.rins li{margin:3px 0}
+.rchart{width:100%;height:auto;display:block}.rchart text{fill:#8a93a3;font-size:10px}
+.lg{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}
+.paper table{width:100%;border-collapse:collapse;font-size:12px;color:var(--pi)}
+.paper th{font-size:10.5px;color:var(--pm);font-weight:600;text-transform:none;background:#f4f6f9;padding:6px 8px;border-bottom:1px solid var(--pl);text-align:right;white-space:nowrap}
+.paper td{padding:6px 8px;border-bottom:1px solid var(--pl);text-align:right;white-space:nowrap;color:var(--pi)}
+.paper th:first-child,.paper td:first-child,.paper th:nth-child(2),.paper td:nth-child(2){text-align:left}
+.paper .rtx td:nth-child(3),.paper .rtx td:nth-child(4),.paper .rtx th:nth-child(3),.paper .rtx th:nth-child(4){text-align:left}
+.paper td.wrap{white-space:normal;text-align:left}
+.paper tr.rtot td{font-weight:700;border-top:2px solid var(--pi);border-bottom:0}
+.paper thead{display:table-header-group}.paper tr{break-inside:avoid}
+.rbar{height:7px;background:#eef1f5;border-radius:4px;overflow:hidden}.rbar i{display:block;height:100%;border-radius:4px}
+.r2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.rfoot{margin-top:28px;padding-top:10px;border-top:1px solid var(--pl);color:var(--pm);font-size:11px;text-align:center}
+@media(max-width:640px){.paper{padding:20px 16px}.rk{grid-template-columns:repeat(2,minmax(0,1fr))}.r2{grid-template-columns:minmax(0,1fr)}.paper table{font-size:11px}.paper td,.paper th{padding:5px 4px}.rhead{flex-direction:column;align-items:flex-start}.rhead>div:last-child{text-align:left!important}}
+@media print{
+  @page{size:A4;margin:12mm}
+  :root,:root[data-theme]{color-scheme:light!important}
+  html,body{background:#fff!important;background-image:none!important;min-height:0}
+  body>*:not(#rep){display:none!important}
+  #rep{position:static;background:none;backdrop-filter:none;padding:0;overflow:visible}
+  .rtool{display:none!important}
+  .paper{max-width:none;padding:0;border-radius:0;box-shadow:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
 </style>
 </head>
 <body class="locked">
@@ -259,6 +306,7 @@ body.locked header,body.locked main{display:none}
 
 <main>
   <section data-tab="overview" class="tab">
+    <div class="ovbar"><h2 id="ovTitle"></h2><button class="btn pri" data-rep><span data-t="rBtn"></span></button></div>
     <div class="stats" id="ovStats"></div>
     <div class="g2" style="margin-top:14px">
       <div class="card"><h2><span data-t="ovCats"></span><small data-t="ovCatsS"></small></h2><div id="ovCats"></div></div>
@@ -343,7 +391,7 @@ body.locked header,body.locked main{display:none}
 
   <section data-tab="history" class="tab">
     <div class="card">
-      <h2><span data-t="histTitle"></span><small data-t="histSub"></small></h2>
+      <div class="chead"><h2><span data-t="histTitle"></span><small data-t="histSub"></small></h2><button class="btn sm" data-rep><span data-t="rBtn"></span></button></div>
       <div class="fig" style="height:240px"><svg id="histChart"></svg></div>
       <div class="scroll"><table id="histTable"></table></div>
       <div class="tools" style="margin-top:12px"><button class="btn sm danger" id="delM"></button></div>
@@ -388,6 +436,14 @@ body.locked header,body.locked main{display:none}
     </div>
   </section>
 </main>
+<div id="rep" class="hide" role="dialog" aria-modal="true">
+  <div class="rtool">
+    <div class="seg sm" id="repSeg"><button type="button" data-v="month" data-t="rMonth"></button><button type="button" data-v="year" data-t="rYear"></button><button type="button" data-v="all" data-t="rAll"></button></div>
+    <button class="btn pri" id="repDl" data-t="rDl"></button>
+    <button class="btn" id="repClose" data-t="rClose"></button>
+  </div>
+  <div class="paper" id="repBody"></div>
+</div>
 <div id="toast" role="status"></div>
 <input type="file" id="impAny" multiple accept=".csv,.xlsx,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" class="hide">
 
@@ -434,7 +490,7 @@ hMonth:'Mahina',hRate:'Rate',hEnt:'Entries',kul:'Kul',legend:'hara = aamdani · 
 badBackup:'Ye sahi backup file nahi hai',restored:'Backup wapas aa gaya ✓',imported:'{n} entries import ho gayi ✓',noRows:'Koi sahi row nahi mili — Date aur Rs. column check karein',
 sure:'Pakka? Dobara dabayein',wiped:'Sab saaf',demoAdded:'Sample data jud gaya — Settings se mita sakte hain',editEntry:'Entry badlein',deleted:'Hata diya',
 newMonthAdded:'{m} shuru ✓ (budget pichle mahine se copy)',delSure:'Pakka? {m} ki saari entries hat jayengi',lastMonth:'Kam se kam ek mahina rehna chahiye',monthDeleted:'{m} hata diya',noName:'(bina naam)',
-expListH:'Is mahine ke kharch',authSub:'Login karein — aapka hisaab har phone aur laptop par saath rahega.',gLogin:'Google se login karein',or:'ya email se',emailPh:'Email',passPh:'Password (kam se kam 6 akshar)',loginB:'Login',signupB:'Account banayein',toSignup:'Naya account banayein',toLogin:'Pehle se account hai? Login',forgot:'Password bhool gaye?',resetSent:'Password reset email bhej diya ✓',needEmail:'Pehle email likhein',logout:'Logout',theme:'Theme badlein',saving:'Save ho raha hai…',savedCloud:'Cloud mein save ✓',saveErr:'Save nahi hua — internet check karein',offline:'Offline — internet aate hi save hoga',moved:'Purana data aapke account mein aa gaya ✓',setupMsg:'Firebase config abhi nahi daala gaya. README ke steps follow karke index.html mein firebaseConfig paste karein.',lentBtn:'Maine diya',lentSub:'mujhe lena hai',borBtn:'Maine liya',borSub:'mujhe dena hai',pendTab:'Baaki',allTab:'Sab',borListH:'Entries',csvOut:'⬇ CSV Export',csvIn:'⬆ Import',ioTitle:'Import / Export (CSV, Excel)',ioNote:'Apni poori budget file daalein — Excel (.xlsx) ki har sheet ya ek saath kai CSV files. Sheet/file ka naam aur columns dekh kar Kharch, Aamdani aur Udhaar apne aap sahi jagah jayenge. Same entry dobara nahi judti.',ioPick:'File(s) chunein ya yahan click karein',expAll:'⬇ Poora data (CSV)',expMonth:'⬇ Is mahine ka (CSV)',impDone:'Import ho gaya ✓ — {e} kharch, {i} aamdani, {b} udhaar',impDup:' · {d} duplicate chhode',impNone:'Koi sahi row nahi mili — Date aur Amount column check karein',xlsxFail:'Excel file padh nahi paye — sheet ko CSV mein download karke try karein',reading:'File padh rahe hain…',
+expListH:'Is mahine ke kharch',rBtn:'PDF Report',rTitle:'Hisaab Report',rDl:'⬇ PDF Download',rClose:'Band karein',rMonth:'Ye mahina',rYear:'Poora saal',rAll:'Shuru se ab tak',rGen:'Report ki date',rAvgDay:'Rozana ausat',rVsPrev:'▲▼ pichle period ke mukable',rInsights:'Mukhya baatein',rShare:'Hissa',rStatus:'Budget sthiti',rSources:'Aamdani ke source',rModes:'Payment mode',rTop:'Sabse zyada kahan kharch hua (Top 10)',rMonths:'Mahine-wise hisaab',rBor:'Udhaar ki sthiti (aaj tak)',rPaid:'Wapas',rPend:'Baaki',rTx:'Saare kharch',rIncExp:'Aamdani vs Kharch',rHint:'Print window mein "Save as PDF" chunein',iNone:'Is period mein koi entry nahi hai.',iRate:'Is period ka savings rate {r}% raha.',iNeg:'Kharch aamdani se {x} zyada raha — dhyan dein.',iTop:'Sabse zyada kharch {c} par hua — kul kharch ka {p}%.',iOver:'{n} category budget se upar gayi: {l}.',iDay:'Sabse mehenga din {d} raha ({x}).',iUp:'Bachat pichle period se {x} zyada hai.',iDn:'Bachat pichle period se {x} kam hai.',iBor:'Udhaar: {a} lena baaki hai, {b} dena baaki hai.',authSub:'Login karein — aapka hisaab har phone aur laptop par saath rahega.',gLogin:'Google se login karein',or:'ya email se',emailPh:'Email',passPh:'Password (kam se kam 6 akshar)',loginB:'Login',signupB:'Account banayein',toSignup:'Naya account banayein',toLogin:'Pehle se account hai? Login',forgot:'Password bhool gaye?',resetSent:'Password reset email bhej diya ✓',needEmail:'Pehle email likhein',logout:'Logout',theme:'Theme badlein',saving:'Save ho raha hai…',savedCloud:'Cloud mein save ✓',saveErr:'Save nahi hua — internet check karein',offline:'Offline — internet aate hi save hoga',moved:'Purana data aapke account mein aa gaya ✓',setupMsg:'Firebase config abhi nahi daala gaya. README ke steps follow karke index.html mein firebaseConfig paste karein.',lentBtn:'Maine diya',lentSub:'mujhe lena hai',borBtn:'Maine liya',borSub:'mujhe dena hai',pendTab:'Baaki',allTab:'Sab',borListH:'Entries',csvOut:'⬇ CSV Export',csvIn:'⬆ Import',ioTitle:'Import / Export (CSV, Excel)',ioNote:'Apni poori budget file daalein — Excel (.xlsx) ki har sheet ya ek saath kai CSV files. Sheet/file ka naam aur columns dekh kar Kharch, Aamdani aur Udhaar apne aap sahi jagah jayenge. Same entry dobara nahi judti.',ioPick:'File(s) chunein ya yahan click karein',expAll:'⬇ Poora data (CSV)',expMonth:'⬇ Is mahine ka (CSV)',impDone:'Import ho gaya ✓ — {e} kharch, {i} aamdani, {b} udhaar',impDup:' · {d} duplicate chhode',impNone:'Koi sahi row nahi mili — Date aur Amount column check karein',xlsxFail:'Excel file padh nahi paye — sheet ko CSV mein download karke try karein',reading:'File padh rahe hain…',
 wd:['Ravivar','Somvar','Mangalvar','Budhvar','Guruvar','Shukravar','Shanivar'],
 cat:{emi:'EMI / Fees',ghar:'Rent & Bills',grocery:'Grocery / Kirana',sabji:'Sabji / Doodh',travel:'Travel / Petrol',recharge:'Recharge / Net',khana:'Bahar ka Khana',family:'Family / Ghar ko',kush:'Kush',shopping:'Shopping',personal:'Personal',other:'Other'}},
 en:{appA:'Daily',appB:'Ledger',prevM:'Previous month',nextM:'Next month',pickM:'Choose month',newM:'+ New month',langBtn:'हिंदी',saved:'All saved ✓',saveOff:'Browser storage is off — download a backup',
@@ -463,7 +519,7 @@ hMonth:'Month',hRate:'Rate',hEnt:'Entries',kul:'Total',legend:'green = income ·
 badBackup:'Not a valid backup file',restored:'Backup restored ✓',imported:'{n} entries imported ✓',noRows:'No valid rows — check the Date and Amount columns',
 sure:'Sure? Tap again',wiped:'All data erased',demoAdded:'Sample data added — erase it from Settings',editEntry:'Edit entry',deleted:'Deleted',
 newMonthAdded:'{m} started ✓ (budget copied from last month)',delSure:'Sure? All {m} entries will be deleted',lastMonth:'At least one month must remain',monthDeleted:'{m} deleted',noName:'(no name)',
-expListH:'Expenses this month',authSub:'Log in — your ledger follows you on every phone and laptop.',gLogin:'Continue with Google',or:'or with email',emailPh:'Email',passPh:'Password (min 6 characters)',loginB:'Log in',signupB:'Create account',toSignup:'Create a new account',toLogin:'Have an account? Log in',forgot:'Forgot password?',resetSent:'Password reset email sent ✓',needEmail:'Enter your email first',logout:'Log out',theme:'Toggle theme',saving:'Saving…',savedCloud:'Saved to cloud ✓',saveErr:'Not saved — check your internet',offline:'Offline — will save when back online',moved:'Your old data was moved to your account ✓',setupMsg:'Firebase config is not set yet. Follow the README steps and paste firebaseConfig into index.html.',lentBtn:'I lent',lentSub:'to receive',borBtn:'I borrowed',borSub:'to pay',pendTab:'Pending',allTab:'All',borListH:'Entries',csvOut:'⬇ Export CSV',csvIn:'⬆ Import',ioTitle:'Import / Export (CSV, Excel)',ioNote:'Upload your whole budget file — every sheet of an Excel (.xlsx) file, or several CSV files at once. Expenses, income and borrow/lend are sorted automatically from the sheet/file name and columns. Entries already present are skipped.',ioPick:'Choose file(s) or click here',expAll:'⬇ All data (CSV)',expMonth:'⬇ This month (CSV)',impDone:'Imported ✓ — {e} expenses, {i} income, {b} borrow/lend',impDup:' · {d} duplicates skipped',impNone:'No valid rows found — check the Date and Amount columns',xlsxFail:'Could not read the Excel file — download the sheet as CSV and try again',reading:'Reading file…',
+expListH:'Expenses this month',rBtn:'PDF Report',rTitle:'Financial Report',rDl:'⬇ Download PDF',rClose:'Close',rMonth:'This month',rYear:'Full year',rAll:'All time',rGen:'Report date',rAvgDay:'Daily average',rVsPrev:'▲▼ compared with the previous period',rInsights:'Key insights',rShare:'Share',rStatus:'Budget status',rSources:'Income sources',rModes:'Payment mode',rTop:'Top 10 spending places',rMonths:'Month by month',rBor:'Borrow / lend status (as of today)',rPaid:'Repaid',rPend:'Pending',rTx:'All expenses',rIncExp:'Income vs expenses',rHint:'In the print window choose "Save as PDF"',iNone:'No entries in this period.',iRate:'Savings rate for this period: {r}%.',iNeg:'Spending exceeded income by {x}.',iTop:'Biggest category: {c} — {p}% of all spending.',iOver:'{n} categories went over budget: {l}.',iDay:'Most expensive day: {d} ({x}).',iUp:'Savings are up {x} vs the previous period.',iDn:'Savings are down {x} vs the previous period.',iBor:'Borrow/lend: {a} to receive, {b} to pay.',authSub:'Log in — your ledger follows you on every phone and laptop.',gLogin:'Continue with Google',or:'or with email',emailPh:'Email',passPh:'Password (min 6 characters)',loginB:'Log in',signupB:'Create account',toSignup:'Create a new account',toLogin:'Have an account? Log in',forgot:'Forgot password?',resetSent:'Password reset email sent ✓',needEmail:'Enter your email first',logout:'Log out',theme:'Toggle theme',saving:'Saving…',savedCloud:'Saved to cloud ✓',saveErr:'Not saved — check your internet',offline:'Offline — will save when back online',moved:'Your old data was moved to your account ✓',setupMsg:'Firebase config is not set yet. Follow the README steps and paste firebaseConfig into index.html.',lentBtn:'I lent',lentSub:'to receive',borBtn:'I borrowed',borSub:'to pay',pendTab:'Pending',allTab:'All',borListH:'Entries',csvOut:'⬇ Export CSV',csvIn:'⬆ Import',ioTitle:'Import / Export (CSV, Excel)',ioNote:'Upload your whole budget file — every sheet of an Excel (.xlsx) file, or several CSV files at once. Expenses, income and borrow/lend are sorted automatically from the sheet/file name and columns. Entries already present are skipped.',ioPick:'Choose file(s) or click here',expAll:'⬇ All data (CSV)',expMonth:'⬇ This month (CSV)',impDone:'Imported ✓ — {e} expenses, {i} income, {b} borrow/lend',impDup:' · {d} duplicates skipped',impNone:'No valid rows found — check the Date and Amount columns',xlsxFail:'Could not read the Excel file — download the sheet as CSV and try again',reading:'Reading file…',
 wd:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],
 cat:{emi:'EMI / Fees',ghar:'Rent & Bills',grocery:'Groceries',sabji:'Vegetables / Milk',travel:'Travel / Fuel',recharge:'Recharge / Internet',khana:'Eating out',family:'Family',kush:'Kush',shopping:'Shopping',personal:'Personal',other:'Other'}}};
 const KEY='rozana_hisaab_v1';
@@ -531,7 +587,7 @@ $('#newM').onclick=()=>{const last=S.months[S.months.length-1],k=addM(last,1);en
 function setTheme(x){if(x)document.documentElement.dataset.theme=x;else delete document.documentElement.dataset.theme;try{localStorage.setItem(KEY+'_theme',x||'')}catch(_){}}
 try{setTheme(localStorage.getItem(KEY+'_theme')||'')}catch(_){}
 $('#themeBtn').onclick=()=>{const x=document.documentElement.dataset.theme;const dark=x?x==='dark':matchMedia('(prefers-color-scheme:dark)').matches;setTheme(dark?'light':'dark')};
-function setLang(l){lang=l;try{localStorage.setItem(KEY+'_lang',l)}catch(_){}applyStatic();render()}
+function setLang(l){lang=l;try{localStorage.setItem(KEY+'_lang',l)}catch(_){}applyStatic();render();if(!$('#rep').classList.contains('hide'))buildRep()}
 $('#langBtn').onclick=()=>setLang(lang==='hi'?'en':'hi');
 document.addEventListener('click',e=>{const b=e.target.closest('[data-lang]');if(b)setLang(b.dataset.lang)});
 function applyStatic(){
@@ -568,6 +624,7 @@ const defDate=()=>cur===thisM()?today():cur+'-01';
 /* ================= OVERVIEW ================= */
 const ppl=a=>{const n=new Set(a.map(b=>b.person)).size;return n===1?t('onePerson'):t('nPeople',{n})};
 function rOverview(){
+  $('#ovTitle').textContent=mLab(cur);
   const tt=totals(cur),pk=S.months[S.months.indexOf(cur)-1],p=pk?totals(pk):null;
   const pend=S.bor.filter(b=>borLeft(b)>0),di=pend.filter(b=>b.type==='diya'),li=pend.filter(b=>b.type==='liya');
   const ch=(a,b,goodUp)=>{if(!p||!b)return'<small>&nbsp;</small>';const x=a-b;return x?`<small class="${(x>0)===goodUp?'up':'dn'}">${x>0?'↑':'↓'} ${t('vsPrev',{x:rs(Math.abs(x))})}</small>`:`<small>${t('same')}</small>`};
@@ -902,6 +959,90 @@ $('#aForgot').onclick=async()=>{const U=Cloud.U,em=$('#eForm').email.value.trim(
 $('#langBtn2').onclick=()=>setLang(lang==='hi'?'en':'hi');
 $('#umBtn').onclick=()=>$('#umMenu').classList.toggle('hide');
 $('#logout').onclick=async()=>{$('#umMenu').classList.add('hide');clearTimeout(saveTimer);if(pendingLocal)await Cloud.push();if(Cloud.au)await Cloud.U.signOut(Cloud.au)};
+
+/* ================= PDF REPORT ================= */
+let repP='month';
+const RI='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M12 18v-6M9 15l3 3 3-3"/></svg>';
+$$('[data-rep]').forEach(b=>b.insertAdjacentHTML('afterbegin',RI));
+const dIso=x=>x.getFullYear()+'-'+p2(x.getMonth()+1)+'-'+p2(x.getDate());
+const dDiff=(a,b)=>Math.round((new Date(b+'T00:00')-new Date(a+'T00:00'))/864e5)+1;
+function openRep(){closeDD();$('#rep').classList.remove('hide');document.body.style.overflow='hidden';buildRep();$('#rep').scrollTop=0}
+function closeRep(){$('#rep').classList.add('hide');document.body.style.overflow=''}
+document.addEventListener('click',e=>{if(e.target.closest('[data-rep]'))openRep();const b=e.target.closest('#repSeg [data-v]');if(b){repP=b.dataset.v;buildRep()}});
+$('#repClose').onclick=closeRep;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#rep').classList.contains('hide')&&!ddOpen)closeRep()});
+let repName='';
+$('#repDl').onclick=()=>{const old=document.title;document.title=repName;const back=()=>{document.title=old;removeEventListener('afterprint',back)};addEventListener('afterprint',back);toast(t('rHint'),3500);setTimeout(()=>window.print(),60)};
+function buildRep(){
+  $$('#repSeg [data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===repP));
+  const P=repP,yr=cur.slice(0,4),td=today(),ty=td.slice(0,4);
+  const inR=P==='month'?d=>d.startsWith(cur):P==='year'?d=>d.startsWith(yr):()=>true;
+  const inPrev=P==='month'?d=>d.startsWith(addM(cur,-1)):P==='year'?d=>d.startsWith(String(+yr-1)):null;
+  const label=P==='month'?mLab(cur):P==='year'?yr:t('rAll');
+  repName='Hisaab-Report-'+label.replace(/\s+/g,'-');
+  const E=S.exp.filter(x=>x.d&&inR(x.d)),I=S.inc.filter(x=>x.d&&inR(x.d));
+  const ti=sum(I),te=sum(E),sv=ti-te,rate=ti?Math.round(sv/ti*100):0;
+  let pv=null;if(inPrev){const pi=sum(S.inc.filter(x=>x.d&&inPrev(x.d))),pe=sum(S.exp.filter(x=>x.d&&inPrev(x.d)));if(pi||pe)pv={inc:pi,exp:pe,sav:pi-pe}}
+  // days for daily average
+  let st,en;if(P==='month'){st=cur+'-01';const last=cur+'-'+p2(new Date(+yr,+cur.slice(5),0).getDate());en=cur===thisM()?td:last}
+  else if(P==='year'){st=yr+'-01-01';en=yr===ty?td:yr+'-12-31'}else{const ds=[...S.exp,...S.inc].map(x=>x.d).filter(Boolean).sort();st=ds[0]||td;en=td>ds[ds.length-1]?td:(ds[ds.length-1]||td)}
+  const days=Math.max(1,dDiff(st,en<st?st:en)),avg=te/days;
+  const delta=(a,b,goodUp)=>{if(b==null)return'';const x=a-b;if(!x)return`<small>${t('same')}</small>`;return`<small class="${(x>0)===goodUp?'pg':'pb'}">${x>0?'▲':'▼'} ${rs(Math.abs(x))}</small>`};
+  // categories + budget
+  const bud={};Object.entries(S.budget).forEach(([k,v])=>{if(inR(k+'-01'))Object.entries(v||{}).forEach(([c,a])=>bud[c]=(bud[c]||0)+num(a))});
+  const cats=S.cats.map(c=>({c,s:sum(E.filter(e=>cat(e.cat).id===c.id)),b:bud[c.id]||0})).filter(r=>r.s||r.b).sort((a,b)=>b.s-a.s);
+  const cmax=Math.max(1,...cats.map(r=>r.s));
+  const over=cats.filter(r=>r.b&&r.s>r.b);
+  // sources, top, modes
+  const grp=(a,f)=>{const o={};a.forEach(x=>{const k=f(x);o[k]=(o[k]||0)+num(x.amt)});return Object.entries(o).sort((a,b)=>b[1]-a[1])};
+  const src=grp(I,x=>x.src.trim()),top=grp(E,x=>x.desc.trim()).slice(0,10),modes=grp(E,x=>x.mode||'—');
+  // day map
+  const byDay={};E.forEach(e=>byDay[e.d]=(byDay[e.d]||0)+num(e.amt));const maxDay=Object.entries(byDay).sort((a,b)=>b[1]-a[1])[0];
+  // borrow (as of today)
+  const pend=S.bor.filter(b=>borLeft(b)>0),lena=sum(pend.filter(b=>b.type==='diya'),borLeft),dena=sum(pend.filter(b=>b.type==='liya'),borLeft);
+  // insights
+  const ins=[];
+  if(!E.length&&!I.length)ins.push(t('iNone'));
+  else{
+    if(ti)ins.push(t('iRate',{r:rate}));
+    if(sv<0)ins.push(t('iNeg',{x:rs(-sv)}));
+    if(cats[0]&&te)ins.push(t('iTop',{c:cName(cats[0].c),p:Math.round(cats[0].s/te*100)}));
+    if(over.length)ins.push(t('iOver',{n:over.length,l:over.map(r=>cName(r.c)+' (+'+rs(r.s-r.b)+')').join(', ')}));
+    if(maxDay)ins.push(t('iDay',{d:dLab(maxDay[0]),x:rs(maxDay[1])}));
+    if(pv){const x=sv-pv.sav;if(x>0)ins.push(t('iUp',{x:rs(x)}));else if(x<0)ins.push(t('iDn',{x:rs(-x)}))}
+  }
+  if(lena||dena)ins.push(t('iBor',{a:rs(lena),b:rs(dena)}));
+  // chart
+  let chart='',chTitle='';const W=740,H=170,bot=20,top0=16,ch=H-bot-top0;
+  if(P==='month'){chTitle=t('ovDaily');const n=new Date(+yr,+cur.slice(5),0).getDate(),v=Array.from({length:n},(_,i)=>byDay[cur+'-'+p2(i+1)]||0),mx=Math.max(1,...v),bw=W/n;
+    chart=v.map((x,i)=>{const h=x/mx*ch;return`<rect x="${(i*bw+bw*.18).toFixed(1)}" y="${(H-bot-h).toFixed(1)}" width="${(bw*.64).toFixed(1)}" height="${h.toFixed(1)}" rx="1.5" fill="#3b6cf6"/>`+((i%3===0||i===n-1)?`<text x="${(i*bw+bw/2).toFixed(1)}" y="${H-5}" text-anchor="middle">${i+1}</text>`:'')}).join('')+(te?`<line x1="0" x2="${W}" y1="${(H-bot-avg/mx*ch).toFixed(1)}" y2="${(H-bot-avg/mx*ch).toFixed(1)}" stroke="#98a2b3" stroke-dasharray="4 4"/><text x="${W}" y="${(H-bot-avg/mx*ch-4).toFixed(1)}" text-anchor="end">${esc(t('avg',{x:cpt(avg)}))}</text>`:'')}
+  else{chTitle=t('rIncExp');const ms=S.months.filter(k=>inR(k+'-01')).slice(-24),ts=ms.map(totals),mx=Math.max(1,...ts.map(x=>Math.max(x.inc,x.exp))),bw=W/Math.max(ms.length,6),w=Math.min(18,bw*.32);
+    chart=ms.map((k,i)=>{const x=ts[i],cx=bw*i+bw/2,hi=x.inc/mx*ch,he=x.exp/mx*ch;return`<rect x="${(cx-w-1).toFixed(1)}" y="${(H-bot-hi).toFixed(1)}" width="${w.toFixed(1)}" height="${hi.toFixed(1)}" rx="2" fill="#12a150"/><rect x="${(cx+1).toFixed(1)}" y="${(H-bot-he).toFixed(1)}" width="${w.toFixed(1)}" height="${he.toFixed(1)}" rx="2" fill="#3b6cf6"/><text x="${cx.toFixed(1)}" y="${H-5}" text-anchor="middle">${MN[+k.slice(5)-1].slice(0,3)}${P==='all'?" '"+k.slice(2,4):''}</text>`}).join('')}
+  const u=Cloud.user,who=u?(u.displayName||u.email||''):'';
+  const tbl=(head,rows,cls='')=>`<table class="${cls}"><thead><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table>`;
+  const monthRows=P!=='month'?S.months.filter(k=>inR(k+'-01')).map(k=>{const x=totals(k);return`<tr><td>${mLab(k)}</td><td>${rs(x.inc)}</td><td>${rs(x.exp)}</td><td class="${x.sav<0?'pb':'pg'}">${rs(x.sav)}</td><td>${x.inc?x.rate+'%':'—'}</td></tr>`}):[];
+  $('#repBody').innerHTML=`
+  <div class="rhead"><div><div class="rbrand"><span class="rmark">₹</span>${esc(t('appA')+' '+t('appB'))}</div><h1>${esc(t('rTitle'))} — ${esc(label)}</h1><div class="rmut">${esc(who)}</div></div><div class="rmut" style="text-align:right">${esc(t('rGen'))}<br><b>${dmy(td)}</b></div></div>
+  <section><div class="rk">
+    <div><span>${t('stInc')}</span><b class="pg">${rs(ti)}</b>${delta(ti,pv?.inc,true)}</div>
+    <div><span>${t('stExp')}</span><b class="pb">${rs(te)}</b>${delta(te,pv?.exp,false)}</div>
+    <div><span>${t('stSav')}</span><b class="${sv<0?'pb':''}">${rs(sv)}</b>${delta(sv,pv?.sav,true)}</div>
+    <div><span>Savings rate</span><b>${ti?rate+'%':'—'}</b><small>${esc(t('rAvgDay'))}: ${rs(Math.round(avg))}</small></div>
+  </div>${pv?`<p class="rmut" style="margin:6px 0 0">${esc(t('rVsPrev'))}</p>`:''}</section>
+  <section><h3>${t('rInsights')}</h3><ul class="rins">${ins.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>
+  ${E.length||P!=='month'?`<section><h3>${esc(chTitle)}</h3><svg class="rchart" viewBox="0 0 ${W} ${H}">${chart}</svg>${P!=='month'?`<div class="rmut"><i class="lg" style="background:#12a150"></i>${t('stInc')} &nbsp; <i class="lg" style="background:#3b6cf6"></i>${t('stExp')}</div>`:''}</section>`:''}
+  ${cats.length?`<section><h3>${t('ovCats')}</h3>${tbl([t('bCat'),t('bSpent'),t('rShare'),'',t('tBud'),t('rStatus')],cats.map(({c,s,b})=>`<tr><td><i class="lg" style="background:${esc(c.color)}"></i>${esc(cName(c))}</td><td>${rs(s)}</td><td>${te?Math.round(s/te*100):0}%</td><td style="width:22%"><div class="rbar"><i style="width:${(s/cmax*100).toFixed(1)}%;background:${esc(c.color)}"></i></div></td><td>${b?rs(b):'—'}</td><td class="${b&&s>b?'pb':b?'pg':''}">${b?(s>b?t('over',{x:rs(s-b)}):t('left',{x:rs(b-s)})):'—'}</td></tr>`).concat(`<tr class="rtot"><td>${t('kul')}</td><td>${rs(te)}</td><td>100%</td><td></td><td>${Object.values(bud).some(Boolean)?rs(Object.values(bud).reduce((a,v)=>a+v,0)):'—'}</td><td></td></tr>`))}</section>`:''}
+  <div class="r2">
+    ${src.length?`<section><h3>${t('rSources')}</h3>${tbl([t('fSrc'),t('fRs'),t('rShare')],src.map(([k,v])=>`<tr><td>${esc(k)}</td><td>${rs(v)}</td><td>${ti?Math.round(v/ti*100):0}%</td></tr>`))}</section>`:''}
+    ${modes.length?`<section><h3>${t('rModes')}</h3>${tbl([t('fMode'),t('fRs'),t('rShare')],modes.map(([k,v])=>`<tr><td>${esc(k)}</td><td>${rs(v)}</td><td>${te?Math.round(v/te*100):0}%</td></tr>`))}</section>`:''}
+  </div>
+  ${top.length?`<section><h3>${t('rTop')}</h3>${tbl(['#',t('fDesc'),t('fRs'),t('rShare')],top.map(([k,v],i)=>`<tr><td>${i+1}</td><td>${esc(k)}</td><td>${rs(v)}</td><td>${te?Math.round(v/te*100):0}%</td></tr>`))}</section>`:''}
+  ${monthRows.length?`<section><h3>${t('rMonths')}</h3>${tbl([t('hMonth'),t('stInc'),t('stExp'),t('stSav'),t('hRate')],monthRows)}</section>`:''}
+  <section><h3>${t('rBor')}</h3><div class="rk rk3"><div><span>${t('mLena')}</span><b class="pg">${rs(lena)}</b></div><div><span>${t('mDena')}</span><b class="pb">${rs(dena)}</b></div><div><span>${t('net')}</span><b>${rs(lena-dena)}</b></div></div>
+    ${pend.length?tbl([t('fDate'),t('fPerson'),t('fType'),t('fRs'),t('rPaid'),t('rPend'),t('fNote')],pend.sort((a,b)=>a.d.localeCompare(b.d)).map(b=>`<tr><td>${dmy(b.d)}</td><td>${esc(b.person)}</td><td>${t(b.type==='diya'?'lentBtn':'borBtn')}</td><td>${rs(b.amt)}</td><td>${rs(sum(b.pays||[]))}</td><td class="${b.type==='diya'?'pg':'pb'}"><b>${rs(borLeft(b))}</b></td><td class="wrap">${esc(b.note||'')}</td></tr>`)):`<p class="rmut">${t('allClear')}</p>`}</section>
+  ${P==='month'&&E.length?`<section class="rbreak"><h3>${t('rTx')} (${E.length})</h3>${tbl([t('fDate'),t('fDesc'),t('fCat'),t('fMode'),t('fRs')],E.slice().sort((a,b)=>a.d.localeCompare(b.d)).map(e=>`<tr><td>${dmy(e.d)}</td><td class="wrap">${esc(e.desc)}</td><td>${esc(cName(cat(e.cat)))}</td><td>${esc(e.mode||'')}</td><td>${rs(e.amt)}</td></tr>`).concat(`<tr class="rtot"><td colspan="4">${t('kul')}</td><td>${rs(te)}</td></tr>`),'rtx')}</section>`:''}
+  <div class="rfoot">${esc(t('appA')+' '+t('appB'))} · ${esc(label)} · ${dmy(td)}</div>`;
+}
 
 applyStatic();enhanceAll();Cloud.start();
 }
