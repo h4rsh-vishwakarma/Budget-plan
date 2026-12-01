@@ -364,6 +364,66 @@ body.locked header,body.locked main{display:none}
 @media(max-width:600px){.stats:not(.three){grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stats:not(.three) .stat[data-sheet=sav]{grid-column:1/-1;order:-1}.stat{padding:13px}.stat .ico{width:30px;height:30px}}
 .stat.clk::after{top:14px;right:14px}
 @media(max-width:420px){.stat{padding:14px}.stat b{font-size:clamp(17px,13cqi,24px)}}
+
+.g2e{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px;align-items:stretch}
+.hero{background:var(--card);border:1px solid color-mix(in srgb,var(--acc) 35%,var(--line));border-radius:var(--r);box-shadow:var(--shadow);padding:22px;display:flex;flex-direction:column;gap:12px}
+.hl{font-size:13.5px;color:var(--mut);font-weight:600}
+.hbig{font-size:clamp(36px,6vw,56px);font-weight:800;letter-spacing:-.025em;line-height:1}
+.hchg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.hp{padding:3px 10px;border-radius:999px;font-weight:700;font-size:13px}.hp.pos{background:color-mix(in srgb,var(--good) 16%,transparent);color:var(--good)}.hp.neg{background:color-mix(in srgb,var(--bad) 16%,transparent);color:var(--bad)}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.hgrid>*{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:10px 12px;display:grid;text-decoration:none;color:inherit;cursor:pointer}
+.hgrid>*:hover{border-color:var(--acc)}
+.hgrid span{font-size:12px;color:var(--mut)}.hgrid b{font-size:clamp(15px,2vw,19px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hnet{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px dashed var(--line);padding-top:10px}.hnet b{font-size:20px;color:var(--acc)}
+.jour{display:flex;flex-direction:column}
+.jbars{flex:1;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:10px;align-items:end;min-height:200px}
+.jb{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;background:none;border:0;cursor:pointer;color:inherit;padding:0;min-width:0}
+.jb b{font-size:13px}.jb small{font-size:11px;font-weight:700}.jb span{font-size:12px;color:var(--mut);white-space:nowrap}
+.jb i{display:block;width:62%;max-width:70px;border-radius:9px 9px 3px 3px;background:color-mix(in srgb,var(--acc) 45%,var(--card2));max-height:120px}
+.jb.on i{background:var(--acc)}
+.efc{border-color:color-mix(in srgb,var(--warn) 40%,var(--line))}
+.efh{display:flex;align-items:center;gap:10px}.efh h2{margin:0!important}
+.efi .ico,.efi{display:grid;place-items:center}.efi svg{width:18px;height:18px}.efi{width:36px;height:36px;border-radius:11px;background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
+.efi .ico{background:none;width:auto;height:auto}
+.efbig{font-size:clamp(32px,5vw,44px);font-weight:800;color:var(--warn);letter-spacing:-.02em;margin:8px 0 4px}
+.x.sm{width:24px;height:24px;font-size:15px;vertical-align:middle}
+.an{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.an>div{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:11px 13px;display:grid;container-type:inline-size}
+.an span,.an small{font-size:12px;color:var(--mut)}.an b{font-size:clamp(16px,11cqi,21px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.an b.warn,.kpis b.warn{color:var(--warn)}.an b.acc,.kpis b.acc{color:var(--acc)}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+@media(max-width:1100px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:560px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpis .stat{grid-template-columns:minmax(0,1fr);grid-template-areas:"l" "v" "s"}
+.d7{position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;align-items:end;height:200px}
+.d7b{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;background:none;border:0;cursor:pointer;color:inherit;padding:0;min-width:0}
+.d7b small{font-size:11px;font-weight:700}.d7b span{font-size:11.5px;color:var(--mut)}
+.d7b i{display:block;width:68%;border-radius:7px 7px 2px 2px;background:var(--acc);max-height:150px}
+.d7avg{position:absolute;left:0;right:0;border-top:2px dashed var(--mut);pointer-events:none;opacity:.7}
+.cmp{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);font-size:14px}
+.cmp>*{padding:9px 4px;border-top:1px solid var(--line)}.cmp>b{text-align:right;white-space:nowrap}
+.cmp>:nth-child(-n+3){border-top:0;font-size:12px;color:var(--mut)}
+.mtab{min-width:860px}.mtab td,.mtab th{text-align:right}.mtab td:first-child,.mtab th:first-child{text-align:left}
+.mtab tfoot td{font-weight:700;border-top:2px solid var(--ink)}
+@media(max-width:600px){.an{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.jbars{min-height:170px}.d7{height:170px}}
+
+.pgT{margin:0;font-size:24px;letter-spacing:-.02em}
+.amw{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+.amw>.amp{flex:1 1 300px}.amw>#amLedger{flex:999 1 560px;min-width:0}
+.amrow{width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:3px 12px;align-items:center;text-align:left;padding:12px;margin-bottom:8px;border-radius:14px;border:1px solid var(--line);background:var(--card2);cursor:pointer;color:inherit;font:inherit}
+.amrow .av{grid-row:span 3}.amrow small{grid-column:2/-1;font-size:12px;color:var(--mut)}.amrow .track{grid-column:2/-1;height:6px}
+.amrow.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 10%,var(--card2))}
+.amh{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;margin-bottom:12px}
+.amh .av{width:46px;height:46px;font-size:19px}.amh>div:nth-child(2){display:grid}
+.amname{font-size:19px!important;font-weight:700!important;padding:0 6px!important;min-height:38px!important}
+.amb{display:grid;justify-items:end}.amb b{font-size:clamp(22px,3vw,30px);color:var(--warn);white-space:nowrap}
+.amf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;align-items:end;background:var(--card2);border:1px dashed var(--line);border-radius:16px;padding:14px;margin:6px 0 12px}
+.amft{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}
+.amf .amnote{grid-column:span 2}
+.amf #amTy{grid-column:span 2}
+#amNew{flex-wrap:nowrap}#amNew input{flex:1 1 auto;width:auto}
+.amt th,.amt td{text-align:left}.amt .num{text-align:right}.amt tr.on td{background:color-mix(in srgb,var(--warn) 10%,transparent)}
+@media(max-width:600px){.amf .amnote,.amf #amTy{grid-column:1/-1}.amh{grid-template-columns:auto minmax(0,1fr)}.amb{grid-column:1/-1;justify-items:start}}
 </style>
 </head>
 <body class="locked">
@@ -405,6 +465,7 @@ body.locked header,body.locked main{display:none}
     <a href="#kharch" data-t="tExp"></a>
     <a href="#aamdani" data-t="tInc"></a>
     <a href="#udhaar" data-t="tBor"></a>
+    <a href="#amanat" data-t="tAm"></a>
     <a href="#budget" data-t="tBud"></a>
     <a href="#history" data-t="tHist"></a>
     <a href="#settings" data-t="tSet"></a>
@@ -414,14 +475,17 @@ body.locked header,body.locked main{display:none}
 <main>
   <section data-tab="overview" class="tab">
     <div class="ovbar"><h2 id="ovTitle"></h2><button class="btn pri" data-rep><span data-t="rBtn"></span></button></div>
+    <div class="g2e hrow" id="dHero"></div>
     <div class="stats" id="ovStats"></div>
-    <div class="g2" style="margin-top:14px">
+    <div id="dMid" style="display:grid;gap:16px"></div>
+    <div class="g2">
       <div class="card"><h2><span data-t="ovCats"></span><small data-t="ovCatsS"></small></h2><div id="ovCats"></div></div>
       <div style="display:grid;gap:14px">
         <div class="card"><h2 data-t="ovDaily"></h2><div class="fig"><svg id="dayChart"></svg></div></div>
         <div class="card"><h2 data-t="ovTop"></h2><div id="ovTop"></div></div>
       </div>
     </div>
+    <div class="card" id="dTable"></div>
   </section>
 
   <section data-tab="kharch" class="tab">
@@ -460,6 +524,16 @@ body.locked header,body.locked main{display:none}
       <datalist id="srcList"></datalist>
     </div>
     <div class="card"><div class="chead"><h2 data-t="incMonth"></h2><div class="tools"><button class="btn sm" data-csvout="inc" data-t="csvOut"></button><button class="btn sm" data-csvin="inc" data-t="csvIn"></button></div></div><div id="incList"></div></div>
+  </section>
+
+  <section data-tab="amanat" class="tab">
+    <div><h2 class="pgT" data-t="amTitle"></h2><p class="note" style="margin:4px 0 0" data-t="amSub"></p></div>
+    <div class="stats three" id="amStats"></div>
+    <div class="amw">
+      <div class="card amp"><h2 data-t="amWho"></h2><div id="amPeople"></div>
+        <form id="amNew" class="tools" style="margin-top:12px" autocomplete="off"><input name="pname" data-tp="amNewPh" required><button class="btn" type="submit" data-t="addCat"></button></form></div>
+      <div class="card" id="amLedger"></div>
+    </div>
   </section>
 
   <section data-tab="udhaar" class="tab">
@@ -515,6 +589,11 @@ body.locked header,body.locked main{display:none}
         <form class="tools" id="catForm" style="margin-top:10px"><input name="cname" data-tp="newCat" required><button class="btn" type="submit" data-t="addCat"></button></form>
       </div>
       <div style="display:grid;gap:14px">
+        <div class="card">
+          <h2 data-t="opT"></h2>
+          <p class="note" data-t="opP"></p>
+          <div class="form inc" style="grid-template-columns:1fr 1fr"><label class="f"><span data-t="cashL"></span><input type="number" id="opCash" min="0" step="any" inputmode="decimal" placeholder="0"></label><label class="f"><span data-t="efL"></span><input type="number" id="opFund" min="0" step="any" inputmode="decimal" placeholder="0"></label></div>
+        </div>
         <div class="card">
           <h2 data-t="fixCatH"></h2>
           <p class="note" data-t="fixCatP"></p>
@@ -614,9 +693,9 @@ hMonth:'Mahina',hRate:'Rate',hEnt:'Entries',kul:'Kul',legend:'hara = aamdani · 
 badBackup:'Ye sahi backup file nahi hai',restored:'Backup wapas aa gaya ✓',imported:'{n} entries import ho gayi ✓',noRows:'Koi sahi row nahi mili — Date aur Rs. column check karein',
 sure:'Pakka? Dobara dabayein',wiped:'Sab saaf',demoAdded:'Sample data jud gaya — Settings se mita sakte hain',editEntry:'Entry badlein',deleted:'Hata diya',
 newMonthAdded:'{m} shuru ✓ (budget pichle mahine se copy)',delSure:'Pakka? {m} ki saari entries hat jayengi',lastMonth:'Kam se kam ek mahina rehna chahiye',monthDeleted:'{m} hata diya',noName:'(bina naam)',
-expListH:'Is mahine ke kharch',fixCatH:'Category theek karein',fixCatP:'"Other" mein padi entries ko unke naam ke hisaab se sahi category mein daalein (jaise Petrol → Travel). Jo entries aapne khud Other rakhi hain aur jinka naam kisi category se nahi milta, wo waise hi rahengi.',fixBtn:'{n} entries ki category lagayein',fixInfo:'Other mein kul {n} entries',fixNone:'Theek karne layak koi entry nahi mili',fixDone:'{n} entries sahi category mein chali gayi ✓',bkT:'Auto backup',bkCard:'App har din aapke data ka ek backup cloud mein rakhta hai. Koi entry gayab ho jaaye to yahan se wapas laayein.',bkOpen:'Backups dekhein / wapas laayein',bkNote:'Har din ka ek backup. "Wapas laayein" dabane par us din ki jo entries abhi gayab hain, wo jud jayengi — abhi ki koi entry nahi hategi.',bkCount:'{n} entries',bkMiss:'{n} gayab entries',bkRestore:'Wapas laayein',bkDone:'{n} entries wapas aa gayi ✓',bkNone:'Abhi koi backup nahi bana. Pehla backup kal tak ban jayega.',bkErr:'Backups padh nahi paye. Firebase Rules update karein (README dekhein).',shrinkT:'Ruko! Bahut saara data hat raha hai',shrinkP:'Is save se cloud ka aadhe se zyada data hat jayega. Aisa aksar purane tab/device ki wajah se hota hai. Agar aapne khud data nahi mitaya, to "Rok do" dabayein.',shrinkNo:'Rok do (safe)',shrinkYes:'Haan, maine khud mitaya hai',stSavT:'Kul bachat',cashL:'Cash',lenaL:'Lena baaki',shCatSub:'{m} · {n} entry',wherePlaces:'Kahan kitna kharch hua',allEntries:'Saari entries',times:'{n} baar',savTitle:'Bachat ka hisaab',thisMonth:'Is mahine',sinceStart:'Shuru se ab tak',sCash:'Haath mein cash (aamdani − kharch)',sLena:'+ Udhaar jo lena baaki hai',sTotal:'= Kul bachat',sDena:'− Udhaar jo dena baaki hai',sAfter:'= Sab udhaar chukane ke baad',savNote:'Cash = aamdani − kharch (udhaar ke len-den samet). Lena/dena aaj tak ka baaki udhaar hai.',lenaTitle:'Mujhe kisse lena hai',denaTitle:'Mujhe kisko dena hai',noNote:'Koi note nahi likha',expTitle:'Kharch — category-wise',incTitle:'Aamdani — kahan se aayi',rCatDet:'Category ke andar kahan kitna',tapCat:'Kisi category par click karke uski details dekhein.',borSub2:'Aamdani mein judega',lentSub2:'Kharch mein judega',fStatus:'Status',st_unpaid:'Unpaid',st_partial:'Partial',st_paid:'Paid ✓',fPaidAmt:'Kitna chuka/mila',fPaidDateL:'Kab chukaya',fPaidDateD:'Kab wapas mila',fFrom:'Kisse liya',fTo:'Kisko diya',fLiya:'Liya',fDiya:'Diya',hintLiya:'Liya hua paisa Aamdani mein judega. Chukane par wo Kharch mein judega.',hintDiya:'Diya hua paisa Kharch mein judega. Wapas milne par Aamdani mein judega.',hintDiyaOff:'Diya hua udhaar aamdani/kharch mein nahi gina ja raha (Settings).',markPaid:'✓ Paid karein',markUnpaid:'↺ Unpaid',needPartial:'Partial ke liye 0 se zyada aur kul se kam amount likhein',vIn:'Udhaar liya ← {p}',vRepay:'Udhaar chukaya → {p}',vLend:'Udhaar diya → {p}',vBack:'Udhaar wapas mila ← {p}',borFlowH:'Udhaar settings',borFlowL:'Diya hua udhaar Kharch mein, aur wapas mila paisa Aamdani mein ginein',fromBor:'Udhaar entry kholein',markedPaid:'Paid mark ho gaya ✓',markedUnpaid:'Unpaid mark ho gaya',rBtn:'PDF Report',rTitle:'Hisaab Report',rDl:'⬇ PDF Download',rClose:'Band karein',rMonth:'Ye mahina',rYear:'Poora saal',rAll:'Shuru se ab tak',rGen:'Report ki date',rAvgDay:'Rozana ausat',rVsPrev:'▲▼ pichle period ke mukable',rInsights:'Mukhya baatein',rShare:'Hissa',rStatus:'Budget sthiti',rSources:'Aamdani ke source',rModes:'Payment mode',rTop:'Sabse zyada kahan kharch hua (Top 10)',rMonths:'Mahine-wise hisaab',rBor:'Udhaar ki sthiti (aaj tak)',rPaid:'Wapas',rPend:'Baaki',rTx:'Saare kharch',rIncExp:'Aamdani vs Kharch',rHint:'Print window mein "Save as PDF" chunein',iNone:'Is period mein koi entry nahi hai.',iRate:'Is period ka savings rate {r}% raha.',iNeg:'Kharch aamdani se {x} zyada raha — dhyan dein.',iTop:'Sabse zyada kharch {c} par hua — kul kharch ka {p}%.',iOver:'{n} category budget se upar gayi: {l}.',iDay:'Sabse mehenga din {d} raha ({x}).',iUp:'Bachat pichle period se {x} zyada hai.',iDn:'Bachat pichle period se {x} kam hai.',iBor:'Udhaar: {a} lena baaki hai, {b} dena baaki hai.',authSub:'Login karein — aapka hisaab har phone aur laptop par saath rahega.',gLogin:'Google se login karein',or:'ya email se',emailPh:'Email',passPh:'Password (kam se kam 6 akshar)',loginB:'Login',signupB:'Account banayein',toSignup:'Naya account banayein',toLogin:'Pehle se account hai? Login',forgot:'Password bhool gaye?',resetSent:'Password reset email bhej diya ✓',needEmail:'Pehle email likhein',logout:'Logout',theme:'Theme badlein',saving:'Save ho raha hai…',savedCloud:'Cloud mein save ✓',saveErr:'Save nahi hua — internet check karein',offline:'Offline — internet aate hi save hoga',moved:'Purana data aapke account mein aa gaya ✓',setupMsg:'Firebase config abhi nahi daala gaya. README ke steps follow karke index.html mein firebaseConfig paste karein.',lentBtn:'Maine diya',lentSub:'mujhe lena hai',borBtn:'Maine liya',borSub:'mujhe dena hai',pendTab:'Baaki',allTab:'Sab',borListH:'Udhaar ki list',csvOut:'⬇ CSV Export',csvIn:'⬆ Import',ioTitle:'Import / Export (CSV, Excel)',ioNote:'Apni poori budget file daalein — Excel (.xlsx) ki har sheet ya ek saath kai CSV files. Sheet/file ka naam aur columns dekh kar Kharch, Aamdani aur Udhaar apne aap sahi jagah jayenge. Same entry dobara nahi judti.',ioPick:'File(s) chunein ya yahan click karein',expAll:'⬇ Poora data (CSV)',expMonth:'⬇ Is mahine ka (CSV)',impDone:'Import ho gaya ✓ — {e} kharch, {i} aamdani, {b} udhaar',impDup:' · {d} duplicate chhode',impNone:'Koi sahi row nahi mili — Date aur Amount column check karein',xlsxFail:'Excel file padh nahi paye — sheet ko CSV mein download karke try karein',reading:'File padh rahe hain…',
+expListH:'Is mahine ke kharch',tAm:"Amanat",amTitle:"Amanat — dusron ka paisa mere paas",amSub:"Kisi ne paisa rakhne ko diya, aur jab maange tab wapas. Ye aamdani ya kharch mein nahi ginta.",amWho:"Kiska kitna",amNewPh:"Naye vyakti ka naam",amHeld:"Dusron ka paisa abhi mere paas",amIn:"Kul jama hua",amOut:"Kul wapas diya",amPeopleN:"{n} log · Kul sampatti se ghatega",amSince:"shuru se ab tak",amWhen:"jab-jab maanga",amReturnedOf:"{a} rakha · {b} wapas",amLeft:"Abhi baaki (inka paisa mere paas)",amGave:"Inhone diya",amRet:"Maine wapas diya",amBal:"Baaki",amNewE:"Nayi entry — {p}",amEditE:"Entry badlein",amNone:"Abhi koi vyakti nahi. Naam likh kar jodein.",amNoE:"Abhi koi entry nahi — upar se pehli entry jodein.",amDelP:"Is vyakti ko hatayein",amSaved:"Amanat save ✓",toAm:"Amanat mein badlein",toAmDone:"{p} ki amanat mein jod diya ✓",amNoteEx:"Jaise: dawai ke liye maange",dNow:"Abhi aapke paas · {d} tak",dThisM:"is mahine",dWas:"Pichle mahine ke ant ({d}) tha {a} → ab {b}",efL:"Emergency Fund",denaL:"Dena baaki",amL:"Amanat (dusron ka)",dNet:"Kul sampatti (sab chukane ke baad)",dJour:"Balance ka safar",dJourS:"har mahine ke ant ka cash",dSavF:"Bachat (fund samet)",aToday:"Aaj ka kharch",aAvgCur:"Is mahine rozana ausat",aAvgPrev:"Pichle mahine rozana ausat",aAvgAll:"Shuru se rozana ausat",aMaxDay:"Sabse mehenga din",aZero:"Bina kharch wale din",aVsAvg:"Aaj ausat se",aAbove:"ausat se zyada",aBelow:"ausat se kam ✓",aDays:"{n} din",aMonSp:"Is mahine kharch",aMonAvg:"Mahine ka ausat kharch",aMonths:"{n} poore mahine",aMaxMon:"Sabse mehenga mahina",aBestSav:"Sabse zyada bachat",aIncAvg:"Mahine ki ausat aamdani",aProj:"Mahine ka andaza",aProjS:"is raftaar se",aActual:"asli kharch",aYInc:"{y} aamdani",aYExp:"{y} kharch",aYSav:"{y} bachat",aUpto:"{m} tak ka hisaab",aNoFund:"fund ke bina",aWithFund:"fund samet",aInYear:"saal mein ab tak",aRate:"Savings rate",aSavAvg:"Mahine ki ausat bachat",aDayAvg:"Rozana ausat",perDay:"/din",efOut:"Fund se nikala",efThisM:"Is mahine fund mein (net)",efIn:"+ Fund mein daalein",efOutB:"Fund se nikaalein",efNote:"\"Saving\" / Emergency Fund category ki entries yahan jama hoti hain — kharch mein nahi, bachat mein ginti hain.",efInPh:"Jaise: Saving",efOutPh:"Jaise: hospital ke liye",efNet:"net jama",anT:"Analytics",an_din:"Din",an_mahina:"Mahina",an_saal:"Saal",d7:"Pichle 7 din ka kharch",d7S:"dotted line = rozana ausat {x}",d7N:"Peela = aakhri din · kisi din par click → us din ki entries",dCmp:"Pichla mahina vs is mahina",dSoFar:"abhi tak",dProj:"Isi raftaar se is mahine ka andaza kharch: {x}",dTab:"Mahine-dar-mahina balance",dTabS:"pichle mahine ka ant = agle mahine ki shuruaat",dOpen:"Shuru ka cash",dClose:"Ant ka cash",dAvgRow:"Ausat / mahina",dCashChg:"= Cash mein badlav",dBalAt:"{d} ko balance",opT:"Shuruaati balance",opP:"App shuru karne se pehle aapke paas kitna cash (bank + haath) aur Emergency Fund tha. Isse \"Abhi aapke paas\" asli balance jaisa dikhega.",savNote2:"Cash = shuruaati balance + aamdani − kharch − fund mein daala + fund se nikala ± amanat. Amanat dusron ka paisa hai, isliye Kul sampatti se ghataya jata hai.",fixCatH:'Category theek karein',fixCatP:'"Other" mein padi entries ko unke naam ke hisaab se sahi category mein daalein (jaise Petrol → Travel). Jo entries aapne khud Other rakhi hain aur jinka naam kisi category se nahi milta, wo waise hi rahengi.',fixBtn:'{n} entries ki category lagayein',fixInfo:'Other mein kul {n} entries',fixNone:'Theek karne layak koi entry nahi mili',fixDone:'{n} entries sahi category mein chali gayi ✓',bkT:'Auto backup',bkCard:'App har din aapke data ka ek backup cloud mein rakhta hai. Koi entry gayab ho jaaye to yahan se wapas laayein.',bkOpen:'Backups dekhein / wapas laayein',bkNote:'Har din ka ek backup. "Wapas laayein" dabane par us din ki jo entries abhi gayab hain, wo jud jayengi — abhi ki koi entry nahi hategi.',bkCount:'{n} entries',bkMiss:'{n} gayab entries',bkRestore:'Wapas laayein',bkDone:'{n} entries wapas aa gayi ✓',bkNone:'Abhi koi backup nahi bana. Pehla backup kal tak ban jayega.',bkErr:'Backups padh nahi paye. Firebase Rules update karein (README dekhein).',shrinkT:'Ruko! Bahut saara data hat raha hai',shrinkP:'Is save se cloud ka aadhe se zyada data hat jayega. Aisa aksar purane tab/device ki wajah se hota hai. Agar aapne khud data nahi mitaya, to "Rok do" dabayein.',shrinkNo:'Rok do (safe)',shrinkYes:'Haan, maine khud mitaya hai',stSavT:'Kul bachat',cashL:'Cash',lenaL:'Lena baaki',shCatSub:'{m} · {n} entry',wherePlaces:'Kahan kitna kharch hua',allEntries:'Saari entries',times:'{n} baar',savTitle:'Bachat ka hisaab',thisMonth:'Is mahine',sinceStart:'Shuru se ab tak',sCash:'Haath mein cash (aamdani − kharch)',sLena:'+ Udhaar jo lena baaki hai',sTotal:'= Kul bachat',sDena:'− Udhaar jo dena baaki hai',sAfter:'= Sab udhaar chukane ke baad',savNote:'Cash = aamdani − kharch (udhaar ke len-den samet). Lena/dena aaj tak ka baaki udhaar hai.',lenaTitle:'Mujhe kisse lena hai',denaTitle:'Mujhe kisko dena hai',noNote:'Koi note nahi likha',expTitle:'Kharch — category-wise',incTitle:'Aamdani — kahan se aayi',rCatDet:'Category ke andar kahan kitna',tapCat:'Kisi category par click karke uski details dekhein.',borSub2:'Aamdani mein judega',lentSub2:'Kharch mein judega',fStatus:'Status',st_unpaid:'Unpaid',st_partial:'Partial',st_paid:'Paid ✓',fPaidAmt:'Kitna chuka/mila',fPaidDateL:'Kab chukaya',fPaidDateD:'Kab wapas mila',fFrom:'Kisse liya',fTo:'Kisko diya',fLiya:'Liya',fDiya:'Diya',hintLiya:'Liya hua paisa Aamdani mein judega. Chukane par wo Kharch mein judega.',hintDiya:'Diya hua paisa Kharch mein judega. Wapas milne par Aamdani mein judega.',hintDiyaOff:'Diya hua udhaar aamdani/kharch mein nahi gina ja raha (Settings).',markPaid:'✓ Paid karein',markUnpaid:'↺ Unpaid',needPartial:'Partial ke liye 0 se zyada aur kul se kam amount likhein',vIn:'Udhaar liya ← {p}',vRepay:'Udhaar chukaya → {p}',vLend:'Udhaar diya → {p}',vBack:'Udhaar wapas mila ← {p}',borFlowH:'Udhaar settings',borFlowL:'Diya hua udhaar Kharch mein, aur wapas mila paisa Aamdani mein ginein',fromBor:'Udhaar entry kholein',markedPaid:'Paid mark ho gaya ✓',markedUnpaid:'Unpaid mark ho gaya',rBtn:'PDF Report',rTitle:'Hisaab Report',rDl:'⬇ PDF Download',rClose:'Band karein',rMonth:'Ye mahina',rYear:'Poora saal',rAll:'Shuru se ab tak',rGen:'Report ki date',rAvgDay:'Rozana ausat',rVsPrev:'▲▼ pichle period ke mukable',rInsights:'Mukhya baatein',rShare:'Hissa',rStatus:'Budget sthiti',rSources:'Aamdani ke source',rModes:'Payment mode',rTop:'Sabse zyada kahan kharch hua (Top 10)',rMonths:'Mahine-wise hisaab',rBor:'Udhaar ki sthiti (aaj tak)',rPaid:'Wapas',rPend:'Baaki',rTx:'Saare kharch',rIncExp:'Aamdani vs Kharch',rHint:'Print window mein "Save as PDF" chunein',iNone:'Is period mein koi entry nahi hai.',iRate:'Is period ka savings rate {r}% raha.',iNeg:'Kharch aamdani se {x} zyada raha — dhyan dein.',iTop:'Sabse zyada kharch {c} par hua — kul kharch ka {p}%.',iOver:'{n} category budget se upar gayi: {l}.',iDay:'Sabse mehenga din {d} raha ({x}).',iUp:'Bachat pichle period se {x} zyada hai.',iDn:'Bachat pichle period se {x} kam hai.',iBor:'Udhaar: {a} lena baaki hai, {b} dena baaki hai.',authSub:'Login karein — aapka hisaab har phone aur laptop par saath rahega.',gLogin:'Google se login karein',or:'ya email se',emailPh:'Email',passPh:'Password (kam se kam 6 akshar)',loginB:'Login',signupB:'Account banayein',toSignup:'Naya account banayein',toLogin:'Pehle se account hai? Login',forgot:'Password bhool gaye?',resetSent:'Password reset email bhej diya ✓',needEmail:'Pehle email likhein',logout:'Logout',theme:'Theme badlein',saving:'Save ho raha hai…',savedCloud:'Cloud mein save ✓',saveErr:'Save nahi hua — internet check karein',offline:'Offline — internet aate hi save hoga',moved:'Purana data aapke account mein aa gaya ✓',setupMsg:'Firebase config abhi nahi daala gaya. README ke steps follow karke index.html mein firebaseConfig paste karein.',lentBtn:'Maine diya',lentSub:'mujhe lena hai',borBtn:'Maine liya',borSub:'mujhe dena hai',pendTab:'Baaki',allTab:'Sab',borListH:'Udhaar ki list',csvOut:'⬇ CSV Export',csvIn:'⬆ Import',ioTitle:'Import / Export (CSV, Excel)',ioNote:'Apni poori budget file daalein — Excel (.xlsx) ki har sheet ya ek saath kai CSV files. Sheet/file ka naam aur columns dekh kar Kharch, Aamdani aur Udhaar apne aap sahi jagah jayenge. Same entry dobara nahi judti.',ioPick:'File(s) chunein ya yahan click karein',expAll:'⬇ Poora data (CSV)',expMonth:'⬇ Is mahine ka (CSV)',impDone:'Import ho gaya ✓ — {e} kharch, {i} aamdani, {b} udhaar',impDup:' · {d} duplicate chhode',impNone:'Koi sahi row nahi mili — Date aur Amount column check karein',xlsxFail:'Excel file padh nahi paye — sheet ko CSV mein download karke try karein',reading:'File padh rahe hain…',
 wd:['Ravivar','Somvar','Mangalvar','Budhvar','Guruvar','Shukravar','Shanivar'],
-cat:{emi:'EMI / Fees',ghar:'Rent & Bills',grocery:'Grocery / Kirana',sabji:'Sabji / Doodh',travel:'Travel / Petrol',recharge:'Recharge / Net',khana:'Bahar ka Khana',family:'Family / Ghar ko',kush:'Kush',shopping:'Shopping',personal:'Personal',udhaar:'Udhaar',other:'Other'}},
+cat:{emi:'EMI / Fees',ghar:'Rent & Bills',grocery:'Grocery / Kirana',sabji:'Sabji / Doodh',travel:'Travel / Petrol',recharge:'Recharge / Net',khana:'Bahar ka Khana',family:'Family / Ghar ko',kush:'Kush',shopping:'Shopping',personal:'Personal',udhaar:'Udhaar',efund:'Emergency Fund',other:'Other'}},
 en:{appA:'Daily',appB:'Ledger',prevM:'Previous month',nextM:'Next month',pickM:'Choose month',newM:'+ New month',langBtn:'हिंदी',saved:'All saved ✓',saveOff:'Browser storage is off — download a backup',
 tOverview:'Overview',tExp:'Expenses',tInc:'Income',tBor:'Borrow / Lend',tBud:'Budget',tHist:'History',tSet:'Settings',
 ovCats:'Spending by category',ovCatsS:'with budget',ovDaily:'Daily spending',ovTop:'Where most money went',
@@ -643,9 +722,9 @@ hMonth:'Month',hRate:'Rate',hEnt:'Entries',kul:'Total',legend:'green = income ·
 badBackup:'Not a valid backup file',restored:'Backup restored ✓',imported:'{n} entries imported ✓',noRows:'No valid rows — check the Date and Amount columns',
 sure:'Sure? Tap again',wiped:'All data erased',demoAdded:'Sample data added — erase it from Settings',editEntry:'Edit entry',deleted:'Deleted',
 newMonthAdded:'{m} started ✓ (budget copied from last month)',delSure:'Sure? All {m} entries will be deleted',lastMonth:'At least one month must remain',monthDeleted:'{m} deleted',noName:'(no name)',
-expListH:'Expenses this month',fixCatH:'Fix categories',fixCatP:'Move entries sitting in "Other" to the right category based on their name (e.g. Petrol → Travel). Entries you kept in Other on purpose and that match no category stay as they are.',fixBtn:'Fix {n} entries',fixInfo:'{n} entries in Other',fixNone:'No entries to fix',fixDone:'{n} entries moved to the right category ✓',bkT:'Auto backup',bkCard:'The app keeps one backup of your data in the cloud every day. If entries ever go missing, bring them back from here.',bkOpen:'View / restore backups',bkNote:'One backup per day. "Restore" adds back the entries from that day that are missing now — nothing you have now is removed.',bkCount:'{n} entries',bkMiss:'{n} missing entries',bkRestore:'Restore',bkDone:'{n} entries restored ✓',bkNone:'No backups yet. The first one is made by tomorrow.',bkErr:'Could not read backups. Update the Firebase Rules (see README).',shrinkT:'Wait! A lot of data is about to be removed',shrinkP:'This save would remove more than half of your cloud data. This usually happens because of an old tab or device. If you did not delete it yourself, choose "Stop".',shrinkNo:'Stop (safe)',shrinkYes:'Yes, I deleted it myself',stSavT:'Total savings',cashL:'Cash',lenaL:'To receive',shCatSub:'{m} · {n} entries',wherePlaces:'Where the money went',allEntries:'All entries',times:'{n}×',savTitle:'Savings breakdown',thisMonth:'This month',sinceStart:'Since the start',sCash:'Cash in hand (income − expenses)',sLena:'+ Money lent, still to receive',sTotal:'= Total savings',sDena:'− Money borrowed, still to pay',sAfter:'= After settling all loans',savNote:'Cash = income − expenses (including borrow/lend). To receive / to pay are pending loans as of today.',lenaTitle:'Who owes me',denaTitle:'Whom I owe',noNote:'No note added',expTitle:'Expenses by category',incTitle:'Income by source',rCatDet:'Inside each category',tapCat:'Tap a category to see its details.',borSub2:'adds to income',lentSub2:'adds to expenses',fStatus:'Status',st_unpaid:'Unpaid',st_partial:'Partial',st_paid:'Paid ✓',fPaidAmt:'Amount paid',fPaidDateL:'Repaid on',fPaidDateD:'Received on',fFrom:'Borrowed from',fTo:'Lent to',fLiya:'Borrowed',fDiya:'Lent',hintLiya:'Borrowed money is added to Income. Repaying it is added to Expenses.',hintDiya:'Lent money is added to Expenses. Getting it back is added to Income.',hintDiyaOff:'Lent money is not counted in income/expenses (Settings).',markPaid:'✓ Mark paid',markUnpaid:'↺ Unpaid',needPartial:'For partial, enter an amount above 0 and below the total',vIn:'Borrowed ← {p}',vRepay:'Loan repaid → {p}',vLend:'Lent → {p}',vBack:'Loan returned ← {p}',borFlowH:'Borrow / lend settings',borFlowL:'Count money I lend as an expense, and money returned as income',fromBor:'Open borrow/lend entry',markedPaid:'Marked paid ✓',markedUnpaid:'Marked unpaid',rBtn:'PDF Report',rTitle:'Financial Report',rDl:'⬇ Download PDF',rClose:'Close',rMonth:'This month',rYear:'Full year',rAll:'All time',rGen:'Report date',rAvgDay:'Daily average',rVsPrev:'▲▼ compared with the previous period',rInsights:'Key insights',rShare:'Share',rStatus:'Budget status',rSources:'Income sources',rModes:'Payment mode',rTop:'Top 10 spending places',rMonths:'Month by month',rBor:'Borrow / lend status (as of today)',rPaid:'Repaid',rPend:'Pending',rTx:'All expenses',rIncExp:'Income vs expenses',rHint:'In the print window choose "Save as PDF"',iNone:'No entries in this period.',iRate:'Savings rate for this period: {r}%.',iNeg:'Spending exceeded income by {x}.',iTop:'Biggest category: {c} — {p}% of all spending.',iOver:'{n} categories went over budget: {l}.',iDay:'Most expensive day: {d} ({x}).',iUp:'Savings are up {x} vs the previous period.',iDn:'Savings are down {x} vs the previous period.',iBor:'Borrow/lend: {a} to receive, {b} to pay.',authSub:'Log in — your ledger follows you on every phone and laptop.',gLogin:'Continue with Google',or:'or with email',emailPh:'Email',passPh:'Password (min 6 characters)',loginB:'Log in',signupB:'Create account',toSignup:'Create a new account',toLogin:'Have an account? Log in',forgot:'Forgot password?',resetSent:'Password reset email sent ✓',needEmail:'Enter your email first',logout:'Log out',theme:'Toggle theme',saving:'Saving…',savedCloud:'Saved to cloud ✓',saveErr:'Not saved — check your internet',offline:'Offline — will save when back online',moved:'Your old data was moved to your account ✓',setupMsg:'Firebase config is not set yet. Follow the README steps and paste firebaseConfig into index.html.',lentBtn:'I lent',lentSub:'to receive',borBtn:'I borrowed',borSub:'to pay',pendTab:'Pending',allTab:'All',borListH:'Borrow / lend list',csvOut:'⬇ Export CSV',csvIn:'⬆ Import',ioTitle:'Import / Export (CSV, Excel)',ioNote:'Upload your whole budget file — every sheet of an Excel (.xlsx) file, or several CSV files at once. Expenses, income and borrow/lend are sorted automatically from the sheet/file name and columns. Entries already present are skipped.',ioPick:'Choose file(s) or click here',expAll:'⬇ All data (CSV)',expMonth:'⬇ This month (CSV)',impDone:'Imported ✓ — {e} expenses, {i} income, {b} borrow/lend',impDup:' · {d} duplicates skipped',impNone:'No valid rows found — check the Date and Amount columns',xlsxFail:'Could not read the Excel file — download the sheet as CSV and try again',reading:'Reading file…',
+expListH:'Expenses this month',tAm:"Held money",amTitle:"Held money — others' money with me",amSub:"Someone gave you money to keep, and you return it when they ask. It is not counted as income or expense.",amWho:"Who and how much",amNewPh:"New person's name",amHeld:"Others' money with me now",amIn:"Total received",amOut:"Total returned",amPeopleN:"{n} people · subtracted from net worth",amSince:"since start",amWhen:"whenever asked",amReturnedOf:"{a} held · {b} returned",amLeft:"Still holding (their money)",amGave:"They gave",amRet:"I returned",amBal:"Balance",amNewE:"New entry — {p}",amEditE:"Edit entry",amNone:"No one yet. Add a name.",amNoE:"No entries yet — add the first one above.",amDelP:"Remove this person",amSaved:"Saved ✓",toAm:"Move to held money",toAmDone:"Moved to {p}'s held money ✓",amNoteEx:"e.g. asked for medicine",dNow:"You have now · as of {d}",dThisM:"this month",dWas:"End of last month ({d}): {a} → now {b}",efL:"Emergency Fund",denaL:"To pay",amL:"Held for others",dNet:"Net worth (after settling all)",dJour:"Balance journey",dJourS:"cash at each month end",dSavF:"Savings (incl. fund)",aToday:"Spent today",aAvgCur:"Daily avg this month",aAvgPrev:"Daily avg last month",aAvgAll:"Daily avg since start",aMaxDay:"Most expensive day",aZero:"No-spend days",aVsAvg:"Today vs average",aAbove:"above average",aBelow:"below average ✓",aDays:"{n} days",aMonSp:"Spent this month",aMonAvg:"Avg monthly spending",aMonths:"{n} full months",aMaxMon:"Most expensive month",aBestSav:"Best savings month",aIncAvg:"Avg monthly income",aProj:"Month forecast",aProjS:"at this pace",aActual:"actual spending",aYInc:"{y} income",aYExp:"{y} expenses",aYSav:"{y} savings",aUpto:"up to {m}",aNoFund:"excluding fund",aWithFund:"including fund",aInYear:"this year so far",aRate:"Savings rate",aSavAvg:"Avg monthly savings",aDayAvg:"Daily average",perDay:"/day",efOut:"Taken from fund",efThisM:"Added to fund this month (net)",efIn:"+ Add to fund",efOutB:"Take from fund",efNote:"Entries in the \"Emergency Fund\" category (e.g. \"Saving\") collect here — they count as savings, not spending.",efInPh:"e.g. Saving",efOutPh:"e.g. hospital bill",efNet:"net added",anT:"Analytics",an_din:"Day",an_mahina:"Month",an_saal:"Year",d7:"Last 7 days of spending",d7S:"dotted line = daily average {x}",d7N:"Yellow = latest day · click a day to see its entries",dCmp:"Last month vs this month",dSoFar:"so far",dProj:"At this pace this month's spending will be about {x}",dTab:"Month-by-month balance",dTabS:"one month's closing = next month's opening",dOpen:"Opening cash",dClose:"Closing cash",dAvgRow:"Average / month",dCashChg:"= Change in cash",dBalAt:"Balance on {d}",opT:"Starting balance",opP:"How much cash (bank + hand) and Emergency Fund you had before starting the app. This makes \"You have now\" match your real balance.",savNote2:"Cash = starting balance + income − expenses − added to fund + taken from fund ± money held for others. Held money belongs to others, so it is subtracted from net worth.",fixCatH:'Fix categories',fixCatP:'Move entries sitting in "Other" to the right category based on their name (e.g. Petrol → Travel). Entries you kept in Other on purpose and that match no category stay as they are.',fixBtn:'Fix {n} entries',fixInfo:'{n} entries in Other',fixNone:'No entries to fix',fixDone:'{n} entries moved to the right category ✓',bkT:'Auto backup',bkCard:'The app keeps one backup of your data in the cloud every day. If entries ever go missing, bring them back from here.',bkOpen:'View / restore backups',bkNote:'One backup per day. "Restore" adds back the entries from that day that are missing now — nothing you have now is removed.',bkCount:'{n} entries',bkMiss:'{n} missing entries',bkRestore:'Restore',bkDone:'{n} entries restored ✓',bkNone:'No backups yet. The first one is made by tomorrow.',bkErr:'Could not read backups. Update the Firebase Rules (see README).',shrinkT:'Wait! A lot of data is about to be removed',shrinkP:'This save would remove more than half of your cloud data. This usually happens because of an old tab or device. If you did not delete it yourself, choose "Stop".',shrinkNo:'Stop (safe)',shrinkYes:'Yes, I deleted it myself',stSavT:'Total savings',cashL:'Cash',lenaL:'To receive',shCatSub:'{m} · {n} entries',wherePlaces:'Where the money went',allEntries:'All entries',times:'{n}×',savTitle:'Savings breakdown',thisMonth:'This month',sinceStart:'Since the start',sCash:'Cash in hand (income − expenses)',sLena:'+ Money lent, still to receive',sTotal:'= Total savings',sDena:'− Money borrowed, still to pay',sAfter:'= After settling all loans',savNote:'Cash = income − expenses (including borrow/lend). To receive / to pay are pending loans as of today.',lenaTitle:'Who owes me',denaTitle:'Whom I owe',noNote:'No note added',expTitle:'Expenses by category',incTitle:'Income by source',rCatDet:'Inside each category',tapCat:'Tap a category to see its details.',borSub2:'adds to income',lentSub2:'adds to expenses',fStatus:'Status',st_unpaid:'Unpaid',st_partial:'Partial',st_paid:'Paid ✓',fPaidAmt:'Amount paid',fPaidDateL:'Repaid on',fPaidDateD:'Received on',fFrom:'Borrowed from',fTo:'Lent to',fLiya:'Borrowed',fDiya:'Lent',hintLiya:'Borrowed money is added to Income. Repaying it is added to Expenses.',hintDiya:'Lent money is added to Expenses. Getting it back is added to Income.',hintDiyaOff:'Lent money is not counted in income/expenses (Settings).',markPaid:'✓ Mark paid',markUnpaid:'↺ Unpaid',needPartial:'For partial, enter an amount above 0 and below the total',vIn:'Borrowed ← {p}',vRepay:'Loan repaid → {p}',vLend:'Lent → {p}',vBack:'Loan returned ← {p}',borFlowH:'Borrow / lend settings',borFlowL:'Count money I lend as an expense, and money returned as income',fromBor:'Open borrow/lend entry',markedPaid:'Marked paid ✓',markedUnpaid:'Marked unpaid',rBtn:'PDF Report',rTitle:'Financial Report',rDl:'⬇ Download PDF',rClose:'Close',rMonth:'This month',rYear:'Full year',rAll:'All time',rGen:'Report date',rAvgDay:'Daily average',rVsPrev:'▲▼ compared with the previous period',rInsights:'Key insights',rShare:'Share',rStatus:'Budget status',rSources:'Income sources',rModes:'Payment mode',rTop:'Top 10 spending places',rMonths:'Month by month',rBor:'Borrow / lend status (as of today)',rPaid:'Repaid',rPend:'Pending',rTx:'All expenses',rIncExp:'Income vs expenses',rHint:'In the print window choose "Save as PDF"',iNone:'No entries in this period.',iRate:'Savings rate for this period: {r}%.',iNeg:'Spending exceeded income by {x}.',iTop:'Biggest category: {c} — {p}% of all spending.',iOver:'{n} categories went over budget: {l}.',iDay:'Most expensive day: {d} ({x}).',iUp:'Savings are up {x} vs the previous period.',iDn:'Savings are down {x} vs the previous period.',iBor:'Borrow/lend: {a} to receive, {b} to pay.',authSub:'Log in — your ledger follows you on every phone and laptop.',gLogin:'Continue with Google',or:'or with email',emailPh:'Email',passPh:'Password (min 6 characters)',loginB:'Log in',signupB:'Create account',toSignup:'Create a new account',toLogin:'Have an account? Log in',forgot:'Forgot password?',resetSent:'Password reset email sent ✓',needEmail:'Enter your email first',logout:'Log out',theme:'Toggle theme',saving:'Saving…',savedCloud:'Saved to cloud ✓',saveErr:'Not saved — check your internet',offline:'Offline — will save when back online',moved:'Your old data was moved to your account ✓',setupMsg:'Firebase config is not set yet. Follow the README steps and paste firebaseConfig into index.html.',lentBtn:'I lent',lentSub:'to receive',borBtn:'I borrowed',borSub:'to pay',pendTab:'Pending',allTab:'All',borListH:'Borrow / lend list',csvOut:'⬇ Export CSV',csvIn:'⬆ Import',ioTitle:'Import / Export (CSV, Excel)',ioNote:'Upload your whole budget file — every sheet of an Excel (.xlsx) file, or several CSV files at once. Expenses, income and borrow/lend are sorted automatically from the sheet/file name and columns. Entries already present are skipped.',ioPick:'Choose file(s) or click here',expAll:'⬇ All data (CSV)',expMonth:'⬇ This month (CSV)',impDone:'Imported ✓ — {e} expenses, {i} income, {b} borrow/lend',impDup:' · {d} duplicates skipped',impNone:'No valid rows found — check the Date and Amount columns',xlsxFail:'Could not read the Excel file — download the sheet as CSV and try again',reading:'Reading file…',
 wd:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],
-cat:{emi:'EMI / Fees',ghar:'Rent & Bills',grocery:'Groceries',sabji:'Vegetables / Milk',travel:'Travel / Fuel',recharge:'Recharge / Internet',khana:'Eating out',family:'Family',kush:'Kush',shopping:'Shopping',personal:'Personal',udhaar:'Loans',other:'Other'}}};
+cat:{emi:'EMI / Fees',ghar:'Rent & Bills',grocery:'Groceries',sabji:'Vegetables / Milk',travel:'Travel / Fuel',recharge:'Recharge / Internet',khana:'Eating out',family:'Family',kush:'Kush',shopping:'Shopping',personal:'Personal',udhaar:'Loans',efund:'Emergency Fund',other:'Other'}}};
 const KEY='rozana_hisaab_v1';
 let lang='hi';try{lang=localStorage.getItem(KEY+'_lang')||'hi'}catch(_){}
 if(!L[lang])lang='hi';
@@ -670,17 +749,20 @@ const sum=(a,f=x=>x.amt)=>a.reduce((s,x)=>s+num(f(x)),0);
 function toast(s,ms=2200){const e=$('#toast');e.textContent=s;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),ms)}
 
 /* ================= DATA ================= */
-const DEF_CATS=[['emi','#5b8def'],['ghar','#2fb380'],['grocery','#7cc243'],['sabji','#a8b83a'],['travel','#f2b928'],['recharge','#f28b30'],['khana','#ef5b5b'],['family','#c76bd6'],['kush','#e0699f'],['shopping','#8b6be8'],['personal','#3fb6c6'],['udhaar','#14b8a6'],['other','#8f949c']];
-const RULES=[[/kush/i,'kush'],[/papa|mummy|maa\b|mausa|mami|chacha|bhai|didi|bhaiya|mom|dad|family/i,'family'],[/petrol|diesel|fuel|rapido|ola\b|uber|train|bus|ticket|platfo?rm|auto|metro|toll|bhada|cab|taxi/i,'travel'],[/kirana|grocery|groceries|atta|chawal|dal\b|tel\b|ration|mart/i,'grocery'],[/sabji|sabzi|vegetable|doodh|milk|fruit|phal|anda|egg/i,'sabji'],[/litti|jalebi|chai|tea|coffee|samosa|khana|lunch|dinner|breakfast|zomato|swiggy|restaurant|dhaba|momo|pizza|chowmein|nashta/i,'khana'],[/recharge|jio|airtel|vi\b|wifi|internet|netflix|prime/i,'recharge'],[/rent|kiraya|bijli|bill|electric|pani|water|gas|cylinder/i,'ghar'],[/emi|fee|fees|loan|college|kist/i,'emi'],[/meesho|amazon|flipkart|myntra|shopping|kapde|clothes|shoes/i,'shopping'],[/bhaskar|akhbar|newspaper|book|medicine|dawa|doctor|salon|cutting|haircut/i,'personal']];
+const DEF_CATS=[['emi','#5b8def'],['ghar','#2fb380'],['grocery','#7cc243'],['sabji','#a8b83a'],['travel','#f2b928'],['recharge','#f28b30'],['khana','#ef5b5b'],['family','#c76bd6'],['kush','#e0699f'],['shopping','#8b6be8'],['personal','#3fb6c6'],['udhaar','#14b8a6'],['efund','#f5b83d'],['other','#8f949c']];
+const RULES=[[/^saving|emergency|\bfund\b/i,'efund'],[/kush/i,'kush'],[/papa|mummy|maa\b|mausa|mami|chacha|bhai|didi|bhaiya|mom|dad|family/i,'family'],[/petrol|diesel|fuel|rapido|ola\b|uber|train|bus|ticket|platfo?rm|auto|metro|toll|bhada|cab|taxi/i,'travel'],[/kirana|grocery|groceries|atta|chawal|dal\b|tel\b|ration|mart/i,'grocery'],[/sabji|sabzi|vegetable|doodh|milk|fruit|phal|anda|egg/i,'sabji'],[/litti|jalebi|chai|tea|coffee|samosa|khana|lunch|dinner|breakfast|zomato|swiggy|restaurant|dhaba|momo|pizza|chowmein|nashta/i,'khana'],[/recharge|jio|airtel|vi\b|wifi|internet|netflix|prime/i,'recharge'],[/rent|kiraya|bijli|bill|electric|pani|water|gas|cylinder/i,'ghar'],[/emi|fee|fees|loan|college|kist/i,'emi'],[/meesho|amazon|flipkart|myntra|shopping|kapde|clothes|shoes/i,'shopping'],[/bhaskar|akhbar|newspaper|book|medicine|dawa|doctor|salon|cutting|haircut/i,'personal']];
 const PAIDRX=/^(paid|clear(ed)?|settled?|done|returned|wapas|wapis|mil gaya|de diya|chuka(ya|di)?|received)$/i;
 const thisM=()=>today().slice(0,7);
-const blank=()=>({v:2,cats:DEF_CATS.map(([id,color])=>({id,color})),exp:[],inc:[],bor:[],budget:{},learn:{},months:[thisM()],last:thisM()});
+const blank=()=>({v:2,fw:[],amp:[],ame:[],open:{cash:0,fund:0},cats:DEF_CATS.map(([id,color])=>({id,color})),exp:[],inc:[],bor:[],budget:{},learn:{},months:[thisM()],last:thisM()});
 let S=blank(),storeOk=true;
 function migrate(){
   S={...blank(),...S};
   // default category names are translated; drop stored copies of the old defaults
   for(const c of S.cats){if(c.name&&(c.name===L.hi.cat[c.id]||c.name===L.en.cat[c.id]))delete c.name}
   if(!S.del||typeof S.del!=='object')S.del={};
+  for(const k of['fw','amp','ame'])if(!Array.isArray(S[k]))S[k]=[];
+  if(!S.open||typeof S.open!=='object')S.open={cash:0,fund:0};
+  S.mig=S.mig||{};
   // built-in categories must always exist (unless the user deleted one on purpose); custom ones after them, "Other" last
   {const have=new Map((Array.isArray(S.cats)?S.cats:[]).filter(c=>c&&c.id).map(c=>[c.id,c])),defIds=DEF_CATS.map(d=>d[0]);
    const defs=DEF_CATS.filter(([id])=>id!=='other'&&(have.has(id)||!S.del[id])).map(([id,color])=>have.get(id)||{id,color});
@@ -690,6 +772,7 @@ function migrate(){
   S.months=[...new Set(S.months)].sort();
   if(!S.months.includes(S.last))S.last=S.months[S.months.length-1];
   // entries imported with a status like "Paid" in the note are settled
+  if(!S.mig.efund){for(const e of S.exp)if(/^\s*saving/i.test(e.desc||'')&&(!e.cat||e.cat==='other')){e.cat='efund';e.u=Date.now()}S.mig.efund=1}
   for(const b of S.bor){if(!(b.pays||[]).length&&PAIDRX.test(String(b.note||'').trim())){b.pays=[{d:b.d,amt:num(b.amt)}];b.note=''}}
   if(!S.del||typeof S.del!=='object')S.del={};
   S.v=4;
@@ -710,7 +793,7 @@ function mergeData(a,b){
   const del={...(a.del||{}),...(b.del||{})},cut=Date.now()-180*864e5;
   for(const k in del)if(del[k]<cut)delete del[k];
   const m={...a,...b,del};
-  for(const k of['exp','inc','bor']){const mp=new Map();
+  for(const k of['exp','inc','bor','fw','amp','ame']){const mp=new Map();
     for(const x of a[k]||[])mp.set(x.id,x);
     for(const x of b[k]||[]){const o=mp.get(x.id);if(!o||(x.u||0)>=(o.u||0))mp.set(x.id,x)}
     m[k]=[...mp.values()].filter(x=>!(del[x.id]&&del[x.id]>=(x.u||0)))}
@@ -721,7 +804,7 @@ function mergeData(a,b){
   m.learn={...(a.learn||{}),...(b.learn||{})};
   m.months=[...new Set([...(a.months||[]),...(b.months||[])])].sort();
   return m}
-const countOf=d=>(d.exp||[]).length+(d.inc||[]).length+(d.bor||[]).length;
+const countOf=d=>(d.exp||[]).length+(d.inc||[]).length+(d.bor||[]).length+(d.ame||[]).length;
 
 /* ================= STATE / NAV ================= */
 let cur=S.last, tab='overview', edit={exp:null,inc:null,bor:null};
@@ -732,7 +815,7 @@ function borFlows(){const E=[],I=[];for(const b of S.bor){if(!b.d)continue;const
   else if(S.borFlow!==false){E.push({id:'v'+b.id,v:b.id,d:b.d,amt,desc:t('vLend',{p}),cat:'udhaar',mode:''});pays.forEach((x,i)=>I.push({id:'v'+b.id+'_'+i,v:b.id,d:x.d,amt:num(x.amt),src:t('vBack',{p}),note:''}))}}
   return{E,I}}
 const AE=()=>S.exp.concat(borFlows().E),AI=()=>S.inc.concat(borFlows().I);
-const totals=k=>{const f=a=>a.filter(x=>x.d&&x.d.startsWith(k));const inc=sum(f(AI())),exp=sum(f(AE()));return{inc,exp,sav:inc-exp,rate:inc?Math.round((inc-exp)/inc*100):0}};
+const totals=k=>{const f=a=>a.filter(x=>x.d&&x.d.startsWith(k));const inc=sum(f(AI())),exp=sum(f(AE().filter(e=>cat(e.cat).id!=='efund')));return{inc,exp,sav:inc-exp,rate:inc?Math.round((inc-exp)/inc*100):0}};
 const borLeft=b=>Math.max(0,num(b.amt)-sum(b.pays||[]));
 function go(k){if(!S.months.includes(k))return;cur=k;S.last=k;rememberMonth(k);['exp','inc','bor'].forEach(x=>{if(edit[x])resetForm(x)});$('#expForm').d.value='';$('#incForm').d.value='';render()}
 
@@ -765,7 +848,7 @@ function render(){
   $('#mSel').innerHTML=S.months.slice().reverse().map(k=>`<option value="${k}"${k===cur?' selected':''}>${mLab(k)}</option>`).join('');
   $('#prevM').disabled=i<=0;$('#nextM').disabled=i>=S.months.length-1;
   fillSelects();
-  ({overview:rOverview,kharch:rExp,aamdani:rInc,udhaar:rBor,budget:rBud,history:rHist,settings:rSet})[tab]();
+  ({overview:rOverview,kharch:rExp,aamdani:rInc,udhaar:rBor,amanat:rAm,budget:rBud,history:rHist,settings:rSet})[tab]();
   syncDD();
 }
 function fillSelects(){
@@ -783,6 +866,7 @@ const defDate=()=>cur===thisM()?today():cur+'-01';
 const ppl=a=>{const n=new Set(a.map(b=>b.person)).size;return n===1?t('onePerson'):t('nPeople',{n})};
 function rOverview(){
   $('#ovTitle').textContent=mLab(cur);
+  renderDash();
   const tt=totals(cur),pk=S.months[S.months.indexOf(cur)-1],p=pk?totals(pk):null;
   const pend=S.bor.filter(b=>borLeft(b)>0),di=pend.filter(b=>b.type==='diya'),li=pend.filter(b=>b.type==='liya');
   const ch=(a,b,goodUp)=>{if(!p||!b)return'<small>&nbsp;</small>';const x=a-b;return x?`<small class="${(x>0)===goodUp?'up':'dn'}">${x>0?'↑':'↓'} ${t('vsPrev',{x:rs(Math.abs(x))})}</small>`:`<small>${t('same')}</small>`};
@@ -792,7 +876,7 @@ function rOverview(){
   <div class="stat b clk" data-sheet="sav" role="button" tabindex="0">${IC.save}<span>${t('stSavT')}</span><b class="${totSav<0?'dn':'up'}">${rs(totSav)}</b><small>${t('cashL')} ${rs(tt.sav)} + ${t('lenaL')} ${rs(lenaT)}${tt.inc?' · '+tt.rate+'%':''}</small></div>
   <div class="stat clk" data-sheet="lena" role="button" tabindex="0">${IC.get}<span>${t('stLena')}</span><b class="up">${rs(lenaT)}</b><small>${ppl(di)}</small></div>
   <div class="stat clk" data-sheet="dena" role="button" tabindex="0">${IC.give}<span>${t('stDena')}</span><b class="dn">${rs(sum(li,borLeft))}</b><small>${ppl(li)}</small></div>`;
-  const exp=inM(AE()),bud=S.budget[cur]||{};
+  const exp=inM(SE()),bud=S.budget[cur]||{};
   const rows=S.cats.map(c=>({c,s:sum(exp.filter(e=>cat(e.cat).id===c.id)),b:num(bud[c.id])})).filter(r=>r.s||r.b).sort((a,b)=>b.s-a.s);
   const mx=Math.max(1,...rows.map(r=>Math.max(r.s,r.b)));
   $('#ovCats').innerHTML=rows.length?rows.map(({c,s,b})=>{const over=b&&s>b;return`<div class="cbar clk" data-cat="${esc(c.id)}" role="button" tabindex="0"><div class="nm"><i class="dot" style="background:${esc(c.color)}"></i>${esc(cName(c))} <span class="chev">›</span></div>
@@ -806,7 +890,7 @@ function rOverview(){
 function drawDays(){
   const svg=$('#dayChart'),W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
   const days=new Date(+cur.slice(0,4),+cur.slice(5),0).getDate(),v=Array(days).fill(0);
-  inM(AE()).forEach(e=>{v[+e.d.slice(8)-1]+=num(e.amt)});
+  inM(SE()).forEach(e=>{v[+e.d.slice(8)-1]+=num(e.amt)});
   const mx=Math.max(1,...v),bw=W/days,top=18,bot=20,ch=H-top-bot,td=today();let o='';
   const avg=sum(v,x=>x)/Math.max(1,v.filter(x=>x).length);
   v.forEach((x,i)=>{const h=x/mx*ch,isT=cur+'-'+p2(i+1)===td;o+=`<rect x="${i*bw+bw*.15}" y="${H-bot-h}" width="${bw*.7}" height="${Math.max(h,x?2:0)}" rx="2" fill="${isT?'var(--warn)':'var(--acc)'}"><title>${t('dayTip',{d:i+1,x:rs(x)})}</title></rect>`;
@@ -847,7 +931,7 @@ $('#incCancel').onclick=()=>{resetForm('inc');render()};
 function rInc(){
   if(!nf.d.value)nf.d.value=defDate();
   const a=inM(AI()).sort((x,y)=>y.d.localeCompare(x.d)),by={};a.forEach(x=>by[x.src]=(by[x.src]||0)+num(x.amt));
-  $('#incList').innerHTML=a.length?`<div class="tools">${Object.entries(by).map(([k,v])=>`<span class="pill">${esc(k)}: ${rs(v)}</span>`).join('')}<b style="margin-left:auto">${t('total',{x:rs(sum(a))})}</b></div>`+a.map(x=>`<div class="ent"><div><div class="d1">${esc(x.src)}</div><div class="d2">${dLab(x.d)}${x.v?` <span class="pill" style="border-color:#14b8a6">${esc(cName(cat('udhaar')))}</span>`:''}${x.note?' · '+esc(x.note):''}</div></div><div class="am up">${rs(x.amt)}</div>${x.v?`<div class="acts"><button data-gob="${esc(x.v)}" title="${esc(t('fromBor'))}" aria-label="${esc(t('fromBor'))}">↗</button></div>`:`<div class="acts"><button data-ed="inc" data-id="${esc(x.id)}" aria-label="Edit">✎</button><button data-del="inc" data-id="${esc(x.id)}" aria-label="Delete">🗑</button></div>`}</div>`).join(''):`<p class="empty">${t('noIncM')}</p>`;
+  $('#incList').innerHTML=a.length?`<div class="tools">${Object.entries(by).map(([k,v])=>`<span class="pill">${esc(k)}: ${rs(v)}</span>`).join('')}<b style="margin-left:auto">${t('total',{x:rs(sum(a))})}</b></div>`+a.map(x=>`<div class="ent"><div><div class="d1">${esc(x.src)}</div><div class="d2">${dLab(x.d)}${x.v?` <span class="pill" style="border-color:#14b8a6">${esc(cName(cat('udhaar')))}</span>`:''}${x.note?' · '+esc(x.note):''}</div></div><div class="am up">${rs(x.amt)}</div>${x.v?`<div class="acts"><button data-gob="${esc(x.v)}" title="${esc(t('fromBor'))}" aria-label="${esc(t('fromBor'))}">↗</button></div>`:`<div class="acts"><button data-toam="${esc(x.id)}" title="${esc(t('toAm'))}" aria-label="${esc(t('toAm'))}">⇄</button><button data-ed="inc" data-id="${esc(x.id)}" aria-label="Edit">✎</button><button data-del="inc" data-id="${esc(x.id)}" aria-label="Delete">🗑</button></div>`}</div>`).join(''):`<p class="empty">${t('noIncM')}</p>`;
 }
 
 /* ================= BORROW ================= */
@@ -895,6 +979,7 @@ document.addEventListener('click',e=>{
   if(gb){const id=gb.dataset.gob;location.hash='udhaar';setTimeout(()=>{const x=document.querySelector(`[data-ed="bor"][data-id="${CSS.escape(id)}"]`);if(x)x.click()},60)}
 });
 $('#bkBtn').onclick=showBackups;
+$('#opCash').onchange=e=>{S.open={...S.open,cash:num(e.target.value)};save()};$('#opFund').onchange=e=>{S.open={...S.open,fund:num(e.target.value)};save()};
 const fixable=()=>S.exp.filter(e=>cat(e.cat).id==='other').map(e=>({e,c:S.learn[e.desc.trim().toLowerCase()]||guess(e.desc)})).filter(x=>x.c&&x.c!=='other'&&S.cats.some(c=>c.id===x.c));
 $('#fixCat').onclick=()=>{const f=fixable();if(!f.length)return toast(t('fixNone'));f.forEach(({e,c})=>{e.cat=c;e.u=Date.now()});save();render();toast(t('fixDone',{n:f.length}),4000)};
 $('#borFlowT').onchange=e=>{S.borFlow=e.target.checked;save();render()};
@@ -935,6 +1020,7 @@ $('#delM').onclick=e=>{const b=e.currentTarget;if(S.months.length<2)return toast
 
 /* ================= SETTINGS ================= */
 function rSet(){
+  $('#opCash').value=num(S.open.cash)||'';$('#opFund').value=num(S.open.fund)||'';
   {const n=S.exp.filter(e=>cat(e.cat).id==='other').length,f=fixable().length;$('#fixCat').textContent=t('fixBtn',{n:f});$('#fixCat').disabled=!f;$('#fixCat').title=t('fixInfo',{n})}
   $('#borFlowT').checked=S.borFlow!==false;
   $('#catList').innerHTML=S.cats.map(c=>`<div class="catrow"><input type="color" value="${esc(c.color)}" data-cc="${esc(c.id)}" aria-label="Color"><input value="${esc(cName(c))}" data-cn="${esc(c.id)}" aria-label="Name"><button class="btn sm danger" data-cdel="${esc(c.id)}" ${c.id==='other'?'disabled':''}>${t('remove')}</button></div>`).join('');
@@ -954,7 +1040,7 @@ $('#impJson').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(
   const ids=new Set([...S.exp,...S.inc,...S.bor].map(x=>x.id)),bag=(a,kf)=>{const m=new Map();a.forEach(x=>m.set(kf(x),(m.get(kf(x))||0)+1));return m},kE=bag(S.exp,keyE),kI=bag(S.inc,keyI),kB=bag(S.bor,keyB),now=Date.now();let dup=0;
   // skip only entries already in the app (as many times as they exist there); identical rows inside the file are all kept
   const fresh=(a,keys,kf)=>(a||[]).filter(x=>{const k=kf(x),n=keys.get(k)||0;if(ids.has(x.id)||n>0){if(n>0)keys.set(k,n-1);dup++;return false}return true}).map(x=>({...x,u:now}));
-  const add={exp:fresh(d.exp,kE,keyE).map(x=>({...x,cat:remap[x.cat]||x.cat})),inc:fresh(d.inc,kI,keyI),bor:fresh(d.bor,kB,keyB),
+  const add={exp:fresh(d.exp,kE,keyE).map(x=>({...x,cat:remap[x.cat]||x.cat})).map(x=>/^\s*saving/i.test(x.desc||'')&&(!x.cat||x.cat==='other')?{...x,cat:'efund'}:x),inc:fresh(d.inc,kI,keyI),bor:fresh(d.bor,kB,keyB),
     cats:d.cats.filter(c=>!remap[c.id]&&!S.cats.some(x=>x.id===c.id)),budget:d.budget||{},learn:d.learn||{},months:d.months||[]};
   S=mergeData(S,{...S,exp:S.exp.concat(add.exp),inc:S.inc.concat(add.inc),bor:S.bor.concat(add.bor),cats:S.cats.slice(0,-1).concat(add.cats,S.cats.slice(-1)),
     budget:Object.fromEntries([...new Set([...Object.keys(S.budget),...Object.keys(add.budget)])].map(m=>[m,{...(add.budget[m]||{}),...(S.budget[m]||{})}])),learn:{...add.learn,...S.learn},months:[...new Set([...S.months,...add.months])]});
@@ -1092,7 +1178,7 @@ function enhanceAll(){$$('select').forEach(enhance);syncDD()}
 
 /* ================= ICONS / AVATARS ================= */
 const svg=p=>`<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg></span>`;
-const IC={in:svg('<path d="M12 5v14M5 12l7 7 7-7"/>'),out:svg('<path d="M12 19V5M5 12l7-7 7 7"/>'),save:svg('<path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h14a2 2 0 0 1 2 2v3h-5a2 2 0 0 0 0 4h5v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"/>'),get:svg('<path d="M17 11l-5 5-5-5M12 16V4M4 20h16"/>'),give:svg('<path d="M7 9l5-5 5 5M12 4v12M4 20h16"/>'),net:svg('<path d="M3 12h4l3-8 4 16 3-8h4"/>')};
+const IC={fund:svg('<path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/>'),in:svg('<path d="M12 5v14M5 12l7 7 7-7"/>'),out:svg('<path d="M12 19V5M5 12l7-7 7 7"/>'),save:svg('<path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h14a2 2 0 0 1 2 2v3h-5a2 2 0 0 0 0 4h5v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"/>'),get:svg('<path d="M17 11l-5 5-5-5M12 16V4M4 20h16"/>'),give:svg('<path d="M7 9l5-5 5 5M12 4v12M4 20h16"/>'),net:svg('<path d="M3 12h4l3-8 4 16 3-8h4"/>')};
 const av=n=>{n=String(n||'?').trim();let h=0;for(const ch of n)h=(h*31+ch.charCodeAt(0))|0;return`<span class="av" style="background:hsl(${Math.abs(h)%360} 55% 48%)">${esc((n[0]||'?').toUpperCase())}</span>`};
 
 /* ================= CLOUD (Firebase) ================= */
@@ -1195,6 +1281,144 @@ $('#langBtn2').onclick=()=>setLang(lang==='hi'?'en':'hi');
 $('#umBtn').onclick=()=>$('#umMenu').classList.toggle('hide');
 $('#logout').onclick=async()=>{$('#umMenu').classList.add('hide');clearTimeout(saveTimer);if(pendingLocal)await Cloud.push();if(Cloud.au)await Cloud.U.signOut(Cloud.au)};
 
+/* ================= AMANAT (money held for others) ================= */
+let amSel=null,amEdit=null,amType='jama';
+function amCalc(pid){const E=S.ame.filter(e=>e.pid===pid),i=sum(E.filter(e=>e.type==='jama')),o=sum(E.filter(e=>e.type==='wapas'));return{E,i,o,l:i-o}}
+function rAm(){
+  const P=S.amp.map(p=>({p,...amCalc(p.id)})).sort((a,b)=>b.l-a.l||a.p.name.localeCompare(b.p.name));
+  if(!P.some(x=>x.p.id===amSel))amSel=P[0]?.p.id||null;
+  const ti=sum(P,x=>x.i),to=sum(P,x=>x.o),held=P.filter(x=>x.l>0).length;
+  $('#amStats').innerHTML=`<div class="stat clk" style="border-color:color-mix(in srgb,var(--warn) 40%,var(--line))">${IC.fund}<span>${t('amHeld')}</span><b style="color:var(--warn)">${rs(ti-to)}</b><small>${t('amPeopleN',{n:held})}</small></div><div class="stat">${IC.in}<span>${t('amIn')}</span><b>${rs(ti)}</b><small>${t('amSince')}</small></div><div class="stat g">${IC.out}<span>${t('amOut')}</span><b class="up">${rs(to)}</b><small>${t('amWhen')}</small></div>`;
+  $('#amPeople').innerHTML=P.length?P.map(x=>`<button class="amrow${x.p.id===amSel?' on':''}" data-amp="${esc(x.p.id)}">${av(x.p.name)}<b>${esc(x.p.name)}</b><b style="color:var(--warn)">${rs(x.l)}</b><small>${t('amReturnedOf',{a:rs(x.i),b:rs(x.o)})}</small><span class="track"><i style="width:${x.i?Math.min(100,x.o/x.i*100):0}%;background:var(--good)"></i></span></button>`).join(''):`<p class="empty">${t('amNone')}</p>`;
+  const cur0=P.find(x=>x.p.id===amSel);
+  if(!cur0){$('#amLedger').innerHTML=`<p class="empty">${t('amNone')}</p>`;return}
+  const {p,i,o,l}=cur0;let run=0;
+  const rows=cur0.E.slice().sort((a,b)=>a.d.localeCompare(b.d)||(a.u||0)-(b.u||0)).map(e=>{run+=e.type==='jama'?num(e.amt):-num(e.amt);const j=e.type==='jama';
+    return`<tr${e.id===amEdit?' class="on"':''}><td>${dmy(e.d)}</td><td><span class="sb ${j?'partial':'paid'}">${t(j?'amGave':'amRet')}</span></td><td class="num ${j?'':'up'}"><b>${j?'+':'−'}${rs(e.amt)}</b></td><td class="num" style="color:var(--warn);font-weight:600">${rs(run)}</td><td class="wrap note">${esc(e.note||'—')}</td><td><span class="acts"><button data-amed="${esc(e.id)}" aria-label="Edit">✎</button><button data-amdel="${esc(e.id)}" aria-label="Delete">🗑</button></span></td></tr>`}).reverse();
+  const ed=amEdit&&S.ame.find(e=>e.id===amEdit);const ty=amType;
+  $('#amLedger').innerHTML=`<div class="amh">${av(p.name)}<div><input class="nm amname" id="amName" value="${esc(p.name)}" aria-label="Name"><small class="note">${t('entries',{n:cur0.E.length})}</small></div><div class="amb"><small class="note">${t('amLeft')}</small><b>${rs(l)}</b></div></div>
+   <div class="shsum"><div><span>${t('amGave')}</span><b>${rs(i)}</b></div><div><span>${t('amRet')}</span><b class="up">${rs(o)}</b></div><div><span>= ${t('amBal')}</span><b style="color:var(--warn)">${rs(l)}</b></div></div>
+   <form id="amForm" class="amf" autocomplete="off"><div class="amft"><b>${ed?t('amEditE'):t('amNewE',{p:esc(p.name)})}</b>${ed?`<button type="button" class="linkb" id="amCancel">${t('cancel')}</button>`:''}</div>
+    <div class="seg" id="amTy"><button type="button" data-v="jama" class="w${ty==='jama'?' on':''}">${t('amGave')}</button><button type="button" data-v="wapas" class="g${ty==='wapas'?' on':''}">${t('amRet')}</button></div>
+    <label class="f"><span>${t('fRs')}</span><input type="number" name="amt" min="0" step="any" inputmode="decimal" required value="${ed?num(ed.amt):''}" placeholder="0"></label>
+    <label class="f"><span>${t('fDate')}</span><input type="date" name="d" required value="${ed?ed.d:today()}"></label>
+    <label class="f amnote"><span>${t('fNote')}</span><input name="note" value="${esc(ed?ed.note||'':'')}" placeholder="${esc(t('amNoteEx'))}"></label>
+    <button class="btn pri" type="submit">${ed?t('saveB'):t('add')}</button></form>
+   ${rows.length?`<div class="scroll"><table class="amt"><thead><tr><th>${t('fDate')}</th><th>${t('fType')}</th><th class="num">${t('fRs')}</th><th class="num">${t('amBal')}</th><th>${t('fNote')}</th><th></th></tr></thead><tbody>${rows.join('')}</tbody></table></div>`:`<p class="empty">${t('amNoE')}</p>`}
+   <div class="tools" style="justify-content:flex-end;margin-top:10px"><button class="btn sm danger" id="amDelP">${t('amDelP')}</button></div>`;
+}
+document.addEventListener('click',e=>{
+  const pp=e.target.closest('[data-amp]');if(pp){amSel=pp.dataset.amp;amEdit=null;rAm();return}
+  const ty=e.target.closest('#amTy [data-v]');if(ty){amType=ty.dataset.v;$$('#amTy [data-v]').forEach(b=>b.classList.toggle('on',b===ty));return}
+  const me=e.target.closest('[data-amed]');if(me){amEdit=me.dataset.amed;amType=(S.ame.find(x=>x.id===amEdit)||{}).type||amType;rAm();$('#amForm').scrollIntoView({behavior:'smooth',block:'center'});return}
+  const md=e.target.closest('[data-amdel]');if(md){if(!md.dataset.armed){md.dataset.armed=1;md.textContent='✓?';md.style.color='var(--bad)';setTimeout(()=>{if(md.isConnected){delete md.dataset.armed;md.textContent='🗑';md.style.color=''}},3000);return}
+    tomb(md.dataset.amdel);S.ame=S.ame.filter(x=>x.id!==md.dataset.amdel);if(amEdit===md.dataset.amdel)amEdit=null;save();toast(t('deleted'));rAm();return}
+  if(e.target.id==='amCancel'){amEdit=null;rAm();return}
+  if(e.target.id==='amDelP'){const b=e.target;if(!b.dataset.armed){b.dataset.armed=1;b.textContent=t('sure');setTimeout(()=>{if(b.isConnected){delete b.dataset.armed;b.textContent=t('amDelP')}},3500);return}
+    const id=amSel;S.ame.filter(x=>x.pid===id).forEach(x=>tomb(x.id));tomb(id);S.ame=S.ame.filter(x=>x.pid!==id);S.amp=S.amp.filter(x=>x.id!==id);amSel=null;amEdit=null;save();toast(t('deleted'));rAm();return}
+  const ta=e.target.closest('[data-toam]');if(ta){if(!ta.dataset.armed){ta.dataset.armed=1;ta.textContent='✓?';ta.style.color='var(--warn)';setTimeout(()=>{if(ta.isConnected){delete ta.dataset.armed;ta.textContent='⇄';ta.style.color=''}},3000);return}
+    const x=S.inc.find(y=>y.id===ta.dataset.toam);if(!x)return;const nm=x.src.trim();let p=S.amp.find(y=>y.name.trim().toLowerCase()===nm.toLowerCase());
+    if(!p){p={id:uid(),name:nm,u:Date.now()};S.amp.push(p)}
+    S.ame.push({id:uid(),pid:p.id,d:x.d,type:'jama',amt:num(x.amt),note:x.note||'',u:Date.now()});tomb(x.id);S.inc=S.inc.filter(y=>y.id!==x.id);amSel=p.id;save();toast(t('toAmDone',{p:nm}),4000);render()}
+});
+document.addEventListener('submit',e=>{
+  if(e.target.id==='amNew'){e.preventDefault();const n=e.target.pname.value.trim();if(!n)return;const ex=S.amp.find(y=>y.name.trim().toLowerCase()===n.toLowerCase());
+    if(ex)amSel=ex.id;else{const p={id:uid(),name:n,u:Date.now()};S.amp.push(p);amSel=p.id;save()}amEdit=null;amType='jama';e.target.reset();rAm();$('#amForm [name=amt]')?.focus();return}
+  if(e.target.id==='amForm'){e.preventDefault();const f=e.target,amt=num(f.amt.value);if(!amt||!amSel)return toast(t('enterRs'));
+    const ed=amEdit&&S.ame.find(x=>x.id===amEdit),rec={id:ed?ed.id:uid(),pid:amSel,d:f.d.value||today(),type:amType,amt,note:f.note.value.trim(),u:Date.now()};
+    if(ed)S.ame=S.ame.map(x=>x.id===ed.id?rec:x);else S.ame.push(rec);amEdit=null;save();toast(t('amSaved'));rAm();$('#amForm [name=amt]')?.focus()}
+});
+document.addEventListener('change',e=>{if(e.target.id==='amName'){const v=e.target.value.trim(),p=S.amp.find(x=>x.id===amSel);if(v&&p){p.name=v;p.u=Date.now();save();rAm()}}});
+
+/* ================= DASHBOARD (balance, fund, analytics) ================= */
+const isF=e=>cat(e.cat).id==='efund';
+const SE=()=>AE().filter(e=>!isF(e));
+const dIn=k=>new Date(+k.slice(0,4),+k.slice(5),0).getDate();
+const mEnd=k=>k+'-'+p2(dIn(k));
+const asOf=k=>k===thisM()?today():mEnd(k);
+const dayDiff=(a,b)=>Math.round((new Date(b+'T00:00')-new Date(a+'T00:00'))/864e5)+1;
+const firstDate=()=>[...S.exp,...S.inc,...S.bor,...S.ame].map(x=>x.d).filter(Boolean).sort()[0]||today();
+function bal(D){const le=x=>x.d&&x.d<=D,all=AE().filter(le);
+  const inc=sum(AI().filter(le)),sp=sum(all.filter(e=>!isF(e))),fin=sum(all.filter(isF)),fout=sum(S.fw.filter(le)),
+    ai=sum(S.ame.filter(e=>le(e)&&e.type==='jama')),ao=sum(S.ame.filter(e=>le(e)&&e.type==='wapas'));
+  let lena=0,dena=0;for(const b of S.bor){if(!le(b))continue;const l=Math.max(0,num(b.amt)-sum((b.pays||[]).filter(le)));if(b.type==='diya')lena+=l;else dena+=l}
+  const cash=num(S.open.cash)+inc-sp-fin+fout+ai-ao,fund=num(S.open.fund)+fin-fout,am=ai-ao;
+  return{cash,fund,lena,dena,am,net:cash+fund+lena-dena-am}}
+function spendDays(D){const m={};for(const e of SE())if(e.d&&e.d<=D)m[e.d]=(m[e.d]||0)+num(e.amt);return m}
+const mSpend=k=>sum(SE().filter(e=>e.d&&e.d.startsWith(k)));
+const daysGone=k=>k===thisM()?+today().slice(8):dIn(k);
+let anTab='din';
+function renderDash(){
+  const rs=n=>(Math.round(n)<0?'−':'')+'₹'+Math.abs(Math.round(n)).toLocaleString('en-IN');
+  const D=asOf(cur),B=bal(D),pk=addM(cur,-1),Bp=bal(mEnd(pk)),chg=B.cash-Bp.cash,tt=totals(cur);
+  // ---- hero + journey
+  const ms=S.months.filter(k=>k<=cur).slice(-6),jr=ms.map(k=>{const c=bal(asOf(k)).cash,o=bal(mEnd(addM(k,-1))).cash;return{k,c,d:c-o}}),jm=Math.max(1,...jr.map(x=>Math.abs(x.c)));
+  $('#dHero').innerHTML=`<div class="hero">
+    <span class="hl">${t('dNow',{d:dmy(D)})}</span>
+    <div class="hbig ${B.cash<0?'dn':''}">${rs(B.cash)}</div>
+    <div class="hchg"><span class="hp ${chg<0?'neg':'pos'}">${chg<0?'▼':'▲'} ${rs(Math.abs(chg))} ${t('dThisM')}</span><span class="note">${t('dWas',{d:dmy(mEnd(pk)),a:rs(Bp.cash),b:rs(B.cash)})}</span></div>
+    <div class="hgrid">
+      <div class="clk" data-sheet="cash" role="button" tabindex="0"><span>${t('cashL')}</span><b>${rs(B.cash)}</b></div>
+      <div class="clk" data-sheet="fund" role="button" tabindex="0"><span>+ ${t('efL')}</span><b style="color:var(--warn)">${rs(B.fund)}</b></div>
+      <div class="clk" data-sheet="lena" role="button" tabindex="0"><span>+ ${t('lenaL')}</span><b class="up">${rs(B.lena)}</b></div>
+      <div class="clk" data-sheet="dena" role="button" tabindex="0"><span>− ${t('denaL')}</span><b class="dn">${rs(B.dena)}</b></div>
+      ${B.am?`<a class="clk" href="#amanat"><span>− ${t('amL')}</span><b style="color:var(--warn)">${rs(B.am)}</b></a>`:''}
+    </div>
+    <div class="hnet"><span class="note">${t('dNet')}</span><b>${rs(B.net)}</b></div></div>
+  <div class="card jour"><div class="chead"><h2>${t('dJour')}</h2><small class="note">${t('dJourS')}</small></div>
+    <div class="jbars">${jr.map(x=>`<button class="jb${x.k===cur?' on':''}" data-go="${x.k}"><b>${cpt(x.c)}</b><small class="${x.d<0?'dn':'up'}">${x.d<0?'−':'+'}${cpt(Math.abs(x.d))}</small><i style="height:${Math.max(3,Math.abs(x.c)/jm*100)}%;${x.c<0?'background:var(--bad)':''}"></i><span>${MN[+x.k.slice(5)-1].slice(0,3)} '${x.k.slice(2,4)}</span></button>`).join('')}</div></div>`;
+  // ---- analytics numbers
+  const SD=spendDays(D),f0=firstDate(),span=Math.max(1,dayDiff(f0<=D?f0:D,D)),allSp=Object.values(SD).reduce((a,b)=>a+b,0),avgAll=allSp/span;
+  const curSp=mSpend(cur),dg=Math.max(1,daysGone(cur)),avgCur=curSp/dg,prevIn=S.months.includes(pk),avgPrev=prevIn?mSpend(pk)/dIn(pk):0;
+  const full=S.months.filter(k=>k<cur||(k===cur&&cur<thisM())).filter(k=>k<=cur),fm=full.map(k=>({k,...totals(k)}));
+  const avgExp=fm.length?sum(fm,x=>x.exp)/fm.length:0,avgInc=fm.length?sum(fm,x=>x.inc)/fm.length:0,avgSav=fm.length?sum(fm,x=>x.sav)/fm.length:0;
+  const maxDay=Object.entries(SD).sort((a,b)=>b[1]-a[1])[0];
+  let zero=0;for(let i=0;i<span;i++){const x=new Date(new Date(D+'T00:00')-i*864e5);if(!SD[dIso(x)])zero++}
+  const todaySp=SD[D]||0,proj=cur===thisM()?avgCur*dIn(cur):curSp;
+  const upto=S.months.filter(k=>k<=cur).map(k=>({k,...totals(k)})),bestM=upto.slice().sort((a,b)=>b.exp-a.exp)[0],bestS=upto.slice().sort((a,b)=>b.sav-a.sav)[0];
+  const yr=cur.slice(0,4),ym=upto.filter(x=>x.k.startsWith(yr)),yI=sum(ym,x=>x.inc),yE=sum(ym,x=>x.exp),yF=sum(AE().filter(e=>isF(e)&&e.d.startsWith(yr)&&e.d<=D))-sum(S.fw.filter(e=>e.d.startsWith(yr)&&e.d<=D));
+  const st=(label,value,sub,cls='')=>`<div><span>${label}</span><b class="${cls}">${value}</b><small>${sub}</small></div>`;
+  const AN={din:[st(t('aToday'),rs(todaySp),dmy(D),'warn'),st(t('aAvgCur'),rs(avgCur),t('aDays',{n:dg})),st(t('aAvgAll'),rs(avgAll),t('aDays',{n:span})),st(t('aMaxDay'),maxDay?rs(maxDay[1]):'—',maxDay?dmy(maxDay[0]):'','dn'),st(t('aZero'),t('aDays',{n:zero}),t('sinceStart'),'up'),st(t('aVsAvg'),(todaySp>avgAll?'+':'−')+rs(Math.abs(todaySp-avgAll)),todaySp>avgAll?t('aAbove'):t('aBelow'),todaySp>avgAll?'dn':'up')],
+    mahina:[st(t('aMonSp'),rs(curSp),mLab(cur)),st(t('aMonAvg'),fm.length?rs(avgExp):'—',t('aMonths',{n:fm.length})),st(t('aMaxMon'),bestM?rs(bestM.exp):'—',bestM?mLab(bestM.k):'','dn'),st(t('aBestSav'),bestS?rs(bestS.sav):'—',bestS?mLab(bestS.k)+(bestS.inc?' · '+bestS.rate+'%':''):'','up'),st(t('aIncAvg'),fm.length?rs(avgInc):'—',t('aMonths',{n:fm.length})),st(t('aProj'),rs(proj),cur===thisM()?t('aProjS'):t('aActual'),'acc')],
+    saal:[st(t('aYInc',{y:yr}),rs(yI),t('aUpto',{m:mLab(cur)}),'up'),st(t('aYExp',{y:yr}),rs(yE),t('aNoFund'),'dn'),st(t('aYSav',{y:yr}),rs(yI-yE),t('aWithFund'),'acc'),st(t('aRate'),yI?Math.round((yI-yE)/yI*100)+'%':'—',t('aInYear')),st(t('efL'),rs(yF),t('aInYear'),'warn'),(()=>{const yf=fm.filter(x=>x.k.startsWith(yr));return st(t('aMonAvg'),yf.length?rs(sum(yf,x=>x.exp)/yf.length):'—',t('aMonths',{n:yf.length}))})()]};
+  const kp=[[t('aToday'),rs(todaySp),dmy(D),'warn'],[t('aAvgCur'),rs(avgCur)+t('perDay'),t('aDays',{n:dg}),''],[t('aAvgPrev'),prevIn?rs(avgPrev)+t('perDay'):'—',prevIn?mLab(pk):'',''],[t('aAvgAll'),rs(avgAll)+t('perDay'),t('aDays',{n:span}),''],[t('aMonAvg'),fm.length?rs(avgExp):'—',t('aMonths',{n:fm.length}),'dn'],[t('aSavAvg'),fm.length?rs(avgSav):'—',t('aWithFund'),'up']];
+  // fund movements
+  const fmv=[...AE().filter(e=>isF(e)&&e.d<=D).map(e=>({d:e.d,a:num(e.amt),n:e.desc,id:null})),...S.fw.filter(e=>e.d<=D).map(e=>({d:e.d,a:-num(e.amt),n:e.note||t('efOut'),id:e.id}))].sort((a,b)=>b.d.localeCompare(a.d)).slice(0,5);
+  const fThis=sum(AE().filter(e=>isF(e)&&e.d.startsWith(cur)))-sum(S.fw.filter(e=>e.d.startsWith(cur)));
+  // last 7 days + comparison
+  const days=[...Array(7)].map((_,i)=>{const x=dIso(new Date(new Date(D+'T00:00')-(6-i)*864e5));return{d:x,a:SD[x]||0}}),dmx=Math.max(1,avgAll,...days.map(x=>x.a));
+  const P=prevIn?totals(pk):null,mxd=k=>{const e=Object.entries(spendDays(asOf(k))).filter(([d])=>d.startsWith(k)).sort((a,b)=>b[1]-a[1])[0];return e?dmy(e[0]).slice(0,5)+' · '+rs(e[1]):'—'};
+  const cmp=[[t('stInc'),P?rs(P.inc):'—',rs(tt.inc)],[t('stExp'),P?rs(P.exp):'—',rs(tt.exp)],[t('dSavF'),P?rs(P.sav):'—',rs(tt.sav)],[t('aDayAvg'),prevIn?rs(avgPrev):'—',rs(avgCur)],[t('aMaxDay'),prevIn?mxd(pk):'—',mxd(cur)]];
+  $('#dMid').innerHTML=`<div class="g2e">
+   <div class="card efc"><div class="efh"><span class="efi">${IC.fund}</span><h2>${t('efL')}</h2></div><div class="efbig">${rs(B.fund)}</div><p class="note">${t('efNote')}</p>
+     ${fmv.map(x=>`<div class="kv"><span>${dmy(x.d)} · ${esc(x.n)}</span><b class="${x.a<0?'dn':'up'}">${x.a<0?'−':'+'}${rs(Math.abs(x.a))}${x.id?` <button class="x sm" data-fwdel="${esc(x.id)}" aria-label="Delete">×</button>`:''}</b></div>`).join('')}
+     <div class="kv"><span>${t('efThisM')}</span><b>${rs(fThis)}</b></div>
+     <div class="tools" style="margin-top:12px"><button class="btn pri" data-fund="in">${t('efIn')}</button><button class="btn" data-fund="out">${t('efOutB')}</button></div></div>
+   <div class="card"><div class="chead"><div><h2>${t('anT')}</h2><small class="note">${t('aUpto',{m:mLab(cur)})}</small></div><div class="seg sm" id="anSeg">${['din','mahina','saal'].map(k=>`<button type="button" data-v="${k}" class="${anTab===k?'on':''}">${t('an_'+k)}</button>`).join('')}</div></div><div class="an">${AN[anTab].join('')}</div></div></div>
+  <div class="kpis">${kp.map(([l,v,s2,c])=>`<div class="stat"><span>${l}</span><b class="${c}">${v}</b><small>${s2}</small></div>`).join('')}</div>
+  <div class="g2e">
+   <div class="card"><div class="chead"><h2>${t('d7')}</h2><small class="note">${t('d7S',{x:rs(avgAll)})}</small></div>
+     <div class="d7">${days.map((x,i)=>`<button class="d7b" data-day="${x.d}"><small>${x.a?cpt(x.a):'—'}</small><i style="height:${Math.max(2,x.a/dmx*100)}%;${i===6?'background:var(--warn)':''}"></i><span>${x.d.slice(8)}/${x.d.slice(5,7)}</span></button>`).join('')}<div class="d7avg" style="bottom:calc(22px + ${(avgAll/dmx*100*0.78).toFixed(1)}%)"></div></div>
+     <p class="note">${t('d7N')}</p></div>
+   <div class="card"><h2>${t('dCmp')}</h2><div class="cmp"><span></span><b>${prevIn?MN[+pk.slice(5)-1]:'—'}</b><b>${MN[+cur.slice(5)-1]}${cur===thisM()?' ('+t('dSoFar')+')':''}</b>${cmp.map(([l,a,b])=>`<span>${l}</span><b>${a}</b><b>${b}</b>`).join('')}</div>
+     ${cur===thisM()?`<p class="note">${t('dProj',{x:rs(proj)})}</p>`:''}</div></div>`;
+  // month table
+  let open=null;const rows=S.months.filter(k=>k<=cur).map(k=>{const o=bal(mEnd(addM(k,-1))).cash,c=bal(asOf(k)).cash,x=totals(k),le=e=>e.d&&e.d.startsWith(k),
+    fn=sum(AE().filter(e=>isF(e)&&le(e)))-sum(S.fw.filter(le)),an=sum(S.ame.filter(e=>le(e)&&e.type==='jama'))-sum(S.ame.filter(e=>le(e)&&e.type==='wapas'));
+    return`<tr class="click${k===cur?' on':''}" data-go="${k}"><td>${mLab(k)}</td><td class="note">${rs(o)}</td><td class="up">${rs(x.inc)}</td><td class="dn">${rs(x.exp)}</td><td>${fn?rs(-fn):'—'}</td><td>${an?(an>0?'+':'−')+rs(Math.abs(an)):'—'}</td><td><b>${rs(c)}</b></td><td>${rs(x.sav)}${x.inc?' · '+x.rate+'%':''}</td><td>${rs(mSpend(k)/Math.max(1,daysGone(k)))}</td></tr>`});
+  $('#dTable').innerHTML=`<div class="chead"><h2>${t('dTab')}</h2><small class="note">${t('dTabS')}</small></div><div class="scroll"><table class="mtab"><thead><tr><th>${t('hMonth')}</th><th>${t('dOpen')}</th><th>+ ${t('stInc')}</th><th>− ${t('stExp')}</th><th>${t('efL')}</th><th>${t('amL')}</th><th>= ${t('dClose')}</th><th>${t('stSav')}</th><th>${t('aDayAvg')}</th></tr></thead><tbody>${rows.reverse().join('')}</tbody>${fm.length?`<tfoot><tr><td>${t('dAvgRow')}</td><td></td><td>${rs(avgInc)}</td><td>${rs(avgExp)}</td><td></td><td></td><td></td><td>${rs(avgSav)}</td><td>${rs(sum(fm,x=>mSpend(x.k))/sum(fm,x=>dIn(x.k)))}</td></tr></tfoot>`:''}</table></div>`;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('#anSeg [data-v]');if(b){anTab=b.dataset.v;renderDash();return}
+  const dy=e.target.closest('[data-day]');if(dy){shDay(dy.dataset.day);return}
+  const fd=e.target.closest('[data-fund]');if(fd){shFund(fd.dataset.fund);return}
+  const fx=e.target.closest('[data-fwdel]');if(fx){if(fx.dataset.armed){tomb(fx.dataset.fwdel);S.fw=S.fw.filter(x=>x.id!==fx.dataset.fwdel);save();render()}else{fx.dataset.armed=1;fx.textContent='✓?'}}});
+function shDay(d){const E=AE().filter(e=>e.d===d),I=AI().filter(e=>e.d===d);
+  openSheet(esc(dLab(d)),(E.length?`<h4>${t('stExp')}</h4>`+E.map(e=>kv(`${esc(e.desc)} <small>${esc(cName(cat(e.cat)))}</small>`,rs(e.amt))).join('')+kv(t('kul'),rs(sum(E.filter(e=>!isF(e)))),'tot'):`<p class="empty">${t('nothing')}</p>`)+(I.length?`<h4>${t('stInc')}</h4>`+I.map(x=>kv(esc(x.src),rs(x.amt))).join(''):''))}
+function shFund(kind){openSheet(esc(t(kind==='in'?'efIn':'efOutB')),`<form id="fundF" class="form inc" style="grid-template-columns:1fr 1fr"><label class="f"><span>${t('fRs')}</span><input type="number" name="amt" min="0" step="any" required inputmode="decimal"></label><label class="f"><span>${t('fDate')}</span><input type="date" name="d" value="${today()}" required></label><label class="f wide" style="grid-column:1/-1"><span>${t('fNote')}</span><input name="note" placeholder="${esc(t(kind==='in'?'efInPh':'efOutPh'))}"></label><div class="fbtn" style="grid-column:1/-1"><button class="btn pri" type="submit">${t('saveB')}</button></div></form>`);
+  $('#fundF').onsubmit=e=>{e.preventDefault();const f=e.target,amt=num(f.amt.value);if(!amt)return;const d=f.d.value||today();
+    if(kind==='in')S.exp.push({id:uid(),d,amt,desc:f.note.value.trim()||t('efL'),cat:'efund',mode:'UPI',u:Date.now()});else S.fw.push({id:uid(),d,amt,note:f.note.value.trim(),u:Date.now()});
+    ensureMonth(d.slice(0,7));save();closeSheet();render();toast(t('borSaved'))}}
+
 /* ================= DETAIL SHEETS ================= */
 function openSheet(title,html){$('#shT').innerHTML=title;$('#shB').innerHTML=html;$('#sheet').classList.remove('hide');document.body.style.overflow='hidden';$('#sheet .sh').scrollTop=0;$('#shX').focus({preventScroll:true})}
 function closeSheet(){$('#sheet').classList.add('hide');if($('#rep').classList.contains('hide'))document.body.style.overflow=''}
@@ -1203,8 +1427,7 @@ document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.tar
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#sheet').classList.contains('hide'))closeSheet()});
 const grpBy=(a,f)=>{const o={};a.forEach(x=>{const k=f(x);(o[k]=o[k]||{n:0,s:0});o[k].n++;o[k].s+=num(x.amt)});return Object.entries(o).sort((a,b)=>b[1].s-a[1].s)};
 const kv=(l,v,cls='')=>`<div class="kv ${cls}"><span>${l}</span><b>${v}</b></div>`;
-function savInfo(){const td=today(),m=totals(cur),pend=S.bor.filter(b=>borLeft(b)>0),lena=sum(pend.filter(b=>b.type==='diya'),borLeft),dena=sum(pend.filter(b=>b.type==='liya'),borLeft);
-  const cashAll=sum(AI().filter(x=>x.d&&x.d<=td))-sum(AE().filter(x=>x.d&&x.d<=td));return{inc:m.inc,exp:m.exp,cash:m.sav,rate:m.rate,lena,dena,cashAll}}
+function savInfo(){const m=totals(cur);return{inc:m.inc,exp:m.exp,cash:m.sav,rate:m.rate}}
 function shCat(id){const c=cat(id),E=inM(AE()).filter(e=>cat(e.cat).id===c.id).sort((a,b)=>a.d.localeCompare(b.d)),s=sum(E),b=num((S.budget[cur]||{})[c.id]);
   const pl=grpBy(E,e=>e.desc.trim()),mx=Math.max(1,...pl.map(x=>x[1].s));
   openSheet(`<i class="dot" style="background:${esc(c.color)}"></i>${esc(cName(c))}<small>${esc(t('shCatSub',{m:mLab(cur),n:E.length}))}</small>`,
@@ -1212,22 +1435,22 @@ function shCat(id){const c=cat(id),E=inM(AE()).filter(e=>cat(e.cat).id===c.id).s
   ${b?`<div class="track big"><i style="width:${Math.min(100,s/b*100)}%;background:${s>b?'var(--bad)':esc(c.color)}"></i></div>`:''}
   ${E.length?`<h4>${t('wherePlaces')}</h4>${pl.map(([k,v])=>`<div class="plc"><div><b>${esc(k)}</b><small>${t('times',{n:v.n})}</small></div><b>${rs(v.s)}</b><div class="track"><i style="width:${v.s/mx*100}%;background:${esc(c.color)}"></i></div></div>`).join('')}
   <h4>${t('allEntries')}</h4>${E.map(e=>`<div class="kv"><span>${dmy(e.d)} · ${esc(e.desc)}${e.mode?` <small>${esc(e.mode)}</small>`:''}</span><b>${rs(e.amt)}</b></div>`).join('')}${kv(t('kul'),rs(s),'tot')}`:`<p class="empty">${t('nothing')}</p>`}`)}
-function shExp(){const E=inM(AE()),te=sum(E),rows=S.cats.map(c=>({c,s:sum(E.filter(e=>cat(e.cat).id===c.id)),n:E.filter(e=>cat(e.cat).id===c.id).length})).filter(r=>r.s).sort((a,b)=>b.s-a.s);
+function shExp(){const E=inM(SE()),te=sum(E),rows=S.cats.map(c=>({c,s:sum(E.filter(e=>cat(e.cat).id===c.id)),n:E.filter(e=>cat(e.cat).id===c.id).length})).filter(r=>r.s).sort((a,b)=>b.s-a.s);
   openSheet(esc(t('expTitle'))+`<small>${mLab(cur)}</small>`,rows.length?`<p class="note">${t('tapCat')}</p>`+rows.map(({c,s,n})=>`<button class="plc btnrow" data-cat="${esc(c.id)}"><div><b><i class="dot" style="background:${esc(c.color)}"></i> ${esc(cName(c))}</b><small>${t('times',{n})} · ${te?Math.round(s/te*100):0}%</small></div><b>${rs(s)} ›</b><div class="track"><i style="width:${s/rows[0].s*100}%;background:${esc(c.color)}"></i></div></button>`).join('')+kv(t('kul'),rs(te),'tot'):`<p class="empty">${t('nothing')}</p>`)}
 function shInc(){const I=inM(AI()).sort((a,b)=>a.d.localeCompare(b.d)),ti=sum(I),g=grpBy(I,x=>x.src.trim());
   openSheet(esc(t('incTitle'))+`<small>${mLab(cur)}</small>`,I.length?g.map(([k,v])=>kv(`${esc(k)} <small>${t('times',{n:v.n})}</small>`,rs(v.s))).join('')+kv(t('kul'),rs(ti),'tot')+`<h4>${t('allEntries')}</h4>`+I.map(x=>kv(`${dmy(x.d)} · ${esc(x.src)}${x.note?` <small>${esc(x.note)}</small>`:''}`,rs(x.amt))).join(''):`<p class="empty">${t('nothing')}</p>`)}
-function shSav(){const v=savInfo();
-  openSheet(esc(t('savTitle'))+`<small>${mLab(cur)}</small>`,
-  `<div class="savbox"><div class="sv1"><span>${t('cashL')}</span><b class="${v.cash<0?'dn':''}">${rs(v.cash)}</b></div><div class="svop">+</div><div class="sv1"><span>${t('lenaL')}</span><b class="up">${rs(v.lena)}</b></div><div class="svop">=</div><div class="sv1 hl"><span>${t('stSavT')}</span><b>${rs(v.cash+v.lena)}</b></div></div>
-  <h4>${t('thisMonth')}</h4>${kv(t('stInc'),rs(v.inc))}${kv('− '+t('stExp'),rs(v.exp))}${kv(t('sCash'),rs(v.cash),'sub')}${kv(t('sLena'),rs(v.lena))}${kv(t('sTotal'),rs(v.cash+v.lena),'tot')}${kv(t('sDena'),rs(v.dena))}${kv(t('sAfter'),rs(v.cash+v.lena-v.dena),'tot')}
-  <h4>${t('sinceStart')}</h4>${kv(t('sCash'),rs(v.cashAll),'sub')}${kv(t('sLena'),rs(v.lena))}${kv(t('sTotal'),rs(v.cashAll+v.lena),'tot')}${kv(t('sDena'),rs(v.dena))}${kv(t('sAfter'),rs(v.cashAll+v.lena-v.dena),'tot')}
-  <p class="note">${t('savNote')}</p>`)}
+function shSav(){const D=asOf(cur),B=bal(D),m=totals(cur),le=e=>e.d&&e.d.startsWith(cur),fin=sum(AE().filter(e=>isF(e)&&le(e))),fout=sum(S.fw.filter(le)),ai=sum(S.ame.filter(e=>le(e)&&e.type==='jama')),ao=sum(S.ame.filter(e=>le(e)&&e.type==='wapas'));
+  openSheet(esc(t('savTitle'))+`<small>${t('dNow',{d:dmy(D)})}</small>`,
+  `<div class="savbox"><div class="sv1"><span>${t('cashL')}</span><b class="${B.cash<0?'dn':''}">${rs(B.cash)}</b></div><div class="svop">+</div><div class="sv1"><span>${t('efL')}</span><b style="color:var(--warn)">${rs(B.fund)}</b></div><div class="svop">+</div><div class="sv1"><span>${t('lenaL')}</span><b class="up">${rs(B.lena)}</b></div><div class="svop">−</div><div class="sv1"><span>${t('denaL')}</span><b class="dn">${rs(B.dena)}</b></div>${B.am?`<div class="svop">−</div><div class="sv1"><span>${t('amL')}</span><b style="color:var(--warn)">${rs(B.am)}</b></div>`:''}<div class="svop">=</div><div class="sv1 hl"><span>${t('dNet')}</span><b>${rs(B.net)}</b></div></div>
+  <h4>${t('thisMonth')} · ${mLab(cur)}</h4>${kv(t('stInc'),rs(m.inc))}${kv('− '+t('stExp'),rs(m.exp))}${kv(t('dSavF'),rs(m.sav),'sub')}${fin||fout?kv('− '+t('efL')+' ('+t('efNet')+')',rs(fin-fout)):''}${ai||ao?kv('± '+t('amL'),(ai-ao<0?'−':'+')+rs(Math.abs(ai-ao))):''}${kv(t('dCashChg'),rs(m.sav-(fin-fout)+(ai-ao)),'tot')}
+  <h4>${t('dBalAt',{d:dmy(D)})}</h4>${num(S.open.cash)||num(S.open.fund)?kv(t('opT'),rs(num(S.open.cash))+' + '+rs(num(S.open.fund))):''}${kv(t('cashL'),rs(B.cash),'sub')}${kv('+ '+t('efL'),rs(B.fund))}${kv(t('sLena'),rs(B.lena))}${kv(t('sDena'),rs(B.dena))}${kv('− '+t('amL'),rs(B.am))}${kv('= '+t('dNet'),rs(B.net),'tot')}
+  <p class="note">${t('savNote2')}</p>`)}
 function shBor(type){const a=S.bor.filter(b=>b.type===type&&borLeft(b)>0).sort((x,y)=>x.d.localeCompare(y.d)),tot=sum(a,borLeft);
   openSheet(esc(t(type==='diya'?'lenaTitle':'denaTitle'))+`<small>${rs(tot)}</small>`,a.length?a.map(b=>{const pd=sum(b.pays||[]),st=borSt(b);return`<div class="bcard"><div class="bch">${av(b.person)}<div><b>${esc(b.person)}</b><small>${dmy(b.d)} · ${t(type==='diya'?'fDiya':'fLiya')} ${rs(b.amt)}${pd?' · '+t('returned',{x:rs(pd)}):''}</small></div><div class="bcr"><b class="${type==='diya'?'up':'dn'}">${rs(borLeft(b))}</b><span class="sb ${st}">${t('st_'+st)}</span></div></div>
     <div class="noteBox${b.note?'':' empty2'}">${b.note?esc(b.note):t('noNote')}</div><div class="ract" style="justify-content:flex-start;margin-top:8px"><button class="qb ok" data-mp="${esc(b.id)}">${t('markPaid')}</button><button class="qb" data-gob="${esc(b.id)}">✎ ${t('editEntry')}</button></div></div>`}).join('')+kv(t('kul'),rs(tot),'tot'):`<p class="empty">${t('allClear')}</p>`)}
 document.addEventListener('click',e=>{const sh=e.target.closest('[data-sheet]'),ca=e.target.closest('[data-cat]');
   if(ca){e.preventDefault();shCat(ca.dataset.cat);return}
-  if(sh){({inc:shInc,exp:shExp,sav:shSav,lena:()=>shBor('diya'),dena:()=>shBor('liya')})[sh.dataset.sheet]()}
+  if(sh){({cash:shSav,fund:shSav,inc:shInc,exp:shExp,sav:shSav,lena:()=>shBor('diya'),dena:()=>shBor('liya')})[sh.dataset.sheet]()}
   if(e.target.closest('#sheet [data-mp],#sheet [data-gob]'))setTimeout(closeSheet,0)});
 
 /* ================= PDF REPORT ================= */
@@ -1250,7 +1473,7 @@ function buildRep(){
   const inPrev=P==='month'?d=>d.startsWith(addM(cur,-1)):P==='year'?d=>d.startsWith(String(+yr-1)):null;
   const label=P==='month'?mLab(cur):P==='year'?yr:t('rAll');
   repName='Hisaab-Report-'+label.replace(/\s+/g,'-');
-  const AEx=AE(),AIx=AI(),E=AEx.filter(x=>x.d&&inR(x.d)),I=AIx.filter(x=>x.d&&inR(x.d));
+  const AEx=AE().filter(x=>!isF(x)),AIx=AI(),E=AEx.filter(x=>x.d&&inR(x.d)),I=AIx.filter(x=>x.d&&inR(x.d));
   const ti=sum(I),te=sum(E),sv=ti-te,rate=ti?Math.round(sv/ti*100):0;
   let pv=null;if(inPrev){const pi=sum(AIx.filter(x=>x.d&&inPrev(x.d))),pe=sum(AEx.filter(x=>x.d&&inPrev(x.d)));if(pi||pe)pv={inc:pi,exp:pe,sav:pi-pe}}
   // days for daily average
@@ -1299,12 +1522,17 @@ function buildRep(){
     <div><span>${t('stSav')}</span><b class="${sv<0?'pb':''}">${rs(sv)}</b>${delta(sv,pv?.sav,true)}</div>
     <div><span>Savings rate</span><b>${ti?rate+'%':'—'}</b><small>${esc(t('rAvgDay'))}: ${rs(Math.round(avg))}</small></div>
   </div>${pv?`<p class="rmut" style="margin:6px 0 0">${esc(t('rVsPrev'))}</p>`:''}</section>
-  <section><h3>${t('savTitle')}</h3><table class="rsav"><tbody>
-    <tr><td>${t('sCash')}</td><td>${rs(sv)}</td></tr>
-    <tr><td>${t('sLena')}</td><td class="pg">${rs(lena)}</td></tr>
-    <tr class="rtot"><td>${t('sTotal')}</td><td>${rs(sv+lena)}</td></tr>
-    <tr><td>${t('sDena')}</td><td class="pb">${rs(dena)}</td></tr>
-    <tr class="rtot"><td>${t('sAfter')}</td><td>${rs(sv+lena-dena)}</td></tr></tbody></table><p class="rmut" style="margin:4px 0 0">${esc(t('savNote'))}</p></section>
+  ${(()=>{const EB=P==='month'?asOf(cur):P==='year'?(yr===ty?td:yr+'-12-31'):td,B=bal(EB),fin=sum(AE().filter(x=>isF(x)&&x.d&&inR(x.d))),fout=sum(S.fw.filter(x=>x.d&&inR(x.d)));
+    return`<section><h3>${t('savTitle')}</h3><table class="rsav"><tbody>
+    <tr><td>${t('dSavF')}: ${t('stInc')} − ${t('stExp')}</td><td>${rs(sv)}</td></tr>
+    ${fin||fout?`<tr><td>${t('efL')} (${t('efNet')})</td><td>${rs(fin-fout)}</td></tr>`:''}
+    <tr class="rtot"><td>${t('dBalAt',{d:dmy(EB)})}</td><td></td></tr>
+    <tr><td>${t('cashL')}</td><td>${rs(B.cash)}</td></tr>
+    <tr><td>+ ${t('efL')}</td><td>${rs(B.fund)}</td></tr>
+    <tr><td>${t('sLena')}</td><td class="pg">${rs(B.lena)}</td></tr>
+    <tr><td>${t('sDena')}</td><td class="pb">${rs(B.dena)}</td></tr>
+    <tr><td>− ${t('amL')}</td><td>${rs(B.am)}</td></tr>
+    <tr class="rtot"><td>= ${t('dNet')}</td><td>${rs(B.net)}</td></tr></tbody></table><p class="rmut" style="margin:4px 0 0">${esc(t('savNote2'))}</p></section>`})()}
   <section><h3>${t('rInsights')}</h3><ul class="rins">${ins.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>
   ${E.length||P!=='month'?`<section><h3>${esc(chTitle)}</h3><svg class="rchart" viewBox="0 0 ${W} ${H}">${chart}</svg>${P!=='month'?`<div class="rmut"><i class="lg" style="background:#12a150"></i>${t('stInc')} &nbsp; <i class="lg" style="background:#3b6cf6"></i>${t('stExp')}</div>`:''}</section>`:''}
   ${cats.length?`<section><h3>${t('ovCats')}</h3>${tbl([t('bCat'),t('bSpent'),t('rShare'),'',t('tBud'),t('rStatus')],cats.map(({c,s,b})=>`<tr><td><i class="lg" style="background:${esc(c.color)}"></i>${esc(cName(c))}</td><td>${rs(s)}</td><td>${te?Math.round(s/te*100):0}%</td><td style="width:22%"><div class="rbar"><i style="width:${(s/cmax*100).toFixed(1)}%;background:${esc(c.color)}"></i></div></td><td>${b?rs(b):'—'}</td><td class="${b&&s>b?'pb':b?'pg':''}">${b?(s>b?t('over',{x:rs(s-b)}):t('left',{x:rs(b-s)})):'—'}</td></tr>`).concat(`<tr class="rtot"><td>${t('kul')}</td><td>${rs(te)}</td><td>100%</td><td></td><td>${Object.values(bud).some(Boolean)?rs(Object.values(bud).reduce((a,v)=>a+v,0)):'—'}</td><td></td></tr>`))}</section>`:''}
@@ -1315,6 +1543,7 @@ function buildRep(){
   ${cats.length?`<section class="rbreak"><h3>${t('rCatDet')}</h3><table class="rcd"><tbody>${cats.filter(r=>r.s).map(({c,s})=>`<tr class="rgh"><td><i class="lg" style="background:${esc(c.color)}"></i>${esc(cName(c))}</td><td></td><td>${rs(s)}</td></tr>`+grpBy(E.filter(e=>cat(e.cat).id===c.id),e=>e.desc.trim()).map(([k,v])=>`<tr><td class="wrap" style="padding-left:24px">${esc(k)}</td><td class="rmut">${t('times',{n:v.n})}</td><td>${rs(v.s)}</td></tr>`).join('')).join('')}</tbody></table></section>`:''}
   ${top.length?`<section><h3>${t('rTop')}</h3>${tbl(['#',t('fDesc'),t('fRs'),t('rShare')],top.map(([k,v],i)=>`<tr><td>${i+1}</td><td>${esc(k)}</td><td>${rs(v)}</td><td>${te?Math.round(v/te*100):0}%</td></tr>`))}</section>`:''}
   ${monthRows.length?`<section><h3>${t('rMonths')}</h3>${tbl([t('hMonth'),t('stInc'),t('stExp'),t('stSav'),t('hRate')],monthRows)}</section>`:''}
+  ${S.amp.length?`<section><h3>${t('amTitle')}</h3>${tbl([t('fPerson'),t('amGave'),t('amRet'),t('amBal')],S.amp.map(p=>({p,...amCalc(p.id)})).filter(x=>x.E.length).sort((a,b)=>b.l-a.l).map(x=>`<tr><td>${esc(x.p.name)}</td><td>${rs(x.i)}</td><td>${rs(x.o)}</td><td><b>${rs(x.l)}</b></td></tr>`).concat(`<tr class="rtot"><td>${t('kul')}</td><td></td><td></td><td>${rs(sum(S.amp,p=>amCalc(p.id).l))}</td></tr>`))}</section>`:''}
   <section><h3>${t('rBor')}</h3><div class="rk rk3"><div><span>${t('mLena')}</span><b class="pg">${rs(lena)}</b></div><div><span>${t('mDena')}</span><b class="pb">${rs(dena)}</b></div><div><span>${t('net')}</span><b>${rs(lena-dena)}</b></div></div>
     ${pend.length?tbl([t('fDate'),t('fPerson'),t('fType'),t('fRs'),t('rPaid'),t('rPend'),t('fNote')],pend.sort((a,b)=>a.d.localeCompare(b.d)).map(b=>`<tr><td>${dmy(b.d)}</td><td>${esc(b.person)}</td><td>${t(b.type==='diya'?'lentBtn':'borBtn')}</td><td>${rs(b.amt)}</td><td>${rs(sum(b.pays||[]))}</td><td class="${b.type==='diya'?'pg':'pb'}"><b>${rs(borLeft(b))}</b></td><td class="wrap">${esc(b.note||'')}</td></tr>`)):`<p class="rmut">${t('allClear')}</p>`}</section>
   ${P==='month'&&E.length?`<section class="rbreak"><h3>${t('rTx')} (${E.length})</h3>${tbl([t('fDate'),t('fDesc'),t('fCat'),t('fMode'),t('fRs')],E.slice().sort((a,b)=>a.d.localeCompare(b.d)).map(e=>`<tr><td>${dmy(e.d)}</td><td class="wrap">${esc(e.desc)}</td><td>${esc(cName(cat(e.cat)))}</td><td>${esc(e.mode||'')}</td><td>${rs(e.amt)}</td></tr>`).concat(`<tr class="rtot"><td colspan="4">${t('kul')}</td><td>${rs(te)}</td></tr>`),'rtx')}</section>`:''}
